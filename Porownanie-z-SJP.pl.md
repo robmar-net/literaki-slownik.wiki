@@ -18,7 +18,7 @@ Pierwsza miara liczy każde słowo raz. Druga waży je tym, jak często pojawia 
 - **Krótkie słowa różnią się niewiele:**
   - 2 litery: 23 tylko w SJP.pl, 18 tylko u nas;
   - 3 litery: 247 i 176.
-- **SJP.pl przyjmuje część słów, które zasady gry wykluczają:** nazwy własne małą literą (`ewa`, `kraków`) i skróty (`mm`).
+- **Część słów odpada u nas jako nazwy własne lub skróty, a SJP.pl je dopuszcza.** SJP.pl nie dopuszcza nazw własnych (`Kraków` i `Ewa` są tam niedopuszczalne). Dopuszcza jednak osobne, zwykłe słowa o tym samym zapisie: `kraków` (od „krak”), `janusz` (potocznie: skąpiec), `mm` (wykrzyknik). SGJP takich zwykłych znaczeń nie zna, więc to luka źródła, a nie różnica zasad gry. Dotyczy to najwyżej około 8,5 tys. słów.
 - **Znana luka:** niektóre nowsze przymiotniki z przedrostkiem (`antydumpingowy`, `prorosyjski`). Nie ma ich w samym SGJP.
 
 Pełny raport: [sjp-benchmark-v25.md](https://github.com/robmar-net/literaki-slownik/blob/main/.maister/tasks/development/2026-10-04-generator-broad-standard/analysis/evidence/sjp-benchmark-v25.md) · skrypt: [`scripts/benchmark_sjp.py`](https://github.com/robmar-net/literaki-slownik/blob/main/scripts/benchmark_sjp.py)
