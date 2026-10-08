@@ -1,1 +1,41 @@
-Welcome to the literaki-slownik wiki!
+# Literaki — niezależne polskie słowniki
+
+Budujemy własne, otwarte listy słów do gry w Literaki (Literaki Lounge). Każde słowo na liście ma udokumentowane pochodzenie i powód, dla którego jest dopuszczone albo odrzucone.
+
+**Dlaczego?** Dziś gra korzysta z listy SJP.pl. Chcemy mieć listy, które:
+- opierają się na naukowym opisie języka, a nie na zgłoszeniach użytkowników;
+- dają się odtworzyć: ten sam kod i te same źródła zawsze dają ten sam wynik;
+- dla każdego słowa mówią, *dlaczego* jest albo go nie ma (`explain`).
+
+## Źródła
+
+| źródło | do czego |
+|---|---|
+| [SGJP](https://sgjp.pl/) — Słownik gramatyczny języka polskiego, eksport 2026-08-23 | wszystkie słowa i ich formy odmiany |
+| [KWJP](https://kwjp.pl/) — Korpus Współczesnego Języka Polskiego | jak często słowa naprawdę występują w tekstach |
+| [Zasady pisowni RJP](https://rjp.pan.pl/), wersja obowiązująca od 2026 | pisownia, np. wielka litera w nazwach mieszkańców |
+| [Zasady Literaków na Kurniku](https://www.kurnik.pl/literaki/zasady.phtml) | co jest słowem w grze |
+| małe [uzupełnienie](https://github.com/robmar-net/literaki-slownik/blob/main/config/generator/sgjp-supplement.tab) | `się`, `siebie`, `sobie`, `sobą` (brak w eksporcie SGJP) |
+
+SJP.pl **nie jest** źródłem słów. Służy tylko do porównania: [[Porównanie z SJP.pl|Porownanie-z-SJP.pl]].
+
+## Słowniki
+
+| słownik | w skrócie | słowa* | pobieranie |
+|---|---|---:|---|
+| [[BROAD|Slownik-BROAD]] | wszystko, co poprawne i dozwolone w grze, także formy dawne i rzadkie | 3 469 938 | jeszcze niewydany |
+| [[STANDARD|Slownik-STANDARD]] | BROAD bez form dawnych, zgodny z pisownią 2026 | 3 081 120 | jeszcze niewydany |
+
+\* Wersja robocza `approved-conditions-v25` (2026-10-08). Wersja v26 jest w budowie.
+
+Planowane kolejne słowniki: słowa poświadczone w korpusie (ATTESTED), słowa popularne (dla botów i poziomów trudności) oraz słowniki tematyczne. Każdy będzie podzbiorem BROAD albo STANDARD.
+
+## Jak to działa
+
+1. **Źródło:** każda forma z SGJP jest osobną analizą, np. `zamek` (budowla) i `zamek` (w drzwiach) to dwie analizy.
+2. **Ocena:** każdą analizę sprawdzamy w czterech warstwach: język, zasady gry, litery na płytkach i zakres wydania.
+3. **Lista:** słowo trafia na listę, jeśli przynajmniej jedna jego analiza przejdzie wszystkie warstwy.
+
+Strony: [[Słownik BROAD|Slownik-BROAD]] · [[Słownik STANDARD|Slownik-STANDARD]] · [[Porównanie z SJP.pl|Porownanie-z-SJP.pl]] · [[Historia zmian|Historia-zmian]]
+
+Kod: [robmar-net/literaki-slownik](https://github.com/robmar-net/literaki-slownik) (BSD-2-Clause), dokumentacja CC BY 4.0.
