@@ -6,12 +6,14 @@ Nasze listy mają zastąpić w grze listę SJP.pl, dlatego mierzymy, gdzie się 
 
 | | BROAD | STANDARD | SJP.pl |
 |---|---:|---:|---:|
-| ile słów SJP.pl mamy | 80,9% | 77,8% | — |
-| ile wystąpień słów w tekstach pokrywamy (KWJP) | 93,0% | 92,8% | 95,4% |
+| **różne słowa:** jaką część listy SJP.pl mamy | 80,9% | 77,8% | — |
+| **teksty:** jaką część wszystkich słów w prawdziwych tekstach (korpus KWJP, 73 mln wystąpień) znamy | 93,0% | 92,8% | 95,4% |
+
+Pierwsza miara liczy każde słowo raz. Druga waży je tym, jak często pojawia się w tekstach: częste `się` liczy się wtedy 1,7 mln razy, a rzadkie `fulminowałabyś` ani razu.
 
 ## Wnioski
-- **Brakujące słowa SJP.pl to w 98% słowa, których nie ma w SGJP.** Prawie wszystkie (605 tys.) nie występują w korpusie ani razu.
-- **Prawie całą różnicę w pokryciu tekstów robiły `się` i `siebie`.** Brakowało ich w eksporcie SGJP, a v26 je dodaje.
+- **Brakuje nam około 620 tys. różnych słów SJP.pl.** W 98% to słowa, których nie ma w SGJP, i prawie wszystkie (605 tys.) nie występują w korpusie ani razu. Razem dają tylko około 0,25% słów w tekstach.
+- **W tekstach różnica (93,0% wobec 95,4%) to prawie w całości dwa bardzo częste słowa: `się` i `siebie`** (razem 2,45% wszystkich wystąpień). Brakowało ich w eksporcie SGJP, a v26 je dodaje. Po tej zmianie pokrycie tekstów powinno zrównać się z SJP.pl, choć różnych słów nadal będzie brakować.
 - **Mamy 851 tys. słów, których SJP.pl nie ma.** To głównie pełne odmiany dawnych i rzadkich słów, a także zwykłe słowa, jak `warszawa` (samochód) czy `ford`.
 - **Krótkie słowa różnią się niewiele:**
   - 2 litery: 23 tylko w SJP.pl, 18 tylko u nas;
