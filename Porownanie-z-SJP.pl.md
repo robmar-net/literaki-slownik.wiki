@@ -19,6 +19,6 @@ Pierwsza miara liczy każde słowo raz. Druga waży je tym, jak często pojawia 
 - **SJP.pl nie dopuszcza nazw własnych**, ale ma osobne zwykłe słowa o tym samym zapisie (`kraków` od „krak”, `janusz`, `mm`). SGJP ich nie zna: to luka źródła.
 - **Znane luki:** przymiotniki z przedrostkiem spoza SGJP (`antydumpingowy`), marki małą literą (`ford`, `toyota`) jeszcze przechodzą.
 
-Pełny raport: [sjp-benchmark-v25.md](https://github.com/robmar-net/literaki-slownik/blob/main/.maister/tasks/development/2026-10-04-generator-broad-standard/analysis/evidence/sjp-benchmark-v25.md) · skrypt: [`scripts/benchmark_sjp.py`](https://github.com/robmar-net/literaki-slownik/blob/main/scripts/benchmark_sjp.py)
+Pełny raport: [sjp-benchmark-v27.md](https://github.com/robmar-net/literaki-slownik/blob/main/.maister/tasks/development/2026-10-04-generator-broad-standard/analysis/evidence/sjp-benchmark-v27.md) (wcześniej [v25](https://github.com/robmar-net/literaki-slownik/blob/main/.maister/tasks/development/2026-10-04-generator-broad-standard/analysis/evidence/sjp-benchmark-v25.md)) · skrypt: [`scripts/benchmark_sjp.py`](https://github.com/robmar-net/literaki-slownik/blob/main/scripts/benchmark_sjp.py)
 
 Atrybucja: lista słów „Słownik języka polskiego”, © sjp.pl, CC BY 4.0.
