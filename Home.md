@@ -14,7 +14,7 @@ Budujemy własne, otwarte listy słów do gry w Literaki (Literaki Lounge). Każ
 | [SGJP](https://sgjp.pl/) — Słownik gramatyczny języka polskiego, eksport 2026-08-23 | wszystkie słowa i ich formy odmiany |
 | [KWJP](https://kwjp.pl/) — Korpus Współczesnego Języka Polskiego | jak często słowa naprawdę występują w tekstach |
 | [Zasady pisowni RJP](https://rjp.pan.pl/), wersja obowiązująca od 2026 | pisownia, np. wielka litera w nazwach mieszkańców |
-| [Zasady Literaków na Kurniku](https://www.kurnik.pl/literaki/zasady.phtml) | co jest słowem w grze |
+| [Zasady Literaków na Kurniku](https://www.kurnik.pl/literaki/zasady.phtml) i [ZDS](https://sjp.pl/sl/dp.phtml) (§1, §4, §5) | co jest słowem w grze |
 | małe [uzupełnienie](https://github.com/robmar-net/literaki-slownik/blob/main/config/generator/sgjp-supplement.tab) | `się`, `siebie`, `sobie`, `sobą` (brak w eksporcie SGJP) |
 
 SJP.pl **nie jest** źródłem słów. Służy tylko do porównania: [[Porównanie z SJP.pl|Porownanie-z-SJP.pl]].
@@ -23,10 +23,10 @@ SJP.pl **nie jest** źródłem słów. Służy tylko do porównania: [[Porównan
 
 | słownik | w skrócie | słowa* | pobieranie |
 |---|---|---:|---|
-| [[BROAD|Slownik-BROAD]] | wszystko, co poprawne i dozwolone w grze, także formy dawne i rzadkie | 3 469 938 | jeszcze niewydany |
-| [[STANDARD|Slownik-STANDARD]] | BROAD bez form dawnych, zgodny z pisownią 2026 | 3 081 120 | jeszcze niewydany |
+| [[BROAD|Slownik-BROAD]] | wszystko, co poprawne i dozwolone w grze, także formy dawne i rzadkie | 3 479 827 | jeszcze niewydany |
+| [[STANDARD|Slownik-STANDARD]] | BROAD bez form dawnych, zgodny z pisownią 2026 | 3 090 887 | jeszcze niewydany |
 
-\* Wersja robocza `approved-conditions-v25` (2026-10-08). Wersja v26 jest w budowie.
+\* Wersja robocza `approved-conditions-v27` (2026-10-09).
 
 Planowane kolejne słowniki: słowa poświadczone w korpusie (ATTESTED), słowa popularne (dla botów i poziomów trudności) oraz słowniki tematyczne. Każdy będzie podzbiorem BROAD albo STANDARD.
 

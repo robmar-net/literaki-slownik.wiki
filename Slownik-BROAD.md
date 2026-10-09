@@ -2,12 +2,12 @@
 
 **Cel:** jak najszersza lista słów poprawnych po polsku i dozwolonych w grze. Obejmuje formy dawne, rzadkie, gwarowe, potoczne i wulgarne, jeśli opisuje je SGJP.
 
-**Stan:** 3 469 938 słów (wersja robocza v25) · **pobieranie:** jeszcze niewydany
+**Stan:** 3 479 827 słów (wersja robocza v27) · **pobieranie:** jeszcze niewydany
 
 ## Co wchodzi
 - Wszystkie formy odmiany z SGJP, np. `kot`, `kotu`, `kotami`.
 - Uzupełnienie, którego brakuje w eksporcie SGJP: `się`, `siebie`, `sobie`, `sobą`.
-- Formy łączone według zatwierdzonych reguł, np. `doń`, `nań` (przyimek + `ń`), `dajże` (rozkaźnik + `-że`), `byłbym`. [Reguły](https://github.com/robmar-net/literaki-slownik/blob/main/docs/generator/konstrukcje.md)
+- Formy łączone według zasad gry (ZDS §5), np. `doń`, `nań` (przyimek + `ń`), `dajże`, `trzebaż`, `bodajem`, `niedroższy`, `nienajdrożej` (`nie-` w każdym stopniu). [Reguły](https://github.com/robmar-net/literaki-slownik/blob/main/docs/generator/konstrukcje.md)
 - Warunkowo, z możliwością wycofania:
   - formy przyimkowe przymiotników (`polsku` z „po polsku”);
   - człony stałych wyrażeń (`wznak` z „na wznak”).
@@ -18,14 +18,17 @@
 |---|---|---|
 | wielka litera: imiona, nazwy miejsc, nazwy własne | `Ewa`, `Kraków`, `Europa` | zasady gry |
 | nazwy mieszkańców (od 2026 wielką literą) | `warszawianin`, `krakowianka` | RJP 2026 + zasady gry |
-| skróty i skrótowce | `nr`, `dr`, `km`, `pkt`, `sms`, `bmw`, `bhp` | zasady gry |
+| skróty i skrótowce | `nr`, `dr`, `km`, `pkt`, `sms`, `bmw`, `abc` | zasady gry |
+| nazwy sklepów, domen, formatów i inne przykłady z ZDS | `desa`, `com`, `doc`, `spodeń` | ZDS §1, §5 |
 | słowa z łącznikiem lub apostrofem | `sms-a`, `polsko-` | zasady gry |
 | cząstki niesamodzielne | `-śmy`, `owocowo-`, `mogł` (z „mogłem”) | to nie są osobne słowa |
 | formy oznaczone w SGJP jako niepoprawne | `branzlowali` | SGJP |
 | litery spoza 32 płytek | `aerobox`, `vw` | zestaw płytek |
 | długość poza 2–15 | `a`, bardzo długie formy | plansza 15×15 |
 
-**Zostają zwykłe słowa podobne do skrótów** (`dom`, `ul`, `sen`, `gen`, `kat`) oraz zwykłe słowa pisane małą literą, choć mają też znaczenie nazwy własnej (`warszawa` jako samochód, `ford`, `sielanka`).
+**Zostają zwykłe słowa podobne do skrótów** (`dom`, `ul`, `sen`, `gen`, `kat`) i zwykłe słowa o zapisie nazwy własnej (`sielanka`, `francuz` jako klucz, `brytania` jako stop metali).
+
+**Znana luka:** marki pisane w SGJP małą literą (`ford`, `toyota`, `audi`) jeszcze przechodzą. ZDS ich nie dopuszcza, a SGJP ich nie oznacza.
 
 ## Szczegóły
 - Decyzje: [runda 1](https://github.com/robmar-net/literaki-slownik/blob/main/.maister/tasks/development/2026-10-04-generator-broad-standard/analysis/evidence/owner-decisions-round1-decision.md) · [runda 2](https://github.com/robmar-net/literaki-slownik/blob/main/.maister/tasks/development/2026-10-04-generator-broad-standard/analysis/evidence/owner-decisions-round2-decision.md) · [runda 3](https://github.com/robmar-net/literaki-slownik/blob/main/.maister/tasks/development/2026-10-04-generator-broad-standard/analysis/evidence/agent-decisions-round3-decision.md) · [runda 4](https://github.com/robmar-net/literaki-slownik/blob/main/.maister/tasks/development/2026-10-04-generator-broad-standard/analysis/evidence/round4-sjp-benchmark-fixes-decision.md)
