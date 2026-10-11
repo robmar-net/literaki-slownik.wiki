@@ -19,6 +19,11 @@ Pierwsza miara liczy każde słowo raz. Druga waży je tym, jak często pojawia 
 - **SJP.pl nie dopuszcza nazw własnych**, ale ma osobne zwykłe słowa o tym samym zapisie (`kraków` od „krak”, `janusz`, `mm`). SGJP ich nie zna: to luka źródła.
 - **Znana luka:** przymiotniki z przedrostkiem spoza SGJP (`antydumpingowy`).
 
+## Najczęstsze brakujące słowa
+Lista 2000 najczęstszych słów SJP.pl, których nie mamy, z powodem przy każdym: [Brakujące słowa SJP.pl](Brakujace-slowa-SJP.pl).
+- **BROAD:** 60% to słowa spoza SGJP, głównie angielskie i wykrzykniki (`play`, `sorry`, `hmm`). Około 33% to nazwy własne (`ewa`, `europa`, `kraków`).
+- **STANDARD:** 615 słów (31%) ma w SGJP oznaczenie „daw.” albo „przest.”, czasem razem z nazwą własną. Część to słowa żywe: `desperacja`, `ekscytacją`, `niezbędnik`, `familia`. To kandydat do decyzji o regule form dawnych.
+
 Pełny raport: [sjp-benchmark-v29.md](https://github.com/robmar-net/literaki-slownik/blob/main/.maister/tasks/development/2026-10-04-generator-broad-standard/analysis/evidence/sjp-benchmark-v29.md) (wcześniej [v27](https://github.com/robmar-net/literaki-slownik/blob/main/.maister/tasks/development/2026-10-04-generator-broad-standard/analysis/evidence/sjp-benchmark-v27.md), [v25](https://github.com/robmar-net/literaki-slownik/blob/main/.maister/tasks/development/2026-10-04-generator-broad-standard/analysis/evidence/sjp-benchmark-v25.md)) · skrypt: [`scripts/benchmark_sjp.py`](https://github.com/robmar-net/literaki-slownik/blob/main/scripts/benchmark_sjp.py)
 
 Atrybucja: lista słów „Słownik języka polskiego”, © sjp.pl, CC BY 4.0.
