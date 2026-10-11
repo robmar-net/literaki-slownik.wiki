@@ -2,7 +2,7 @@
 
 **Cel:** słowa częste w tekstach, bez rzadkich i dziwnych. Częstość to tylko przybliżenie tego, co ludzie znają; sprawdziliśmy ją na 420 próbkach.
 
-**Stan:** w przygotowaniu wydanie pop-v2. Wydanie pop-v1 jest **wycofane**: brakowało w nim częstych słów (np. `pies`, `przypadek`), bo warianty jednego leksemu liczyły się osobno.
+**Stan:** 1 227 250 słów (53 002 leksemy), wydanie [pop-v2](https://github.com/robmar-net/literaki-slownik/releases/tag/pop-v2) · **pobieranie:** [POP.txt.gz](https://github.com/robmar-net/literaki-slownik/releases/download/pop-v2/POP.txt.gz), sha256 rozpakowanego pliku `d846b7f0…ebd7`. (Wydanie pop-v1 wycofane: brakowało w nim częstych słów, np. `pies`.)
 
 **Do czego:**
 - opcja stołu: gra bez nieznanych słów;
@@ -12,13 +12,15 @@
 - podzbiór [STANDARD](Slownik-STANDARD) z wydania LL-PL v29;
 - ranking: częstość w korpusach [KWJP](https://kwjp.pl/) i [NKJP](https://zil.ipipan.waw.pl/NKJPNGrams), średnia logarytmów z obu;
 - znany leksem daje wszystkie swoje formy (`kot` → `kota`, `kotami`);
-- granica: ok. 60 000 leksemów w rankingu; pokrywa 97,4% słów w tekstach KWJP.
+- granica: ok. 60 000 leksemów w rankingu; pokrywa 98,6% słów w tekstach KWJP;
+- kontrola: 20 000 najczęstszych zwykłych słów z KWJP musi być w POP (5 000 w POP0).
 
 | zasada | przykład | skutek |
 |---|---|---|
 | słowo częste w tekstach | `kardamon`, `rowerzystka`, `mem` | jest |
 | słowo rzadkie | `przelatek`, `scypuł`, `melchizedek` | nie ma |
 | homonim wchodzi tylko przez własne dane | `targan` nie wchodzi przez `targać` | nie ma |
+| warianty jednego słowa liczą się razem | `pies` (dwa warianty w SGJP) | jest |
 | nazwy własne nie biorą udziału w rankingu | `polski` liczony bez „Polska” | `polski` jest |
 
 **Ograniczenia:** słowa potoczne bywają za nisko (korpusy to głównie teksty pisane). POP ⊆ STANDARD, nie ⊆ SJP.pl.

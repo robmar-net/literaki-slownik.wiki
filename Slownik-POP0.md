@@ -2,13 +2,13 @@
 
 **Cel:** tylko bardzo popularne słowa. Najczęstsza część [POP](Slownik-POP).
 
-**Stan:** w przygotowaniu wydanie pop-v2. Wydanie pop-v1 jest **wycofane**: brakowało w nim częstych słów (np. `pies`, `przypadek`), bo warianty jednego leksemu liczyły się osobno.
+**Stan:** 388 509 słów (13 896 leksemów), wydanie [pop-v2](https://github.com/robmar-net/literaki-slownik/releases/tag/pop-v2) · **pobieranie:** [POP0.txt.gz](https://github.com/robmar-net/literaki-slownik/releases/download/pop-v2/POP0.txt.gz), sha256 rozpakowanego pliku `594a3bd6…276e`. (Wydanie pop-v1 wycofane.)
 
 **Do czego:** słabsze boty. Znają mniej słów, więc grają gorzej w naturalny sposób.
 
-**Jak powstaje:** ta sama metoda co POP, granica ok. 20 000 leksemów w rankingu; pokrywa 92,9% słów w tekstach KWJP. POP0 ⊂ POP ⊂ STANDARD.
+**Jak powstaje:** ta sama metoda co POP, granica ok. 20 000 leksemów w rankingu; pokrywa 94,6% słów w tekstach KWJP. POP0 ⊂ POP ⊂ STANDARD.
 
 | przykład | w POP0 |
 |---|---|
-| `kot`, `ryba`, `zamek`, `fajny`, `spoko` | tak |
+| `kot`, `pies`, `ryba`, `zamek`, `fajny`, `spoko` | tak |
 | `mem`, `niebyt`, `kardamon` (są w POP) | nie |

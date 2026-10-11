@@ -25,10 +25,10 @@ SJP.pl **nie jest** źródłem słów. Służy tylko do porównania: [[Porównan
 |---|---|---:|---|
 | [BROAD](Slownik-BROAD) | wszystko, co poprawne i dozwolone w grze, także formy dawne i rzadkie | 3 479 364 | [LL-PL-BROAD.txt.gz](https://github.com/robmar-net/literaki-slownik/releases/download/llpl-v29/LL-PL-BROAD.txt.gz) |
 | [STANDARD](Slownik-STANDARD) | BROAD bez form dawnych, zgodny z pisownią 2026 | 3 090 194 | [LL-PL-STANDARD.txt.gz](https://github.com/robmar-net/literaki-slownik/releases/download/llpl-v29/LL-PL-STANDARD.txt.gz) |
-| [POP](Slownik-POP) | słowa częste w tekstach; dla gry bez nieznanych słów i dla botów | — | w przygotowaniu (pop-v2) |
-| [POP0](Slownik-POP0) | tylko bardzo popularne słowa; dla słabszych botów | — | w przygotowaniu (pop-v2) |
+| [POP](Slownik-POP) | słowa częste w tekstach; dla gry bez nieznanych słów i dla botów | 1 227 250 | [POP.txt.gz](https://github.com/robmar-net/literaki-slownik/releases/download/pop-v2/POP.txt.gz) |
+| [POP0](Slownik-POP0) | tylko bardzo popularne słowa; dla słabszych botów | 388 509 | [POP0.txt.gz](https://github.com/robmar-net/literaki-slownik/releases/download/pop-v2/POP0.txt.gz) |
 
-\* Wydanie [LL-PL v29](https://github.com/robmar-net/literaki-slownik/releases/tag/llpl-v29) (2026-10-11), polityka `approved-conditions-v29`. Format: UTF-8, jedno słowo w wierszu. Sumy SHA256 i pełny pakiet z raportami są na stronie wydania. POP i POP0: wydanie pop-v1 wycofane, pop-v2 w przygotowaniu.
+\* Wydanie [LL-PL v29](https://github.com/robmar-net/literaki-slownik/releases/tag/llpl-v29) (2026-10-11), polityka `approved-conditions-v29`. Format: UTF-8, jedno słowo w wierszu. Sumy SHA256 i pełny pakiet z raportami są na stronie wydania. POP i POP0: wydanie [pop-v2](https://github.com/robmar-net/literaki-slownik/releases/tag/pop-v2).
 
 Planowane dalej: słowa poświadczone w korpusie (ATTESTED) i słowniki tematyczne. Każdy będzie podzbiorem BROAD albo STANDARD.
 
