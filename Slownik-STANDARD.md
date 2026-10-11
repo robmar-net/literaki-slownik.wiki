@@ -15,6 +15,8 @@
 
 Formy rzadkie, gwarowe, potoczne i środowiskowe zostają, bo nie są błędne ani przestarzałe.
 
+Węższe słowniki z niego: [[POP|Slownik-POP]] i [[POP0|Slownik-POP0]] (w przygotowaniu).
+
 ## Szczegóły
 - [Decyzja o progu współczesnego użycia (runda 4)](https://github.com/robmar-net/literaki-slownik/blob/main/.maister/tasks/development/2026-10-04-generator-broad-standard/analysis/evidence/round4-sjp-benchmark-fixes-decision.md) · [tylko małe litery (runda 7)](https://github.com/robmar-net/literaki-slownik/blob/main/.maister/tasks/development/2026-10-04-generator-broad-standard/analysis/evidence/round7-contemporary-use-lowercase-decision.md)
 - [Etykiety i ich warunki](https://github.com/robmar-net/literaki-slownik/blob/main/docs/generator/etykiety.md) · [Ortografia 2026](https://github.com/robmar-net/literaki-slownik/blob/main/docs/generator/ortografia.md)

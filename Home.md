@@ -25,10 +25,12 @@ SJP.pl **nie jest** źródłem słów. Służy tylko do porównania: [[Porównan
 |---|---|---:|---|
 | [[BROAD|Slownik-BROAD]] | wszystko, co poprawne i dozwolone w grze, także formy dawne i rzadkie | 3 479 364 | [LL-PL-BROAD.txt.gz](https://github.com/robmar-net/literaki-slownik/releases/download/llpl-v29/LL-PL-BROAD.txt.gz) |
 | [[STANDARD|Slownik-STANDARD]] | BROAD bez form dawnych, zgodny z pisownią 2026 | 3 090 194 | [LL-PL-STANDARD.txt.gz](https://github.com/robmar-net/literaki-slownik/releases/download/llpl-v29/LL-PL-STANDARD.txt.gz) |
+| [[POP|Slownik-POP]] | słowa znane przeciętnemu graczowi; dla gry bez nieznanych słów i dla botów | — | w przygotowaniu |
+| [[POP0|Slownik-POP0]] | tylko bardzo popularne słowa; dla słabszych botów | — | w przygotowaniu |
 
 \* Wydanie [LL-PL v29](https://github.com/robmar-net/literaki-slownik/releases/tag/llpl-v29) (2026-10-11), polityka `approved-conditions-v29`. Format: UTF-8, jedno słowo w wierszu. Sumy SHA256 i pełny pakiet z raportami są na stronie wydania.
 
-Planowane kolejne słowniki: słowa poświadczone w korpusie (ATTESTED), słowa popularne (dla botów i poziomów trudności) oraz słowniki tematyczne. Każdy będzie podzbiorem BROAD albo STANDARD.
+Planowane dalej: słowa poświadczone w korpusie (ATTESTED) i słowniki tematyczne. Każdy będzie podzbiorem BROAD albo STANDARD.
 
 ## Jak to działa
 
