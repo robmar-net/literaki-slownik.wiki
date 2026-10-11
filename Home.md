@@ -23,10 +23,10 @@ SJP.pl **nie jest** źródłem słów. Służy tylko do porównania: [[Porównan
 
 | słownik | w skrócie | słowa* | pobieranie |
 |---|---|---:|---|
-| [[BROAD|Slownik-BROAD]] | wszystko, co poprawne i dozwolone w grze, także formy dawne i rzadkie | 3 479 827 | jeszcze niewydany |
-| [[STANDARD|Slownik-STANDARD]] | BROAD bez form dawnych, zgodny z pisownią 2026 | 3 090 887 | jeszcze niewydany |
+| [[BROAD|Slownik-BROAD]] | wszystko, co poprawne i dozwolone w grze, także formy dawne i rzadkie | 3 479 364 | jeszcze niewydany |
+| [[STANDARD|Slownik-STANDARD]] | BROAD bez form dawnych, zgodny z pisownią 2026 | 3 090 194 | jeszcze niewydany |
 
-\* Wersja robocza `approved-conditions-v27` (2026-10-09).
+\* Wersja robocza `approved-conditions-v29` (2026-10-11).
 
 Planowane kolejne słowniki: słowa poświadczone w korpusie (ATTESTED), słowa popularne (dla botów i poziomów trudności) oraz słowniki tematyczne. Każdy będzie podzbiorem BROAD albo STANDARD.
 

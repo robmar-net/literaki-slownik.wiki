@@ -2,7 +2,7 @@
 
 **Cel:** jak najszersza lista słów poprawnych po polsku i dozwolonych w grze. Obejmuje formy dawne, rzadkie, gwarowe, potoczne i wulgarne, jeśli opisuje je SGJP.
 
-**Stan:** 3 479 827 słów (wersja robocza v27) · **pobieranie:** jeszcze niewydany
+**Stan:** 3 479 364 słów (wersja robocza v29) · **pobieranie:** jeszcze niewydany
 
 ## Co wchodzi
 - Wszystkie formy odmiany z SGJP, np. `kot`, `kotu`, `kotami`.
@@ -19,6 +19,7 @@
 | wielka litera: imiona, nazwy miejsc, nazwy własne | `Ewa`, `Kraków`, `Europa` | zasady gry |
 | nazwy mieszkańców (od 2026 wielką literą) | `warszawianin`, `krakowianka` | RJP 2026 + zasady gry |
 | skróty i skrótowce | `nr`, `dr`, `km`, `pkt`, `sms`, `bmw`, `abc` | zasady gry |
+| marki zapisane w SGJP małą literą (zamknięta lista) | `toyota`, `ford`, `facebook` | ZDS §1 |
 | nazwy sklepów, domen, formatów i inne przykłady z ZDS | `desa`, `com`, `doc`, `spodeń` | ZDS §1, §5 |
 | słowa z łącznikiem lub apostrofem | `sms-a`, `polsko-` | zasady gry |
 | cząstki niesamodzielne | `-śmy`, `owocowo-`, `mogł` (z „mogłem”) | to nie są osobne słowa |
@@ -28,8 +29,8 @@
 
 **Zostają zwykłe słowa podobne do skrótów** (`dom`, `ul`, `sen`, `gen`, `kat`) i zwykłe słowa o zapisie nazwy własnej (`sielanka`, `francuz` jako klucz, `brytania` jako stop metali).
 
-**Znana luka:** marki pisane w SGJP małą literą (`ford`, `toyota`, `audi`) jeszcze przechodzą. ZDS ich nie dopuszcza, a SGJP ich nie oznacza.
+Zostają hasła, w których marka dzieli zapis ze zwykłym słowem: `polonez` (taniec), `syrena`, `tesla` (jednostka).
 
 ## Szczegóły
-- Decyzje: [runda 1](https://github.com/robmar-net/literaki-slownik/blob/main/.maister/tasks/development/2026-10-04-generator-broad-standard/analysis/evidence/owner-decisions-round1-decision.md) · [runda 2](https://github.com/robmar-net/literaki-slownik/blob/main/.maister/tasks/development/2026-10-04-generator-broad-standard/analysis/evidence/owner-decisions-round2-decision.md) · [runda 3](https://github.com/robmar-net/literaki-slownik/blob/main/.maister/tasks/development/2026-10-04-generator-broad-standard/analysis/evidence/agent-decisions-round3-decision.md) · [runda 4](https://github.com/robmar-net/literaki-slownik/blob/main/.maister/tasks/development/2026-10-04-generator-broad-standard/analysis/evidence/round4-sjp-benchmark-fixes-decision.md)
+- Decyzje: [runda 1](https://github.com/robmar-net/literaki-slownik/blob/main/.maister/tasks/development/2026-10-04-generator-broad-standard/analysis/evidence/owner-decisions-round1-decision.md) · [runda 2](https://github.com/robmar-net/literaki-slownik/blob/main/.maister/tasks/development/2026-10-04-generator-broad-standard/analysis/evidence/owner-decisions-round2-decision.md) · [runda 3](https://github.com/robmar-net/literaki-slownik/blob/main/.maister/tasks/development/2026-10-04-generator-broad-standard/analysis/evidence/agent-decisions-round3-decision.md) · [runda 4](https://github.com/robmar-net/literaki-slownik/blob/main/.maister/tasks/development/2026-10-04-generator-broad-standard/analysis/evidence/round4-sjp-benchmark-fixes-decision.md) · [rundy 5–6 (ZDS, marki)](https://github.com/robmar-net/literaki-slownik/blob/main/.maister/tasks/development/2026-10-04-generator-broad-standard/analysis/evidence/zds-game-rules-decision.md)
 - Reguły w kodzie: [`policy.py`](https://github.com/robmar-net/literaki-slownik/blob/main/literaki_slownik/policy.py)
