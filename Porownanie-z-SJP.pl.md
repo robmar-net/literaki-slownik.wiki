@@ -2,7 +2,7 @@
 
 Nasze listy mają zastąpić w grze listę SJP.pl, dlatego mierzymy, gdzie się od niej różnią. SJP.pl jest tu wyłącznie miarą: nie kopiujemy z niego słów ani nie dobieramy reguł tak, żeby się z nim zgadzać.
 
-**Stan:** wersja robocza v29 a lista growa SJP.pl `20260820` (3 240 471 słów, CC BY 4.0). Porównanie obejmuje 32 litery i długość 2–15.
+**Stan:** wydanie LL-PL v29 a lista growa SJP.pl `20260820` (3 240 471 słów, CC BY 4.0). Porównanie obejmuje 32 litery i długość 2–15.
 
 | | BROAD | STANDARD | SJP.pl |
 |---|---:|---:|---:|
