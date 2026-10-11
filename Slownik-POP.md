@@ -2,7 +2,7 @@
 
 **W przygotowaniu.** [Ticket #3](https://github.com/robmar-net/literaki-slownik/issues/3)
 
-**Cel:** słowa, które zna przeciętny gracz. Bez słów rzadkich i dziwnych.
+**Cel:** słowa częste w tekstach, bez rzadkich i dziwnych. Częstość to tylko przybliżenie tego, co ludzie znają; sprawdzimy to na próbkach.
 
 **Do czego:**
 - opcja stołu: gra bez nieznanych słów;
@@ -11,7 +11,7 @@
 **Jak powstanie:**
 - podzbiór [[STANDARD|Slownik-STANDARD]];
 - popularność z korpusów [KWJP](https://kwjp.pl/) i [NKJP](https://zil.ipipan.waw.pl/NKJPNGrams);
-- znany leksem daje jego typowe formy (`kot` → `kota`, `kotami`);
+- znany leksem daje swoje formy (`kot` → `kota`, `kotami`); które formy, ustalimy po pomiarze;
 - rozmiar: tyle słów, ile pokrywa prawie wszystkie słowa w tekstach.
 
 Progi ustalimy po pomiarze.
