@@ -2,7 +2,7 @@
 
 **Cel:** tylko bardzo popularne słowa. Najczęstsza część [POP](Slownik-POP).
 
-**Stan:** 380 489 słów (13 181 leksemów), wydanie [pop-v1](https://github.com/robmar-net/literaki-slownik/releases/tag/pop-v1) · **pobieranie:** [POP0.txt.gz](https://github.com/robmar-net/literaki-slownik/releases/download/pop-v1/POP0.txt.gz), sha256 rozpakowanego pliku `6fde7b6a…d966`
+**Stan:** w przygotowaniu wydanie pop-v2. Wydanie pop-v1 jest **wycofane**: brakowało w nim częstych słów (np. `pies`, `przypadek`), bo warianty jednego leksemu liczyły się osobno.
 
 **Do czego:** słabsze boty. Znają mniej słów, więc grają gorzej w naturalny sposób.
 

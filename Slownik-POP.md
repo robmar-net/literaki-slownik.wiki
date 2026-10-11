@@ -2,7 +2,7 @@
 
 **Cel:** słowa częste w tekstach, bez rzadkich i dziwnych. Częstość to tylko przybliżenie tego, co ludzie znają; sprawdziliśmy ją na 420 próbkach.
 
-**Stan:** 1 219 614 słów (51 805 leksemów), wydanie [pop-v1](https://github.com/robmar-net/literaki-slownik/releases/tag/pop-v1) · **pobieranie:** [POP.txt.gz](https://github.com/robmar-net/literaki-slownik/releases/download/pop-v1/POP.txt.gz), sha256 rozpakowanego pliku `504725ab…0139`
+**Stan:** w przygotowaniu wydanie pop-v2. Wydanie pop-v1 jest **wycofane**: brakowało w nim częstych słów (np. `pies`, `przypadek`), bo warianty jednego leksemu liczyły się osobno.
 
 **Do czego:**
 - opcja stołu: gra bez nieznanych słów;
