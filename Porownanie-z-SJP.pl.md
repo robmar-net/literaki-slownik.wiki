@@ -22,7 +22,7 @@ Pierwsza miara liczy każde słowo raz. Druga waży je tym, jak często pojawia 
 ## Najczęstsze brakujące słowa
 Lista 2000 najczęstszych słów SJP.pl, których nie mamy, z powodem przy każdym: [Brakujące słowa SJP.pl](Brakujace-slowa-SJP.pl).
 - **BROAD:** 60% to słowa spoza SGJP, głównie angielskie i wykrzykniki (`play`, `sorry`, `hmm`). Około 33% to nazwy własne (`ewa`, `europa`, `kraków`).
-- **STANDARD:** 615 słów (31%) ma w SGJP oznaczenie „daw.” albo „przest.”, czasem razem z nazwą własną. Część to słowa żywe: `desperacja`, `ekscytacją`, `niezbędnik`, `familia`. To kandydat do decyzji o regule form dawnych.
+- **STANDARD:** 615 słów (31%) ma w SGJP oznaczenie „daw.” albo „przest.”, czasem razem z nazwą własną. Część to słowa żywe: `desperacja`, `ekscytacją`, `niezbędnik`, `familia`. To kandydat do decyzji o regule form dawnych: [#4](https://github.com/robmar-net/literaki-slownik/issues/4).
 
 Pełny raport: [sjp-benchmark-v29.md](https://github.com/robmar-net/literaki-slownik/blob/main/.maister/tasks/development/2026-10-04-generator-broad-standard/analysis/evidence/sjp-benchmark-v29.md) (wcześniej [v27](https://github.com/robmar-net/literaki-slownik/blob/main/.maister/tasks/development/2026-10-04-generator-broad-standard/analysis/evidence/sjp-benchmark-v27.md), [v25](https://github.com/robmar-net/literaki-slownik/blob/main/.maister/tasks/development/2026-10-04-generator-broad-standard/analysis/evidence/sjp-benchmark-v25.md)) · skrypt: [`scripts/benchmark_sjp.py`](https://github.com/robmar-net/literaki-slownik/blob/main/scripts/benchmark_sjp.py)
 
