@@ -2,6 +2,8 @@
 
 Budujemy własne, otwarte listy słów do gry w Literaki (Literaki Lounge). Każde słowo na liście ma udokumentowane pochodzenie i powód, dla którego jest dopuszczone albo odrzucone.
 
+**Linki:** [zagraj na literakilounge.com](https://literakilounge.com) · [wiki gry](https://github.com/robmar-net/literaki/wiki) · [jak budujemy grę z pomocą AI](https://github.com/robmar-net/literaki/wiki/How-we-build) (po angielsku)
+
 **Dlaczego?** Dziś gra korzysta z listy SJP.pl. Chcemy mieć listy, które:
 - opierają się na naukowym opisie języka, a nie na zgłoszeniach użytkowników;
 - dają się odtworzyć: ten sam kod i te same źródła zawsze dają ten sam wynik;

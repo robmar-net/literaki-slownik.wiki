@@ -10,3 +10,9 @@
   - [[Brakujące słowa SJP.pl|Brakujace-slowa-SJP.pl]]
   - [[Słowa spoza SJP.pl|Slowa-spoza-SJP.pl]]
 - [[Historia zmian|Historia-zmian]]
+
+**Gra**
+
+- [Zagraj: literakilounge.com](https://literakilounge.com)
+- [Wiki gry](https://github.com/robmar-net/literaki/wiki)
+- [Jak budujemy grę z pomocą AI](https://github.com/robmar-net/literaki/wiki/How-we-build)
