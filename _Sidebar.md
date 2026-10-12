@@ -5,6 +5,7 @@
 - [[Słownik STANDARD|Slownik-STANDARD]]
 - [[Słownik POP|Slownik-POP]]
 - [[Słownik POP0|Slownik-POP0]]
+  - [[Boty na mniejszych słownikach|Boty-na-mniejszych-slownikach]]
 - [[Porównanie z SJP.pl|Porownanie-z-SJP.pl]]
   - [[Brakujące słowa SJP.pl|Brakujace-slowa-SJP.pl]]
   - [[Słowa spoza SJP.pl|Slowa-spoza-SJP.pl]]

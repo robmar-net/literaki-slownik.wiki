@@ -26,3 +26,5 @@
 **Ograniczenia:** słowa potoczne bywają za nisko (korpusy to głównie teksty pisane). POP ⊆ STANDARD, nie ⊆ SJP.pl.
 
 Szczegóły: [ADR-007](https://github.com/robmar-net/literaki-slownik/blob/main/docs/adr/ADR-007-metoda-pop-v1.md) · [ADR-006 (NKJP)](https://github.com/robmar-net/literaki-slownik/blob/main/docs/adr/ADR-006-nkjp-cc-by-bez-wersji.md) · [ticket #3](https://github.com/robmar-net/literaki-slownik/issues/3)
+
+Jak słownik zmienia siłę botów: [Boty na mniejszych słownikach](Boty-na-mniejszych-slownikach).

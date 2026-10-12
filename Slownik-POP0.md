@@ -12,3 +12,5 @@
 |---|---|
 | `kot`, `pies`, `ryba`, `zamek`, `fajny`, `spoko` | tak |
 | `mem`, `niebyt`, `kardamon` (są w POP) | nie |
+
+Jak słownik zmienia siłę botów: [Boty na mniejszych słownikach](Boty-na-mniejszych-slownikach).
