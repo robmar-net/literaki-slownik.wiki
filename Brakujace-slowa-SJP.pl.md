@@ -1,6 +1,6 @@
 # Brakujące słowa SJP.pl
 
-Słowa z listy SJP.pl, których nie ma w naszych listach, od najczęstszych w tekstach (korpus KWJP). Po 2000 na listę. SJP.pl jest tu tylko miarą: tych słów nie dopisujemy, a każdą zmianę reguł uzasadniamy niezależnie ([Porównanie z SJP.pl](Porownanie-z-SJP.pl)).
+Słowa z listy SJP.pl, których nie ma w naszych listach, od najczęstszych w tekstach (korpus KWJP). Po 2000 na listę. SJP.pl jest tu tylko miarą: tych słów nie dopisujemy, a każdą zmianę reguł uzasadniamy niezależnie ([Porównanie z SJP.pl](Porownanie-z-SJP.pl)). Odwrotny kierunek: [Słowa spoza SJP.pl](Slowa-spoza-SJP.pl).
 
 | | STANDARD | BROAD |
 |---|---:|---:|
