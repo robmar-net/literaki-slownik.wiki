@@ -6,7 +6,7 @@
 
 **Do czego:** słabsze boty. Znają mniej słów, więc grają gorzej w naturalny sposób.
 
-**Jak powstaje:** ta sama metoda co POP, wyższy stały próg punktacji (≥ 0,57370099); pokrywa 94,6% słów w tekstach KWJP. POP0 ⊂ POP ⊂ STANDARD. Próg jest **tymczasowy** (granica wydania pop-v2); docelowy ustali [#6](https://github.com/robmar-net/literaki-slownik/issues/6). [ADR-008](https://github.com/robmar-net/literaki-slownik/blob/main/docs/adr/ADR-008-pop-v3-staly-prog.md)
+**Jak powstaje:** ta sama metoda co POP, wyższy stały próg punktacji (≥ 0,57370099); pokrywa 94,6% słów w tekstach KWJP. POP0 ⊂ POP ⊂ STANDARD. Próg jest **tymczasowy** (granica wydania pop-v2); docelowy ustali [#6](https://github.com/robmar-net/literaki-slownik/issues/6). [ADR-008](https://github.com/robmar-net/literaki-slownik/blob/pop-v3/docs/adr/ADR-008-pop-v3-staly-prog.md)
 
 | przykład | w POP0 |
 |---|---|

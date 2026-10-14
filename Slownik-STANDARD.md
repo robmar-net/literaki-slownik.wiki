@@ -13,7 +13,7 @@
 
 **Wyjątek od dawności:** forma wraca do STANDARD, jeśli ma co najmniej 30 wystąpień zapisanych małymi literami w tekstach nieliterackich KWJP, czyli w prasie i literaturze faktu. Wystąpień z wielkiej litery nie liczymy: „Nowak” nie dowodzi dawnego `nowak` (przybysz). Beletrystykę pomijamy, bo stylizuje. Dzięki temu zostają `wraz`, `ponoć`, `ilekroć`, `niewiasta`, `hospicjum`, choć SGJP oznacza je jako dawne.
 
-**Lista wyjątków (od v30):** 2 382 współczesne formy, które SGJP oznacza jako dawne, a próg 30 wystąpień ich nie ratował, np. `desperacja`, `niezbędnik`, `familia`, `surdut`. Każdy wpis wskazuje jedną analizę SGJP i ma dowód użycia. Lista to edytowalny plik JSON: [`standard-age-exceptions.json`](https://github.com/robmar-net/literaki-slownik/blob/main/config/generator/standard-age-exceptions.json), [jak go zmienić](https://github.com/robmar-net/literaki-slownik/blob/main/docs/generator/wyjatki-dawnosci-standard.md), [#4](https://github.com/robmar-net/literaki-slownik/issues/4).
+**Lista wyjątków (od v30):** 2 382 współczesne formy, które SGJP oznacza jako dawne, a próg 30 wystąpień ich nie ratował, np. `desperacja`, `niezbędnik`, `familia`, `surdut`. Każdy wpis wskazuje jedną analizę SGJP i ma dowód użycia. Lista to edytowalny plik JSON: [`standard-age-exceptions.json`](https://github.com/robmar-net/literaki-slownik/blob/pop-v3/config/generator/standard-age-exceptions.json), [jak go zmienić](https://github.com/robmar-net/literaki-slownik/blob/pop-v3/docs/generator/wyjatki-dawnosci-standard.md), [#4](https://github.com/robmar-net/literaki-slownik/issues/4).
 
 Formy rzadkie, gwarowe, potoczne i środowiskowe zostają, bo nie są błędne ani przestarzałe.
 
