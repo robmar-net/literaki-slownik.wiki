@@ -4,14 +4,14 @@ Słowa z listy SJP.pl, których nie ma w naszych listach, od najczęstszych w te
 
 | | STANDARD | BROAD |
 |---|---:|---:|
-| słowa SJP.pl, których brak | 710 371 | 611 403 |
-| w tym występujące w KWJP | 7 647 | 5 333 |
+| słowa SJP.pl, których brak | 708 102 | 611 405 |
+| w tym występujące w KWJP | 7 202 | 5 333 |
 
 **Kolumny:** „wyst.” — liczba wystąpień formy w KWJP (73 mln słów); „lemat” — hasło SGJP; „powód” — reguła, która odrzuciła słowo, albo „brak w SGJP”. Wystąpienia liczymy po zamianie na małe litery, więc `ewa` liczy też „Ewa”.
 
 ## Brak w STANDARD
 
-Powody wśród 2000 słów: brak w SGJP 745; nazwa własna 537; forma dawna 416; nazwa własna, forma dawna 182; wielka litera 63; marka 14; inne 43.
+Powody wśród 2000 słów: brak w SGJP 807; nazwa własna 556; forma dawna 319; nazwa własna, forma dawna 192; wielka litera 67; marka 14; inne 45.
 
 | # | słowo | wyst. | lemat | powód | w BROAD |
 |---:|---|---:|---|---|---|
@@ -327,1694 +327,1694 @@ Powody wśród 2000 słów: brak w SGJP 745; nazwa własna 537; forma dawna 416;
 | 310 | ateneum | 106 | Ateneum | nazwa własna |  |
 | 311 | krzywonos | 106 | Krzywonos | nazwa własna |  |
 | 312 | majski | 106 |  | brak w SGJP |  |
-| 313 | powiadasz | 106 | powiadać | forma dawna | tak |
-| 314 | saida | 106 |  | brak w SGJP |  |
-| 315 | thompson | 106 |  | brak w SGJP |  |
-| 316 | tora | 106 | Tor, Tora | nazwa własna |  |
-| 317 | czartoryskich | 105 | Czartoryska, Czartoryski | nazwa własna |  |
-| 318 | filipem | 105 | Filip, filip | nazwa własna, forma dawna | tak |
-| 319 | antydumpingowe | 104 |  | brak w SGJP |  |
-| 320 | borowiak | 104 | Borowiak | nazwa własna |  |
-| 321 | limited | 104 |  | brak w SGJP |  |
-| 322 | włocławek | 104 | Włocławek | nazwa własna |  |
-| 323 | grażynę | 103 | Grażyna | nazwa własna |  |
-| 324 | job | 103 | Job, Księga Joba | wielka litera |  |
-| 325 | weronice | 103 | Weronika | nazwa własna |  |
-| 326 | iże | 102 | iże | forma dawna | tak |
-| 327 | januszowi | 102 | Janusz | nazwa własna |  |
-| 328 | piechociński | 102 | Piechociński | nazwa własna |  |
-| 329 | ultra | 102 |  | brak w SGJP |  |
-| 330 | bull | 101 | Bulla | nazwa własna |  |
-| 331 | focha | 101 | Foch | nazwa własna |  |
-| 332 | marysią | 101 | Marysia | nazwa własna |  |
-| 333 | pańci | 101 |  | brak w SGJP |  |
-| 334 | augustem | 100 | August, august | nazwa własna, forma dawna | tak |
-| 335 | jantar | 100 | Jantar, jantar | nazwa własna, forma dawna | tak |
-| 336 | japończyk | 100 | Japończyk | wielka litera |  |
-| 337 | miłoszowi | 100 | Miłosz | nazwa własna |  |
-| 338 | second | 100 |  | brak w SGJP |  |
-| 339 | ew | 99 | Ewa, Ewy, ewentualnie | skrót, nazwa własna |  |
-| 340 | fanpage | 99 |  | brak w SGJP |  |
-| 341 | rollo | 99 | Rolla | nazwa własna |  |
-| 342 | sharon | 99 |  | brak w SGJP |  |
-| 343 | aldis | 98 |  | brak w SGJP |  |
-| 344 | gajda | 98 | Gajda, gajda | nazwa własna, forma dawna | tak |
-| 345 | newtona | 98 | Newton | nazwa własna |  |
-| 346 | superbohaterów | 98 |  | brak w SGJP |  |
-| 347 | bio | 97 |  | brak w SGJP |  |
-| 348 | chazan | 97 | Chazan | nazwa własna |  |
-| 349 | flow | 97 |  | brak w SGJP |  |
-| 350 | oksfordzie | 97 | Oksford | nazwa własna |  |
-| 351 | angoli | 96 | Angol, Angola | wielka litera |  |
-| 352 | bristol | 96 | Bristol | nazwa własna |  |
-| 353 | budda | 95 | Budda | nazwa własna |  |
-| 354 | familia | 95 | familia | forma dawna | tak |
-| 355 | maniek | 95 | Maniek, Mańka, Mańki | nazwa własna, forma dawna | tak |
-| 356 | mel | 95 | Mela | nazwa własna |  |
-| 357 | węgrom | 95 | Węgier, Węgra, Węgry | nazwa własna, forma dawna | tak |
-| 358 | aurora | 94 | Aurora | nazwa własna |  |
-| 359 | essen | 94 | Essen | nazwa własna |  |
-| 360 | jadzi | 94 | Jadzia | nazwa własna |  |
-| 361 | wit | 94 | Wit, Wita, Wity | nazwa własna |  |
-| 362 | gay | 93 | Gay | nazwa własna |  |
-| 363 | sia | 93 | si | forma dawna | tak |
-| 364 | springer | 93 | Springer | nazwa własna |  |
-| 365 | trygon | 93 |  | brak w SGJP |  |
-| 366 | carol | 92 |  | brak w SGJP |  |
-| 367 | wiktorze | 92 | Wiktor, wiktor | nazwa własna, forma dawna | tak |
-| 368 | bridge | 91 |  | brak w SGJP |  |
-| 369 | helenki | 91 | Helenka | nazwa własna |  |
-| 370 | majskiego | 91 |  | brak w SGJP |  |
-| 371 | ozana | 91 |  | brak w SGJP |  |
-| 372 | relokacji | 91 |  | brak w SGJP |  |
-| 373 | aspergera | 90 |  | brak w SGJP |  |
-| 374 | frankensteina | 90 | Frankenstein | nazwa własna |  |
-| 375 | karolinka | 90 | Karolinka | nazwa własna |  |
-| 376 | lisiecki | 90 | Lisiecki | nazwa własna |  |
-| 377 | postsowieckim | 90 |  | brak w SGJP |  |
-| 378 | włochom | 90 | Włoch, Włochy | wielka litera |  |
-| 379 | flis | 89 | Flis, flis | nazwa własna, forma dawna | tak |
-| 380 | outu | 89 |  | brak w SGJP |  |
-| 381 | pandory | 89 | Pandora | nazwa własna |  |
-| 382 | kossakowski | 88 | Kossakowski | nazwa własna |  |
-| 383 | menem | 88 | Men | nazwa własna |  |
-| 384 | sas | 88 | SAS, Sas | nazwa własna |  |
-| 385 | bi | 87 |  | brak w SGJP |  |
-| 386 | figaro | 87 | figaro | forma dawna | tak |
-| 387 | hawajach | 87 | Hawaje | nazwa własna |  |
-| 388 | nastka | 87 | Nastek, Nastka | nazwa własna |  |
-| 389 | afryką | 86 | Afryka | nazwa własna |  |
-| 390 | bang | 86 |  | brak w SGJP |  |
-| 391 | chazana | 86 | Chazan | nazwa własna |  |
-| 392 | hiszpana | 86 | Hiszpan | wielka litera |  |
-| 393 | peszek | 86 | Peszek, Peszka | nazwa własna |  |
-| 394 | blanco | 85 |  | brak w SGJP |  |
-| 395 | cupra | 85 |  | brak w SGJP |  |
-| 396 | dorotką | 85 | Dorotka | nazwa własna |  |
-| 397 | fine | 85 |  | brak w SGJP |  |
-| 398 | maya | 85 | May | nazwa własna |  |
-| 399 | modi | 85 |  | brak w SGJP |  |
-| 400 | prorosyjskie | 85 |  | brak w SGJP |  |
-| 401 | drug | 84 |  | brak w SGJP |  |
-| 402 | focusa | 84 |  | brak w SGJP |  |
-| 403 | grażyną | 84 | Grażyna | nazwa własna |  |
-| 404 | help | 84 |  | brak w SGJP |  |
-| 405 | lambert | 84 | Lambert, Lamberta, lambert | nazwa własna, forma dawna | tak |
-| 406 | podsiadło | 84 | Podsiadło, podsiąść | nazwa własna, forma dawna | tak |
-| 407 | wang | 84 |  | brak w SGJP |  |
-| 408 | zborowski | 84 | Zborowski | nazwa własna |  |
-| 409 | pie | 82 | Pia | nazwa własna |  |
-| 410 | surdut | 82 | surdut | forma dawna | tak |
-| 411 | wszytko | 82 |  | brak w SGJP |  |
-| 412 | bogdanka | 81 | Bogdanek, Bogdanka, bogdanka | nazwa własna, forma dawna | tak |
-| 413 | jednoróg | 81 | Jednoróg, jednoróg | nazwa własna, forma dawna | tak |
-| 414 | oberży | 81 | oberża | forma dawna | tak |
-| 415 | odzienie | 81 | odzienie | forma dawna | tak |
-| 416 | romanowski | 81 | Romanowski | nazwa własna |  |
-| 417 | rudnik | 81 | Rudnik, Rudniki, rudnik | nazwa własna, forma dawna | tak |
-| 418 | sandy | 81 |  | brak w SGJP |  |
-| 419 | wania | 81 | Wania, Wanio | nazwa własna |  |
-| 420 | abby | 80 | Abba, abba | nazwa własna, forma dawna | tak |
-| 421 | cannabis | 80 |  | brak w SGJP |  |
-| 422 | legal | 80 |  | brak w SGJP |  |
-| 423 | niezbędnik | 80 | niezbędnik | forma dawna | tak |
-| 424 | penny | 80 |  | brak w SGJP |  |
-| 425 | sajgon | 80 | Sajgon | nazwa własna |  |
-| 426 | tab | 80 | TAB, tabela | skrót, wielka litera |  |
-| 427 | żurawski | 80 | Żurawski | nazwa własna |  |
-| 428 | helenko | 79 | Helenka | nazwa własna |  |
-| 429 | krokusowej | 79 |  | brak w SGJP |  |
-| 430 | lolita | 79 | Lolita | nazwa własna |  |
-| 431 | lolity | 79 | Lolita | nazwa własna |  |
-| 432 | manchesterze | 79 | Manchester | nazwa własna |  |
-| 433 | rataj | 79 | Rataj, Rataje, rataj | nazwa własna, forma dawna | tak |
-| 434 | total | 79 |  | brak w SGJP |  |
-| 435 | warszawianka | 79 | Warszawianka, warszawianka | mieszkaniec (wielka litera od 2026), nazwa własna |  |
-| 436 | warszawianki | 79 | Warszawianka, warszawianka | mieszkaniec (wielka litera od 2026), nazwa własna |  |
-| 437 | kongo | 78 | Kongo | nazwa własna |  |
-| 438 | frankenstein | 77 | Frankenstein | nazwa własna |  |
-| 439 | prawił | 77 | prawić | forma dawna | tak |
-| 440 | regon | 77 | REGON | wielka litera |  |
-| 441 | han | 76 | Han, han | nazwa własna, forma dawna | tak |
-| 442 | ikar | 76 | Ikar | nazwa własna |  |
-| 443 | januszu | 76 | Janusz | nazwa własna |  |
-| 444 | kamp | 76 | Kampa | nazwa własna |  |
-| 445 | małachowskiego | 76 | Małachowski | nazwa własna |  |
-| 446 | sensei | 76 |  | brak w SGJP |  |
-| 447 | synowiec | 76 | Synowiec, synowiec | nazwa własna, forma dawna | tak |
-| 448 | bogdanem | 75 | Bogdan, bogdan | nazwa własna, forma dawna | tak |
-| 449 | dans | 75 |  | brak w SGJP |  |
-| 450 | helmut | 75 | Helmut | nazwa własna |  |
-| 451 | kaleta | 75 | Kaleta, kaleta | nazwa własna, forma dawna | tak |
-| 452 | lounge | 75 |  | brak w SGJP |  |
-| 453 | nazad | 75 | nazad | forma dawna | tak |
-| 454 | ups | 75 | UPS | wielka litera |  |
-| 455 | abba | 74 | ABBA, Abba, abba | nazwa własna, forma dawna | tak |
-| 456 | achillesa | 74 | Achilles | nazwa własna |  |
-| 457 | double | 74 |  | brak w SGJP |  |
-| 458 | handball | 74 |  | brak w SGJP |  |
-| 459 | hip | 74 |  | brak w SGJP |  |
-| 460 | kentucky | 74 |  | brak w SGJP |  |
-| 461 | krupniczej | 74 | krupniczy | forma dawna | tak |
-| 462 | personal | 74 |  | brak w SGJP |  |
-| 463 | szwajcarów | 74 | Szwajcar, szwajcar | wielka litera, forma dawna | tak |
-| 464 | łabunie | 74 | Łabunie, Łabuń | nazwa własna |  |
-| 465 | abdul | 73 |  | brak w SGJP |  |
-| 466 | kali | 73 | Kal, Kala, Kali | nazwa własna, forma dawna | tak |
-| 467 | nilu | 73 | Nil | nazwa własna |  |
-| 468 | rebeka | 73 | Rebeka | nazwa własna |  |
-| 469 | krawczyka | 72 | Krawczyk, krawczyk | nazwa własna, forma dawna | tak |
-| 470 | kumite | 72 |  | brak w SGJP |  |
-| 471 | leutnant | 72 |  | brak w SGJP |  |
-| 472 | solar | 72 |  | brak w SGJP |  |
-| 473 | tera | 72 | terać | forma dawna | tak |
-| 474 | ekscytacją | 71 | ekscytacja | forma dawna | tak |
-| 475 | leśniak | 71 | Leśniak | nazwa własna |  |
-| 476 | marianki | 71 | Marianek, Marianka, Marianki | nazwa własna |  |
-| 477 | morgenstern | 71 |  | brak w SGJP |  |
-| 478 | ny | 71 |  | brak w SGJP |  |
-| 479 | prometeusz | 71 | Prometeusz | nazwa własna |  |
-| 480 | rozalii | 71 | Rozalia | nazwa własna |  |
-| 481 | tipo | 71 | tipo | marka |  |
-| 482 | brytyjczyka | 70 | Brytyjczyk | wielka litera |  |
-| 483 | nil | 70 | Nil | nazwa własna |  |
-| 484 | pitt | 70 |  | brak w SGJP |  |
-| 485 | taszka | 70 |  | brak w SGJP |  |
-| 486 | uuu | 70 |  | brak w SGJP |  |
-| 487 | ślązak | 70 | Ślązak | wielka litera |  |
-| 488 | bobby | 69 |  | brak w SGJP |  |
-| 489 | cabrio | 69 |  | brak w SGJP |  |
-| 490 | jaruga | 69 | Jaruga, jaruga | nazwa własna, forma dawna | tak |
-| 491 | królewca | 69 | Królewiec | nazwa własna |  |
-| 492 | sasa | 69 | Sas | nazwa własna |  |
-| 493 | skarbek | 69 | Skarbek, Skarbka, skarbek | nazwa własna, forma dawna | tak |
-| 494 | włochem | 69 | Włoch | wielka litera |  |
-| 495 | ewo | 68 | Ewa | nazwa własna |  |
-| 496 | gaga | 68 |  | brak w SGJP |  |
-| 497 | ksenia | 68 | Ksenia, Kseń | nazwa własna |  |
-| 498 | mercedesy | 68 | mercedes | marka |  |
-| 499 | pentagonu | 68 | Pentagon, pentagon | nazwa własna, forma dawna | tak |
-| 500 | anielka | 67 | Anielka | nazwa własna |  |
-| 501 | brytyjczykami | 67 | Brytyjczyk | wielka litera |  |
-| 502 | cruiser | 67 |  | brak w SGJP |  |
-| 503 | desperacja | 67 | desperacja | forma dawna | tak |
-| 504 | imperial | 67 | Imperial | nazwa własna |  |
-| 505 | kitty | 67 | Kitta | nazwa własna |  |
-| 506 | sojuz | 67 | Sojuz | nazwa własna |  |
-| 507 | trzykroć | 67 | trzykroć | forma dawna | tak |
-| 508 | uta | 67 |  | brak w SGJP |  |
-| 509 | brytyjczykom | 66 | Brytyjczyk | wielka litera |  |
-| 510 | czartoryskiego | 66 | Czartoryski | nazwa własna |  |
-| 511 | hackney | 66 |  | brak w SGJP |  |
-| 512 | hawaje | 66 | Hawaje | nazwa własna |  |
-| 513 | mirror | 66 |  | brak w SGJP |  |
-| 514 | neoliberalnego | 66 |  | brak w SGJP |  |
-| 515 | petar | 66 |  | brak w SGJP |  |
-| 516 | sherlock | 66 | Sherlock | nazwa własna |  |
-| 517 | streamu | 66 |  | brak w SGJP |  |
-| 518 | superbohatera | 66 |  | brak w SGJP |  |
-| 519 | aliści | 65 | aliści | forma dawna | tak |
-| 520 | bawialni | 65 | bawialnia, bawialny | forma dawna | tak |
-| 521 | gan | 65 | Gan, Gana, Gany | nazwa własna |  |
-| 522 | inków | 65 | Inka | nazwa własna |  |
-| 523 | newton | 65 | Newton | nazwa własna |  |
-| 524 | sand | 65 | Sand | nazwa własna |  |
-| 525 | blachodachówki | 64 |  | brak w SGJP |  |
-| 526 | donem | 64 | Don | nazwa własna |  |
-| 527 | filipowi | 64 | Filip, filip | nazwa własna, forma dawna | tak |
-| 528 | highway | 64 |  | brak w SGJP |  |
-| 529 | jopek | 64 | Jopek, jopka | nazwa własna, forma dawna | tak |
-| 530 | prorodzinnej | 64 |  | brak w SGJP |  |
-| 531 | wydyszał | 64 | wydyszać, wydyszeć | forma dawna | tak |
-| 532 | zyga | 64 | Zyga, zygać | nazwa własna, forma dawna | tak |
-| 533 | dona | 63 |  | brak w SGJP |  |
-| 534 | dwakroć | 63 | dwakroć | forma dawna | tak |
-| 535 | kaina | 63 | Kain | nazwa własna |  |
-| 536 | koreańczyków | 63 | Koreańczyk | wielka litera |  |
-| 537 | lolę | 63 |  | brak w SGJP |  |
-| 538 | odczepnego | 63 | odczepne, odczepny | forma dawna | tak |
-| 539 | prime | 63 |  | brak w SGJP |  |
-| 540 | rybiński | 63 | Rybiński | nazwa własna |  |
-| 541 | achilles | 62 | Achilles | nazwa własna |  |
-| 542 | bukowinie | 62 | Bukowina, bukowina | nazwa własna, forma dawna | tak |
-| 543 | charme | 62 |  | brak w SGJP |  |
-| 544 | community | 62 |  | brak w SGJP |  |
-| 545 | definitor | 62 | definitor | forma dawna | tak |
-| 546 | fus | 62 | Fus, fus | nazwa własna, forma dawna | tak |
-| 547 | gate | 62 |  | brak w SGJP |  |
-| 548 | glamour | 62 |  | brak w SGJP |  |
-| 549 | owocowo | 62 | owocowy | cząstka niesamodzielna |  |
-| 550 | pantałyku | 62 | pantałyk | forma dawna | tak |
-| 551 | podhale | 62 | Podhale | nazwa własna |  |
-| 552 | podorędziu | 62 | podorędzie | forma dawna | tak |
-| 553 | szymborską | 62 | Szymborska | nazwa własna |  |
-| 554 | białas | 61 | Białas, Białasy | nazwa własna |  |
-| 555 | bip | 61 |  | brak w SGJP |  |
-| 556 | brytyjka | 61 | Brytyjka | wielka litera |  |
-| 557 | bukowiny | 61 | Bukowina, Bukowiny, bukowina | nazwa własna, forma dawna | tak |
-| 558 | chia | 61 |  | brak w SGJP |  |
-| 559 | chor | 61 |  | brak w SGJP |  |
-| 560 | jakoż | 61 | jakoż | forma dawna | tak |
-| 561 | miecznikowski | 61 | Miecznikowski, miecznikowski | nazwa własna, forma dawna | tak |
-| 562 | odzienia | 61 | odzienie | forma dawna | tak |
-| 563 | postsowieckiej | 61 |  | brak w SGJP |  |
-| 564 | aua | 60 |  | brak w SGJP |  |
-| 565 | bondzie | 60 | Bonda, Bondzio | nazwa własna |  |
-| 566 | comics | 60 |  | brak w SGJP |  |
-| 567 | far | 60 | Fara, far, fara | nazwa własna, forma dawna | tak |
-| 568 | intermodalnych | 60 |  | brak w SGJP |  |
-| 569 | jałocha | 60 | Jałocha | nazwa własna |  |
-| 570 | luny | 60 | luna | forma dawna | tak |
-| 571 | panek | 60 | Panek, Panki, panek | nazwa własna, forma dawna | tak |
-| 572 | pank | 60 |  | brak w SGJP |  |
-| 573 | polaczek | 60 | Polaczek | nazwa własna |  |
-| 574 | proekologiczne | 60 |  | brak w SGJP |  |
-| 575 | romea | 60 | Romeo | nazwa własna |  |
-| 576 | tarzan | 60 | Tarzan | nazwa własna |  |
-| 577 | wychudzona | 60 | wychudzić | forma dawna | tak |
-| 578 | brackiej | 59 | Bracka, bracki | nazwa własna, forma dawna | tak |
-| 579 | deng | 59 |  | brak w SGJP |  |
-| 580 | gdula | 59 | Gdula | nazwa własna |  |
-| 581 | kazi | 59 | Kazia, kazić | nazwa własna, forma dawna | tak |
-| 582 | kuczma | 59 | Kuczma, kuczma | nazwa własna, forma dawna | tak |
-| 583 | pentagon | 59 | Pentagon, pentagon | nazwa własna, forma dawna | tak |
-| 584 | sterna | 59 | Stern, Sterna | nazwa własna |  |
-| 585 | zbójców | 59 | zbójca | forma dawna | tak |
-| 586 | ayahuaski | 58 |  | brak w SGJP |  |
-| 587 | grażynie | 58 | Grażyna | nazwa własna |  |
-| 588 | ikara | 58 | Ikar | nazwa własna |  |
-| 589 | królewcu | 58 | Królewiec | nazwa własna |  |
-| 590 | mmm | 58 |  | brak w SGJP |  |
-| 591 | pon | 58 | Pona | nazwa własna |  |
-| 592 | postsowieckiego | 58 |  | brak w SGJP |  |
-| 593 | sherlocka | 58 | Sherlock | nazwa własna |  |
-| 594 | sokołowa | 58 | Sokołow, Sokołowo, Sokołów | nazwa własna |  |
-| 595 | toi | 58 |  | brak w SGJP |  |
-| 596 | wege | 58 |  | brak w SGJP |  |
-| 597 | angeliki | 57 | Angelico, Angelika | nazwa własna |  |
-| 598 | eastern | 57 |  | brak w SGJP |  |
-| 599 | iwanem | 57 | Iwan | nazwa własna |  |
-| 600 | kasztelanka | 57 | kasztelanka | forma dawna | tak |
-| 601 | niewiastę | 57 | niewiasta | forma dawna | tak |
-| 602 | oiom | 57 |  | brak w SGJP |  |
-| 603 | oskarowi | 57 | Oskar | nazwa własna |  |
-| 604 | półmaraton | 57 |  | brak w SGJP |  |
-| 605 | track | 57 | Track | nazwa własna |  |
-| 606 | zielnej | 57 | zielny | forma dawna | tak |
-| 607 | agatka | 56 | Agatka | nazwa własna |  |
-| 608 | amelię | 56 | Amelia | nazwa własna |  |
-| 609 | biogazowni | 56 |  | brak w SGJP |  |
-| 610 | buga | 56 | Bug, Buga | nazwa własna |  |
-| 611 | cayenne | 56 |  | brak w SGJP |  |
-| 612 | depo | 56 | Depa, Depo, depo | nazwa własna, forma dawna | tak |
-| 613 | dirty | 56 |  | brak w SGJP |  |
-| 614 | dobył | 56 | dobyć | forma dawna | tak |
-| 615 | engine | 56 |  | brak w SGJP |  |
-| 616 | prawić | 56 | prawić | forma dawna | tak |
-| 617 | rozstaju | 56 | rozstaj | forma dawna | tak |
-| 618 | startup | 56 |  | brak w SGJP |  |
-| 619 | wieczorka | 56 | Wieczorek | nazwa własna |  |
-| 620 | bias | 55 | Bias | nazwa własna |  |
-| 621 | bundeswehry | 55 | Bundeswehra | nazwa własna |  |
-| 622 | bursa | 55 | Bursa, bursa | nazwa własna, forma dawna | tak |
-| 623 | butlera | 55 | Butler | nazwa własna |  |
-| 624 | cruise | 55 | Cruise | nazwa własna |  |
-| 625 | erasmus | 55 |  | brak w SGJP |  |
-| 626 | gorzałki | 55 | Gorzałek, Gorzałka, gorzałka | nazwa własna, forma dawna | tak |
-| 627 | graala | 55 |  | brak w SGJP |  |
-| 628 | kiss | 55 |  | brak w SGJP |  |
-| 629 | kossaka | 55 | Kossak | nazwa własna |  |
-| 630 | mercedesów | 55 | mercedes | marka |  |
-| 631 | moczar | 55 | Moczar, Moczary, moczar | nazwa własna, forma dawna | tak |
-| 632 | neoliberalnych | 55 |  | brak w SGJP |  |
-| 633 | piróg | 55 | Piróg, piróg | nazwa własna, forma dawna | tak |
-| 634 | seby | 55 |  | brak w SGJP |  |
-| 635 | tyn | 55 | tyn, tyna | forma dawna | tak |
-| 636 | adidasa | 54 | adidas | marka |  |
-| 637 | engineering | 54 |  | brak w SGJP |  |
-| 638 | eurowyborach | 54 |  | brak w SGJP |  |
-| 639 | foch | 54 | Foch | nazwa własna |  |
-| 640 | franta | 54 | Frant, frant | nazwa własna, forma dawna | tak |
-| 641 | iwanie | 54 | Iwan | nazwa własna |  |
-| 642 | kain | 54 | Kain | nazwa własna |  |
-| 643 | kamasze | 54 | Kamasz, Kamasze, kamasz | nazwa własna, forma dawna | tak |
-| 644 | koloseum | 54 | Koloseum | nazwa własna |  |
-| 645 | koranie | 54 | Koran | nazwa własna |  |
-| 646 | letnisko | 54 | Letnisko, letnisko | nazwa własna, forma dawna | tak |
-| 647 | talmudzie | 54 | Talmud | nazwa własna |  |
-| 648 | wparował | 54 | wparować | forma dawna | tak |
-| 649 | adidas | 53 | adidas | marka |  |
-| 650 | brześć | 53 | Brzeście, Brześć | nazwa własna |  |
-| 651 | dystrykcie | 53 | dystrykt | forma dawna | tak |
-| 652 | hustle | 53 |  | brak w SGJP |  |
-| 653 | kasztelanic | 53 | kasztelanic | forma dawna | tak |
-| 654 | slim | 53 |  | brak w SGJP |  |
-| 655 | szarek | 53 | Szarek, Szarki | nazwa własna |  |
-| 656 | wronkach | 53 | Wronek, Wronka, Wronki | nazwa własna |  |
-| 657 | zborowskiego | 53 | Zborowski, Zborowskie | nazwa własna |  |
-| 658 | bambino | 52 |  | brak w SGJP |  |
-| 659 | buchalter | 52 | buchalter | forma dawna | tak |
-| 660 | cepelii | 52 | Cepelia | nazwa własna |  |
-| 661 | daga | 52 | daga | forma dawna | tak |
-| 662 | eugenii | 52 | Eugenia | nazwa własna |  |
-| 663 | gwinta | 52 |  | brak w SGJP |  |
-| 664 | hezbollahu | 52 | Hezbollah | nazwa własna |  |
-| 665 | moby | 52 |  | brak w SGJP |  |
-| 666 | offshore | 52 |  | brak w SGJP |  |
-| 667 | piter | 52 | Piter, Pitera, piter | nazwa własna, forma dawna | tak |
-| 668 | splitu | 52 |  | brak w SGJP |  |
-| 669 | szczętu | 52 | szcząt, szczęt | forma dawna | tak |
-| 670 | szopen | 52 | Szopen | nazwa własna |  |
-| 671 | teneryfie | 52 | Teneryfa, teneryfa | nazwa własna, forma dawna | tak |
-| 672 | trzypunktowe | 52 |  | brak w SGJP |  |
-| 673 | ćwik | 52 | Ćwik, ćwik | nazwa własna, forma dawna | tak |
-| 674 | żywnie | 52 | Żywno, żywnie | nazwa własna, forma dawna | tak |
-| 675 | aldo | 51 |  | brak w SGJP |  |
-| 676 | bogdanki | 51 | Bogdanek, Bogdanka, Bogdanki | nazwa własna, forma dawna | tak |
-| 677 | dirkowi | 51 |  | brak w SGJP |  |
-| 678 | japończyka | 51 | Japończyk | wielka litera |  |
-| 679 | jednako | 51 | jednaki, jednako | forma dawna | tak |
-| 680 | kato | 51 | Kata, Kato | nazwa własna |  |
-| 681 | kazoo | 51 |  | brak w SGJP |  |
-| 682 | lamentowała | 51 | lamentować | forma dawna | tak |
-| 683 | ledowe | 51 |  | brak w SGJP |  |
-| 684 | oksfordu | 51 | Oksford | nazwa własna |  |
-| 685 | shopping | 51 |  | brak w SGJP |  |
-| 686 | srebrno | 51 | srebrno, srebrny | cząstka niesamodzielna, forma dawna | tak |
-| 687 | sylwka | 51 | Sylwek | nazwa własna |  |
-| 688 | szacowny | 51 | szacowny | forma dawna | tak |
-| 689 | szwedka | 51 | Szwedek, Szwedka | wielka litera |  |
-| 690 | torę | 51 | Tora | nazwa własna |  |
-| 691 | trading | 51 |  | brak w SGJP |  |
-| 692 | wybranką | 51 | wybranka | forma dawna | tak |
-| 693 | boć | 50 | Boć | nazwa własna |  |
-| 694 | chen | 50 |  | brak w SGJP |  |
-| 695 | display | 50 |  | brak w SGJP |  |
-| 696 | donna | 50 | donna | forma dawna | tak |
-| 697 | esa | 50 |  | brak w SGJP |  |
-| 698 | kampu | 50 |  | brak w SGJP |  |
-| 699 | piechocińskiego | 50 | Piechociński | nazwa własna |  |
-| 700 | piekarczyk | 50 | Piekarczyk, piekarczyk | nazwa własna, forma dawna | tak |
-| 701 | schetynówek | 50 |  | brak w SGJP |  |
-| 702 | skonfundowany | 50 | skonfundować | forma dawna | tak |
-| 703 | strong | 50 |  | brak w SGJP |  |
-| 704 | toro | 50 | Tora | nazwa własna |  |
-| 705 | augustowi | 49 | August, august | nazwa własna, forma dawna | tak |
-| 706 | bolesławca | 49 | Bolesławiec | nazwa własna |  |
-| 707 | dwoił | 49 | dwoić | forma dawna | tak |
-| 708 | french | 49 |  | brak w SGJP |  |
-| 709 | gif | 49 |  | brak w SGJP |  |
-| 710 | guwernantki | 49 | guwernantka | forma dawna | tak |
-| 711 | liberty | 49 | Libert | nazwa własna |  |
-| 712 | maczka | 49 | Maczek | nazwa własna |  |
-| 713 | małachowski | 49 | Małachowski | nazwa własna |  |
-| 714 | miele | 49 | Miela, mleć | nazwa własna, forma dawna | tak |
-| 715 | mirko | 49 | Mirka | nazwa własna |  |
-| 716 | ośmiorniczki | 49 |  | brak w SGJP |  |
-| 717 | poraj | 49 | Poraj, poraić, porać | nazwa własna, forma dawna | tak |
-| 718 | schadenfreude | 49 |  | brak w SGJP |  |
-| 719 | sub | 49 |  | brak w SGJP |  |
-| 720 | surducie | 49 | surdut | forma dawna | tak |
-| 721 | szwajcara | 49 | Szwajcar, szwajcar | wielka litera, forma dawna | tak |
-| 722 | try | 49 |  | brak w SGJP |  |
-| 723 | włochach | 49 | Włoch, Włochy | wielka litera |  |
-| 724 | adidasach | 48 | adidas | marka |  |
-| 725 | antydumpingowym | 48 |  | brak w SGJP |  |
-| 726 | bursie | 48 | Bursa, bursa | nazwa własna, forma dawna | tak |
-| 727 | desperacją | 48 | desperacja | forma dawna | tak |
-| 728 | ez | 48 | Księga Ezechiela | skrót, wielka litera |  |
-| 729 | guwernantka | 48 | guwernantka | forma dawna | tak |
-| 730 | hebrajczyków | 48 | Hebrajczyk, hebrajczyk | wielka litera, forma dawna | tak |
-| 731 | kolejowo | 48 | kolejowy | cząstka niesamodzielna |  |
-| 732 | nadobne | 48 | Nadobna, Nadobny, nadobny | nazwa własna, forma dawna | tak |
-| 733 | oblubienicy | 48 | oblubienica | forma dawna | tak |
-| 734 | posturą | 48 | postura | forma dawna | tak |
-| 735 | prywatki | 48 | prywatka | forma dawna | tak |
-| 736 | próżnicy | 48 | próżnica | forma dawna | tak |
-| 737 | siedzisku | 48 | siedzisko | forma dawna | tak |
-| 738 | tutu | 48 |  | brak w SGJP |  |
-| 739 | zdunek | 48 | Zdunek, Zdunki | nazwa własna |  |
-| 740 | ślązaka | 48 | Ślązak | wielka litera |  |
-| 741 | atencji | 47 | atencja | forma dawna | tak |
-| 742 | bondy | 47 | Bonda | nazwa własna |  |
-| 743 | brut | 47 |  | brak w SGJP |  |
-| 744 | dobywa | 47 | dobywać | forma dawna | tak |
-| 745 | doors | 47 |  | brak w SGJP |  |
-| 746 | drift | 47 |  | brak w SGJP |  |
-| 747 | dubiel | 47 | Dubiel, Dubiela, dubiel | nazwa własna, forma dawna | tak |
-| 748 | karnes | 47 |  | brak w SGJP |  |
-| 749 | noise | 47 |  | brak w SGJP |  |
-| 750 | podołku | 47 | podołek | forma dawna | tak |
-| 751 | pss | 47 | PSS | nazwa własna |  |
-| 752 | półmaratonie | 47 |  | brak w SGJP |  |
-| 753 | safe | 47 |  | brak w SGJP |  |
-| 754 | short | 47 |  | brak w SGJP |  |
-| 755 | sojuza | 47 | Sojuz | nazwa własna |  |
-| 756 | takowej | 47 | takowy | forma dawna | tak |
-| 757 | transnarodowych | 47 |  | brak w SGJP |  |
-| 758 | łubieński | 47 | Łubieński | nazwa własna |  |
-| 759 | deo | 46 |  | brak w SGJP |  |
-| 760 | dinozaura | 46 | dinozaur | forma dawna | tak |
-| 761 | elektrośmieci | 46 |  | brak w SGJP |  |
-| 762 | etno | 46 | Etna | nazwa własna |  |
-| 763 | fides | 46 | Fides | nazwa własna |  |
-| 764 | helmuta | 46 | Helmut | nazwa własna |  |
-| 765 | kong | 46 | Kongo | nazwa własna |  |
-| 766 | marianka | 46 | Marianek, Marianka | nazwa własna |  |
-| 767 | panoptykon | 46 | panoptykon | forma dawna | tak |
-| 768 | rebeki | 46 | Rebeka | nazwa własna |  |
-| 769 | sardara | 46 |  | brak w SGJP |  |
-| 770 | szarmach | 46 | Szarmach | nazwa własna |  |
-| 771 | szuba | 46 | Szuba, szuba | nazwa własna, forma dawna | tak |
-| 772 | watergate | 46 | Watergate | nazwa własna |  |
-| 773 | żarki | 46 | Żarek, Żarka, Żarki | nazwa własna, forma dawna | tak |
-| 774 | adolescentów | 45 |  | brak w SGJP |  |
-| 775 | autoprezentacji | 45 |  | brak w SGJP |  |
-| 776 | fidżi | 45 |  | brak w SGJP |  |
-| 777 | floating | 45 |  | brak w SGJP |  |
-| 778 | freak | 45 |  | brak w SGJP |  |
-| 779 | laboratory | 45 |  | brak w SGJP |  |
-| 780 | meli | 45 | Mela | nazwa własna |  |
-| 781 | neoliberalna | 45 |  | brak w SGJP |  |
-| 782 | nous | 45 |  | brak w SGJP |  |
-| 783 | oberżysta | 45 | oberżysta | forma dawna | tak |
-| 784 | planszówki | 45 |  | brak w SGJP |  |
-| 785 | posturze | 45 | postura | forma dawna | tak |
-| 786 | prorodzinną | 45 |  | brak w SGJP |  |
-| 787 | redefinicji | 45 |  | brak w SGJP |  |
-| 788 | sklepikarza | 45 | sklepikarz | forma dawna | tak |
-| 789 | sukiennic | 45 | Sukiennice, sukiennica | nazwa własna, forma dawna | tak |
-| 790 | transpłciowych | 45 |  | brak w SGJP |  |
-| 791 | wellness | 45 |  | brak w SGJP |  |
-| 792 | wprzódy | 45 | wprzódy | forma dawna | tak |
-| 793 | węgra | 45 | Węgier, Węgra, węgier | nazwa własna, forma dawna | tak |
-| 794 | arche | 44 |  | brak w SGJP |  |
-| 795 | caddy | 44 |  | brak w SGJP |  |
-| 796 | corner | 44 |  | brak w SGJP |  |
-| 797 | drama | 44 | drama | forma dawna | tak |
-| 798 | gi | 44 |  | brak w SGJP |  |
-| 799 | hat | 44 | Hat | nazwa własna |  |
-| 800 | jareckiego | 44 | Jarecki | nazwa własna |  |
-| 801 | jonaszem | 44 | Jonasz | nazwa własna |  |
-| 802 | kraft | 44 | Kraft | nazwa własna |  |
-| 803 | liftback | 44 |  | brak w SGJP |  |
-| 804 | marnotrawny | 44 | marnotrawny | forma dawna | tak |
-| 805 | ponaddwukrotnie | 44 |  | brak w SGJP |  |
-| 806 | prorosyjskiej | 44 |  | brak w SGJP |  |
-| 807 | rumun | 44 | Rumun | wielka litera |  |
-| 808 | salisbury | 44 |  | brak w SGJP |  |
-| 809 | superbohater | 44 |  | brak w SGJP |  |
-| 810 | superbohaterem | 44 |  | brak w SGJP |  |
-| 811 | terminatora | 44 | terminator | forma dawna | tak |
-| 812 | westa | 44 | westa | forma dawna | tak |
-| 813 | buba | 43 | Buba | nazwa własna |  |
-| 814 | czipsy | 43 |  | brak w SGJP |  |
-| 815 | desperację | 43 | desperacja | forma dawna | tak |
-| 816 | disneyland | 43 | Disneyland | nazwa własna |  |
-| 817 | dwoi | 43 | dwoić | forma dawna | tak |
-| 818 | fortunata | 43 | Fortunat, Fortunata, fortunat | nazwa własna, forma dawna | tak |
-| 819 | gina | 43 |  | brak w SGJP |  |
-| 820 | hokkaido | 43 |  | brak w SGJP |  |
-| 821 | japończykom | 43 | Japończyk | wielka litera |  |
-| 822 | koreańczyk | 43 | Koreańczyk | wielka litera |  |
-| 823 | kossakowskiej | 43 | Kossakowska | nazwa własna |  |
-| 824 | kędy | 43 | kędy | forma dawna | tak |
-| 825 | manchesterem | 43 | Manchester | nazwa własna |  |
-| 826 | międzygminnego | 43 |  | brak w SGJP |  |
-| 827 | negocjator | 43 | negocjator | forma dawna | tak |
-| 828 | neoliberalny | 43 |  | brak w SGJP |  |
-| 829 | półmaratonu | 43 |  | brak w SGJP |  |
-| 830 | romanowska | 43 | Romanowska | nazwa własna |  |
-| 831 | takową | 43 | takowy | forma dawna | tak |
-| 832 | apart | 42 |  | brak w SGJP |  |
-| 833 | auguście | 42 | August, Augusta, august | nazwa własna, forma dawna | tak |
-| 834 | bogdanowi | 42 | Bogdan, bogdan | nazwa własna, forma dawna | tak |
-| 835 | bohema | 42 | bohema | forma dawna | tak |
-| 836 | bolesławcu | 42 | Bolesławiec | nazwa własna |  |
-| 837 | brrr | 42 |  | brak w SGJP |  |
-| 838 | eurogrupy | 42 |  | brak w SGJP |  |
-| 839 | farze | 42 | Fara, far, fara | nazwa własna, forma dawna | tak |
-| 840 | forward | 42 |  | brak w SGJP |  |
-| 841 | insider | 42 |  | brak w SGJP |  |
-| 842 | manualem | 42 |  | brak w SGJP |  |
-| 843 | mau | 42 |  | brak w SGJP |  |
-| 844 | mezalians | 42 | mezalians | forma dawna | tak |
-| 845 | mileny | 42 | Milena | nazwa własna |  |
-| 846 | morgana | 42 | Morgan | nazwa własna |  |
-| 847 | niewiastą | 42 | niewiasta | forma dawna | tak |
-| 848 | pohybel | 42 | pohybel | forma dawna | tak |
-| 849 | powiadali | 42 | powiadać | forma dawna | tak |
-| 850 | surduta | 42 | surdut | forma dawna | tak |
-| 851 | trek | 42 |  | brak w SGJP |  |
-| 852 | ulissesa | 42 | Ulisses | nazwa własna |  |
-| 853 | wii | 42 | Wija | nazwa własna |  |
-| 854 | żegoty | 42 | Żegota, Żegoty | nazwa własna |  |
-| 855 | agatki | 41 | Agatka | nazwa własna |  |
-| 856 | alę | 41 | Ala | nazwa własna |  |
-| 857 | bondem | 41 |  | brak w SGJP |  |
-| 858 | disneylandu | 41 | Disneyland | nazwa własna |  |
-| 859 | florin | 41 |  | brak w SGJP |  |
-| 860 | hezbollah | 41 | Hezbollah | nazwa własna |  |
-| 861 | hifem | 41 |  | brak w SGJP |  |
-| 862 | kiego | 41 | ki | forma dawna | tak |
-| 863 | kmieć | 41 | Kmieć, kmieć | nazwa własna, forma dawna | tak |
-| 864 | komi | 41 |  | brak w SGJP |  |
-| 865 | królak | 41 | Królak | nazwa własna |  |
-| 866 | kwinkunks | 41 | kwinkunks | forma dawna | tak |
-| 867 | marchewa | 41 | Marchewa | nazwa własna |  |
-| 868 | padre | 41 |  | brak w SGJP |  |
-| 869 | pitta | 41 |  | brak w SGJP |  |
-| 870 | pizdu | 41 |  | brak w SGJP |  |
-| 871 | posturę | 41 | postura | forma dawna | tak |
-| 872 | rzezimieszków | 41 | rzezimieszek | forma dawna | tak |
-| 873 | sotni | 41 | sotnia | forma dawna | tak |
-| 874 | temida | 41 | Temida | nazwa własna |  |
-| 875 | ultima | 41 |  | brak w SGJP |  |
-| 876 | wiki | 41 | Wika | nazwa własna |  |
-| 877 | wychudzoną | 41 | wychudzić | forma dawna | tak |
-| 878 | łabędzki | 41 | Łabędzki | nazwa własna |  |
-| 879 | antropocenu | 40 |  | brak w SGJP |  |
-| 880 | antybakteryjne | 40 |  | brak w SGJP |  |
-| 881 | augustów | 40 | August, Augustowo, Augustów | nazwa własna, forma dawna | tak |
-| 882 | autopromocji | 40 |  | brak w SGJP |  |
-| 883 | bolkiem | 40 | Bolc, Bolek, Bolko | nazwa własna |  |
-| 884 | county | 40 |  | brak w SGJP |  |
-| 885 | cyrograf | 40 | cyrograf | forma dawna | tak |
-| 886 | desperat | 40 | desperat | forma dawna | tak |
-| 887 | gminu | 40 | gmin | forma dawna | tak |
-| 888 | grid | 40 |  | brak w SGJP |  |
-| 889 | homolobby | 40 |  | brak w SGJP |  |
-| 890 | krakusa | 40 | Krakus, krakus | mieszkaniec (wielka litera od 2026), nazwa własna |  |
-| 891 | marceliny | 40 | Marcelin, Marcelina | nazwa własna |  |
-| 892 | mindfulness | 40 |  | brak w SGJP |  |
-| 893 | naście | 40 | Nast, naście | nazwa własna, forma dawna | tak |
-| 894 | prozdrowotne | 40 |  | brak w SGJP |  |
-| 895 | siemensa | 40 | Siemens | nazwa własna |  |
-| 896 | startupy | 40 |  | brak w SGJP |  |
-| 897 | sukiennicach | 40 | Sukiennice, sukiennica | nazwa własna, forma dawna | tak |
-| 898 | szopena | 40 | Szopen | nazwa własna |  |
-| 899 | temidy | 40 | Temida | nazwa własna |  |
-| 900 | węgrem | 40 | Węgier, węgier | nazwa własna, forma dawna | tak |
-| 901 | włodarek | 40 | Włodarek, Włodarka | nazwa własna |  |
-| 902 | zbój | 40 | zbój | forma dawna | tak |
-| 903 | ługańska | 40 | Ługańsk | nazwa własna |  |
-| 904 | ślązakiem | 40 | Ślązak | wielka litera |  |
-| 905 | agile | 39 |  | brak w SGJP |  |
-| 906 | barbera | 39 |  | brak w SGJP |  |
-| 907 | biurowo | 39 | biurowy | cząstka niesamodzielna |  |
-| 908 | bolesławiec | 39 | Bolesławiec | nazwa własna |  |
-| 909 | breaking | 39 |  | brak w SGJP |  |
-| 910 | chrobrym | 39 | chrobry | forma dawna | tak |
-| 911 | cze | 39 |  | brak w SGJP |  |
-| 912 | dizajnu | 39 |  | brak w SGJP |  |
-| 913 | dormitorium | 39 | dormitorium | forma dawna | tak |
-| 914 | fety | 39 | feta | forma dawna | tak |
-| 915 | gawor | 39 | Gawor, gawor | nazwa własna, forma dawna | tak |
-| 916 | hawajów | 39 | Hawaje | nazwa własna |  |
-| 917 | hiszpanem | 39 | Hiszpan | wielka litera |  |
-| 918 | inferno | 39 |  | brak w SGJP |  |
-| 919 | kuczmy | 39 | Kuczma, kuczma, kuczyć | nazwa własna, forma dawna | tak |
-| 920 | large | 39 |  | brak w SGJP |  |
-| 921 | llano | 39 |  | brak w SGJP |  |
-| 922 | mokradło | 39 | mokradło | forma dawna | tak |
-| 923 | neoliberalne | 39 |  | brak w SGJP |  |
-| 924 | niezadługo | 39 | niezadługo | forma dawna | tak |
-| 925 | pacta | 39 |  | brak w SGJP |  |
-| 926 | pojmać | 39 | pojmać | forma dawna | tak |
-| 927 | pono | 39 | Pona, pono | nazwa własna, forma dawna | tak |
-| 928 | ranger | 39 |  | brak w SGJP |  |
-| 929 | rejwach | 39 | rejwach | forma dawna | tak |
-| 930 | rioja | 39 |  | brak w SGJP |  |
-| 931 | startupów | 39 |  | brak w SGJP |  |
-| 932 | sukiennice | 39 | Sukiennice, sukiennica | nazwa własna, forma dawna | tak |
-| 933 | swarzędz | 39 | Swarzędz | nazwa własna |  |
-| 934 | szarka | 39 | Szarek | nazwa własna |  |
-| 935 | toy | 39 |  | brak w SGJP |  |
-| 936 | transseksualna | 39 |  | brak w SGJP |  |
-| 937 | umizgi | 39 | umizg, umizgi | forma dawna | tak |
-| 938 | wilii | 39 | wilia | forma dawna | tak |
-| 939 | dizajn | 38 |  | brak w SGJP |  |
-| 940 | dwoją | 38 | dwoić | forma dawna | tak |
-| 941 | dyzmy | 38 | Dyzma | nazwa własna |  |
-| 942 | frant | 38 | Frant, frant | nazwa własna, forma dawna | tak |
-| 943 | kresowian | 38 | kresowianin | mieszkaniec (wielka litera od 2026) |  |
-| 944 | lamentować | 38 | lamentować | forma dawna | tak |
-| 945 | mefisto | 38 | Mefisto | nazwa własna |  |
-| 946 | mental | 38 |  | brak w SGJP |  |
-| 947 | mielnik | 38 | Mielnik, Mielniki, mielnik | nazwa własna, forma dawna | tak |
-| 948 | neoliberalnym | 38 |  | brak w SGJP |  |
-| 949 | opierunek | 38 | opierunek | forma dawna | tak |
-| 950 | pensjonarki | 38 | pensjonarka | forma dawna | tak |
-| 951 | portugal | 38 |  | brak w SGJP |  |
-| 952 | powiadano | 38 | powiadać | forma dawna | tak |
-| 953 | preferowali | 38 | preferować | forma dawna | tak |
-| 954 | rekonkwisty | 38 |  | brak w SGJP |  |
-| 955 | sierocińce | 38 | sierociniec | forma dawna | tak |
-| 956 | smartfonu | 38 |  | brak w SGJP |  |
-| 957 | springera | 38 | Springer | nazwa własna |  |
-| 958 | szariki | 38 | Szarik | nazwa własna |  |
-| 959 | szatą | 38 | szata | forma dawna | tak |
-| 960 | teleporady | 38 |  | brak w SGJP |  |
-| 961 | tuziemcy | 38 | tuziemiec | forma dawna | tak |
-| 962 | wielkoformatowe | 38 |  | brak w SGJP |  |
-| 963 | wprzód | 38 | wprzód | forma dawna | tak |
-| 964 | zgliszcz | 38 | zgliszcze | forma dawna | tak |
-| 965 | antyprzemocowej | 37 |  | brak w SGJP |  |
-| 966 | bambo | 37 | Bambo | nazwa własna |  |
-| 967 | bioetycznych | 37 |  | brak w SGJP |  |
-| 968 | czartoryska | 37 | Czartoryska | nazwa własna |  |
-| 969 | demos | 37 |  | brak w SGJP |  |
-| 970 | dry | 37 | dr | skrót |  |
-| 971 | filipie | 37 | Filip, Filipa, filip | nazwa własna, forma dawna | tak |
-| 972 | graal | 37 |  | brak w SGJP |  |
-| 973 | kal | 37 | KAL, Kal, Kala | skrót, nazwa własna, forma dawna | tak |
-| 974 | kramarza | 37 | Kramarz, kramarz | nazwa własna, forma dawna | tak |
-| 975 | luft | 37 | Luft, luft | nazwa własna, forma dawna | tak |
-| 976 | miłościwie | 37 | miłościwie | forma dawna | tak |
-| 977 | mołojec | 37 | mołojec | forma dawna | tak |
-| 978 | nara | 37 |  | brak w SGJP |  |
-| 979 | neoliberalną | 37 |  | brak w SGJP |  |
-| 980 | niziołek | 37 | Niziołek, Niziołki, niziołek | nazwa własna, forma dawna | tak |
-| 981 | omnia | 37 |  | brak w SGJP |  |
-| 982 | prometeusza | 37 | Prometeusz | nazwa własna |  |
-| 983 | pusio | 37 |  | brak w SGJP |  |
-| 984 | reiki | 37 |  | brak w SGJP |  |
-| 985 | shipping | 37 |  | brak w SGJP |  |
-| 986 | splicie | 37 | Splitt | nazwa własna |  |
-| 987 | superstar | 37 |  | brak w SGJP |  |
-| 988 | szczepko | 37 | Szczepka, Szczepko, szczepka | nazwa własna, forma dawna | tak |
-| 989 | treatment | 37 |  | brak w SGJP |  |
-| 990 | waćpani | 37 | waćpani | forma dawna | tak |
-| 991 | wice | 37 | Wic, Wica, Wika | nazwa własna, forma dawna | tak |
-| 992 | widomym | 37 | Widoma, widomy | nazwa własna, forma dawna | tak |
-| 993 | łaby | 37 | Łaba | nazwa własna |  |
-| 994 | buchaltera | 36 | buchalter | forma dawna | tak |
-| 995 | button | 36 |  | brak w SGJP |  |
-| 996 | cuprum | 36 |  | brak w SGJP |  |
-| 997 | galla | 36 | Gall, Galla | wielka litera |  |
-| 998 | groma | 36 | Grom | nazwa własna |  |
-| 999 | hampshire | 36 | Hampshire | nazwa własna |  |
-| 1000 | hiszpanami | 36 | Hiszpan | wielka litera |  |
-| 1001 | hiszpanom | 36 | Hiszpan | wielka litera |  |
-| 1002 | hybris | 36 |  | brak w SGJP |  |
-| 1003 | industrialny | 36 | industrialny | forma dawna | tak |
-| 1004 | karolinki | 36 | Karolinka, Karolinki | nazwa własna |  |
-| 1005 | kofta | 36 |  | brak w SGJP |  |
-| 1006 | lazarecie | 36 | lazaret | forma dawna | tak |
-| 1007 | najsampierw | 36 | najsampierw | forma dawna | tak |
-| 1008 | nalibockiej | 36 |  | brak w SGJP |  |
-| 1009 | osuch | 36 | Osuch, Osucha, Osuchy | nazwa własna |  |
-| 1010 | pełnoletniości | 36 |  | brak w SGJP |  |
-| 1011 | pokemon | 36 |  | brak w SGJP |  |
-| 1012 | takowa | 36 | takowy | forma dawna | tak |
-| 1013 | transnarodowe | 36 |  | brak w SGJP |  |
-| 1014 | tumskiej | 36 | tumski | forma dawna | tak |
-| 1015 | żarkach | 36 | Żarek, Żarka, Żarki | nazwa własna |  |
-| 1016 | alla | 35 |  | brak w SGJP |  |
-| 1017 | augusto | 35 | Augusta | nazwa własna |  |
-| 1018 | bonjour | 35 |  | brak w SGJP |  |
-| 1019 | ciżbę | 35 | ciżba | forma dawna | tak |
-| 1020 | czeszki | 35 | Czeszek, Czeszka | wielka litera |  |
-| 1021 | foryś | 35 | Foryś, foryś | nazwa własna, forma dawna | tak |
-| 1022 | hospicja | 35 | hospicjum | forma dawna | tak |
-| 1023 | kairos | 35 |  | brak w SGJP |  |
-| 1024 | kampie | 35 | Kampa | nazwa własna |  |
-| 1025 | kryptowaluty | 35 |  | brak w SGJP |  |
-| 1026 | kurtyzany | 35 | kurtyzana | forma dawna | tak |
-| 1027 | leszego | 35 |  | brak w SGJP |  |
-| 1028 | lidy | 35 | Lida | nazwa własna |  |
-| 1029 | multikino | 35 | multikino | marka |  |
-| 1030 | ocaleńców | 35 |  | brak w SGJP |  |
-| 1031 | offshoringu | 35 |  | brak w SGJP |  |
-| 1032 | pam | 35 | PAM | nazwa własna |  |
-| 1033 | postura | 35 | postura | forma dawna | tak |
-| 1034 | prorosyjski | 35 |  | brak w SGJP |  |
-| 1035 | prorosyjskiego | 35 |  | brak w SGJP |  |
-| 1036 | publishing | 35 |  | brak w SGJP |  |
-| 1037 | screen | 35 |  | brak w SGJP |  |
-| 1038 | serwus | 35 | serwus | forma dawna | tak |
-| 1039 | sprezentował | 35 | sprezentować | forma dawna | tak |
-| 1040 | spękane | 35 | spękać | forma dawna | tak |
-| 1041 | streamingu | 35 |  | brak w SGJP |  |
-| 1042 | sunia | 35 |  | brak w SGJP |  |
-| 1043 | tumskim | 35 | tumski | forma dawna | tak |
-| 1044 | turowski | 35 | Turowski | nazwa własna |  |
-| 1045 | wiktuały | 35 | wiktuały | forma dawna | tak |
-| 1046 | yass | 35 |  | brak w SGJP |  |
-| 1047 | americana | 34 |  | brak w SGJP |  |
-| 1048 | anielki | 34 | Anielka | nazwa własna |  |
-| 1049 | aukcyjny | 34 | aukcyjny | forma dawna | tak |
-| 1050 | barbaro | 34 | Barbara | nazwa własna |  |
-| 1051 | begin | 34 | Begina | nazwa własna |  |
-| 1052 | bezcukrowy | 34 |  | brak w SGJP |  |
-| 1053 | cockpit | 34 |  | brak w SGJP |  |
-| 1054 | dobywał | 34 | dobywać | forma dawna | tak |
-| 1055 | dżesika | 34 |  | brak w SGJP |  |
-| 1056 | erasmusa | 34 |  | brak w SGJP |  |
-| 1057 | fetę | 34 | feta | forma dawna | tak |
-| 1058 | forpocztą | 34 | forpoczta | forma dawna | tak |
-| 1059 | gorzałkę | 34 | Gorzałka, gorzałka | nazwa własna, forma dawna | tak |
-| 1060 | gu | 34 |  | brak w SGJP |  |
-| 1061 | hamera | 34 | Hamer, Hamera | nazwa własna |  |
-| 1062 | intro | 34 |  | brak w SGJP |  |
-| 1063 | jadłodzielni | 34 |  | brak w SGJP |  |
-| 1064 | kryptowalut | 34 |  | brak w SGJP |  |
-| 1065 | lotus | 34 | lotus | forma dawna | tak |
-| 1066 | marnotrawnego | 34 | marnotrawny | forma dawna | tak |
-| 1067 | match | 34 |  | brak w SGJP |  |
-| 1068 | matula | 34 | Matula, matula | nazwa własna, forma dawna | tak |
-| 1069 | mayday | 34 |  | brak w SGJP |  |
-| 1070 | maziarski | 34 | Maziarski | nazwa własna |  |
-| 1071 | messengera | 34 |  | brak w SGJP |  |
-| 1072 | mojito | 34 |  | brak w SGJP |  |
-| 1073 | offshoring | 34 |  | brak w SGJP |  |
-| 1074 | otomanie | 34 | otomana | forma dawna | tak |
-| 1075 | oucie | 34 |  | brak w SGJP |  |
-| 1076 | poniektórzy | 34 | poniektóry | forma dawna | tak |
-| 1077 | respublica | 34 |  | brak w SGJP |  |
-| 1078 | sebę | 34 |  | brak w SGJP |  |
-| 1079 | superbohaterach | 34 |  | brak w SGJP |  |
-| 1080 | szaweł | 34 | Szaweł | nazwa własna |  |
-| 1081 | szawła | 34 | Szaweł | nazwa własna |  |
-| 1082 | tysiąckroć | 34 | tysiąckroć | forma dawna | tak |
-| 1083 | wczesnoszkolnej | 34 |  | brak w SGJP |  |
-| 1084 | akk | 33 |  | brak w SGJP |  |
-| 1085 | balickiego | 33 | Balicki | nazwa własna |  |
-| 1086 | ciżba | 33 | ciżba | forma dawna | tak |
-| 1087 | condo | 33 |  | brak w SGJP |  |
-| 1088 | czaban | 33 | Czaban, czaban | nazwa własna, forma dawna | tak |
-| 1089 | czartoryscy | 33 | Czartoryski | nazwa własna |  |
-| 1090 | czeszka | 33 | Czeszek, Czeszka | wielka litera |  |
-| 1091 | finito | 33 |  | brak w SGJP |  |
-| 1092 | genderyzmu | 33 |  | brak w SGJP |  |
-| 1093 | hubów | 33 | Huba | nazwa własna |  |
-| 1094 | kajecie | 33 | kajet | forma dawna | tak |
-| 1095 | manual | 33 |  | brak w SGJP |  |
-| 1096 | mokosz | 33 |  | brak w SGJP |  |
-| 1097 | morgensterna | 33 |  | brak w SGJP |  |
-| 1098 | mru | 33 |  | brak w SGJP |  |
-| 1099 | okazjonalnym | 33 | okazjonalny | forma dawna | tak |
-| 1100 | pijaru | 33 |  | brak w SGJP |  |
-| 1101 | pokemony | 33 |  | brak w SGJP |  |
-| 1102 | prokreacja | 33 | prokreacja | forma dawna | tak |
-| 1103 | prorosyjska | 33 |  | brak w SGJP |  |
-| 1104 | rekolekcjonista | 33 |  | brak w SGJP |  |
-| 1105 | sec | 33 |  | brak w SGJP |  |
-| 1106 | signum | 33 |  | brak w SGJP |  |
-| 1107 | siwca | 33 | Siwiec, siwiec | nazwa własna, forma dawna | tak |
-| 1108 | smyrnie | 33 |  | brak w SGJP |  |
-| 1109 | sołdatów | 33 | sołdat | forma dawna | tak |
-| 1110 | sprezentować | 33 | sprezentować | forma dawna | tak |
-| 1111 | telepracy | 33 |  | brak w SGJP |  |
-| 1112 | transhumanizm | 33 |  | brak w SGJP |  |
-| 1113 | transhumanizmu | 33 |  | brak w SGJP |  |
-| 1114 | transpłciowe | 33 |  | brak w SGJP |  |
-| 1115 | transseksualne | 33 |  | brak w SGJP |  |
-| 1116 | turowskiego | 33 | Turowski | nazwa własna |  |
-| 1117 | wieczerniku | 33 | wieczernik | forma dawna | tak |
-| 1118 | władny | 33 | władny | forma dawna | tak |
-| 1119 | zbójcy | 33 | zbójca | forma dawna | tak |
-| 1120 | ługańskiej | 33 |  | brak w SGJP |  |
-| 1121 | adidasów | 32 | adidas | marka |  |
-| 1122 | bee | 32 |  | brak w SGJP |  |
-| 1123 | blitzkrieg | 32 |  | brak w SGJP |  |
-| 1124 | bugaja | 32 | Bugaj | nazwa własna |  |
-| 1125 | czubak | 32 | Czubak | nazwa własna |  |
-| 1126 | denga | 32 |  | brak w SGJP |  |
-| 1127 | dijon | 32 |  | brak w SGJP |  |
-| 1128 | dinozaur | 32 | dinozaur | forma dawna | tak |
-| 1129 | donacji | 32 | donacja | forma dawna | tak |
-| 1130 | dura | 32 | Dura | nazwa własna |  |
-| 1131 | dziatki | 32 | dziatki | forma dawna | tak |
-| 1132 | gehenny | 32 | gehenna | forma dawna | tak |
-| 1133 | glikemiczny | 32 |  | brak w SGJP |  |
-| 1134 | hampel | 32 | Hampel | nazwa własna |  |
-| 1135 | hospicjach | 32 | hospicjum | forma dawna | tak |
-| 1136 | jonaszowi | 32 | Jonasz | nazwa własna |  |
-| 1137 | kick | 32 | Kicko | nazwa własna |  |
-| 1138 | kinematograf | 32 | kinematograf | forma dawna | tak |
-| 1139 | lazaretu | 32 | lazaret | forma dawna | tak |
-| 1140 | lid | 32 | Lida | nazwa własna |  |
-| 1141 | lizy | 32 | Liza | nazwa własna |  |
-| 1142 | messengerze | 32 |  | brak w SGJP |  |
-| 1143 | mikrofirm | 32 |  | brak w SGJP |  |
-| 1144 | monastyru | 32 | monastyr | forma dawna | tak |
-| 1145 | nebraska | 32 | Nebraska | nazwa własna |  |
-| 1146 | niagara | 32 | Niagara | nazwa własna |  |
-| 1147 | niemożebnie | 32 | niemożebnie | forma dawna | tak |
-| 1148 | niwa | 32 | Niwa, niwa | nazwa własna, forma dawna | tak |
-| 1149 | olaboga | 32 | olaboga | forma dawna | tak |
-| 1150 | peregrynacja | 32 | peregrynacja | forma dawna | tak |
-| 1151 | petara | 32 |  | brak w SGJP |  |
-| 1152 | pomsty | 32 | pomsta | forma dawna | tak |
-| 1153 | prorosyjską | 32 |  | brak w SGJP |  |
-| 1154 | prusacy | 32 | Prusak | wielka litera |  |
-| 1155 | przedmedycznej | 32 |  | brak w SGJP |  |
-| 1156 | przywdział | 32 | przywdziać | forma dawna | tak |
-| 1157 | rataje | 32 | Rataj, Rataje, rataj | nazwa własna, forma dawna | tak |
-| 1158 | rawie | 32 | Rawa | nazwa własna |  |
-| 1159 | samozatrudnieni | 32 |  | brak w SGJP |  |
-| 1160 | sierocińców | 32 | sierociniec | forma dawna | tak |
-| 1161 | sierpcu | 32 | Sierpc | nazwa własna |  |
-| 1162 | smętka | 32 | Smętek | nazwa własna |  |
-| 1163 | sojka | 32 | Sojka, sojka | nazwa własna, forma dawna | tak |
-| 1164 | specjalsów | 32 |  | brak w SGJP |  |
-| 1165 | streaming | 32 |  | brak w SGJP |  |
-| 1166 | stress | 32 |  | brak w SGJP |  |
-| 1167 | służebnica | 32 | służebnica | forma dawna | tak |
-| 1168 | słychu | 32 | słych | forma dawna | tak |
-| 1169 | tertium | 32 |  | brak w SGJP |  |
-| 1170 | theatrum | 32 |  | brak w SGJP |  |
-| 1171 | waść | 32 | waść | forma dawna | tak |
-| 1172 | zafrasowany | 32 | zafrasować | forma dawna | tak |
-| 1173 | antykryzysowa | 31 |  | brak w SGJP |  |
-| 1174 | bergamo | 31 |  | brak w SGJP |  |
-| 1175 | bianco | 31 |  | brak w SGJP |  |
-| 1176 | dealu | 31 |  | brak w SGJP |  |
-| 1177 | desperata | 31 | desperat | forma dawna | tak |
-| 1178 | dolly | 31 |  | brak w SGJP |  |
-| 1179 | donny | 31 | donna | forma dawna | tak |
-| 1180 | fanon | 31 |  | brak w SGJP |  |
-| 1181 | garbacza | 31 | Garbacz | nazwa własna |  |
-| 1182 | hashimoto | 31 |  | brak w SGJP |  |
-| 1183 | helenką | 31 | Helenka | nazwa własna |  |
-| 1184 | industrialnej | 31 | industrialny | forma dawna | tak |
-| 1185 | japończykami | 31 | Japończyk | wielka litera |  |
-| 1186 | kak | 31 | Kak, Kaki | nazwa własna |  |
-| 1187 | kolumbów | 31 | Kolumb | nazwa własna |  |
-| 1188 | limousine | 31 |  | brak w SGJP |  |
-| 1189 | maryś | 31 | Marysia, Maryś | nazwa własna |  |
-| 1190 | merka | 31 | Merk | nazwa własna |  |
-| 1191 | międzylesiu | 31 | Międzylesie, Międzyleś | nazwa własna |  |
-| 1192 | negocjatora | 31 | negocjator | forma dawna | tak |
-| 1193 | niewiastami | 31 | niewiasta | forma dawna | tak |
-| 1194 | ocaleńcy | 31 |  | brak w SGJP |  |
-| 1195 | panisko | 31 | panisko | forma dawna | tak |
-| 1196 | pilates | 31 |  | brak w SGJP |  |
-| 1197 | pound | 31 |  | brak w SGJP |  |
-| 1198 | prozdrowotnych | 31 |  | brak w SGJP |  |
-| 1199 | sądny | 31 | sądny | forma dawna | tak |
-| 1200 | toby | 31 | to | pisownia z „by” (2026) |  |
-| 1201 | ulisses | 31 | Ulisses | nazwa własna |  |
-| 1202 | update | 31 |  | brak w SGJP |  |
-| 1203 | wagnerowców | 31 |  | brak w SGJP |  |
-| 1204 | warszawianką | 31 | Warszawianka, warszawianka | mieszkaniec (wielka litera od 2026), nazwa własna |  |
-| 1205 | wychudzonego | 31 | wychudzić | forma dawna | tak |
-| 1206 | zafrasował | 31 | zafrasować | forma dawna | tak |
-| 1207 | zasadnym | 31 | Zasadna, Zasadne, Zasadny | nazwa własna, forma dawna | tak |
-| 1208 | łubieńskiego | 31 | Łubieński | nazwa własna |  |
-| 1209 | żygadło | 31 | Żygadło | nazwa własna |  |
-| 1210 | agreement | 30 |  | brak w SGJP |  |
-| 1211 | akropolis | 30 | Akropolis | nazwa własna |  |
-| 1212 | asan | 30 | asan | forma dawna | tak |
-| 1213 | aukcyjnego | 30 | aukcyjny | forma dawna | tak |
-| 1214 | aurory | 30 | Aurora | nazwa własna |  |
-| 1215 | bahama | 30 | Bahama | nazwa własna |  |
-| 1216 | barber | 30 |  | brak w SGJP |  |
-| 1217 | boot | 30 |  | brak w SGJP |  |
-| 1218 | borowiaka | 30 | Borowiak | nazwa własna |  |
-| 1219 | demosu | 30 |  | brak w SGJP |  |
-| 1220 | dyrektorium | 30 | dyrektorium | forma dawna | tak |
-| 1221 | fechtunku | 30 | fechtunek | forma dawna | tak |
-| 1222 | knap | 30 | Knap | nazwa własna |  |
-| 1223 | konwiktorskiej | 30 | konwiktorski | forma dawna | tak |
-| 1224 | korab | 30 | Korab, korab | nazwa własna, forma dawna | tak |
-| 1225 | kłopotać | 30 | kłopotać | forma dawna | tak |
-| 1226 | lamberta | 30 | Lambert, Lamberta, lambert | nazwa własna, forma dawna | tak |
-| 1227 | lidzie | 30 | Lida, Lidzia | nazwa własna |  |
-| 1228 | lipowiec | 30 | Lipowiec | nazwa własna |  |
-| 1229 | mais | 30 |  | brak w SGJP |  |
-| 1230 | nisan | 30 |  | brak w SGJP |  |
-| 1231 | oblubienica | 30 | oblubienica | forma dawna | tak |
-| 1232 | odpadem | 30 | odpad | forma dawna | tak |
-| 1233 | ogorzelin | 30 | Ogorzeliny, ogorzelina | nazwa własna, forma dawna | tak |
-| 1234 | oral | 30 |  | brak w SGJP |  |
-| 1235 | pasternaka | 30 | Pasternak | nazwa własna |  |
-| 1236 | pańcię | 30 |  | brak w SGJP |  |
-| 1237 | planszówek | 30 |  | brak w SGJP |  |
-| 1238 | pneuma | 30 |  | brak w SGJP |  |
-| 1239 | pomsta | 30 | pomsta | forma dawna | tak |
-| 1240 | proeuropejskie | 30 |  | brak w SGJP |  |
-| 1241 | prorosyjscy | 30 |  | brak w SGJP |  |
-| 1242 | przedept | 30 |  | brak w SGJP |  |
-| 1243 | rarytasów | 30 | rarytas | forma dawna | tak |
-| 1244 | rosz | 30 | Rosz | nazwa własna |  |
-| 1245 | rozalię | 30 | Rozalia | nazwa własna |  |
-| 1246 | sardar | 30 |  | brak w SGJP |  |
-| 1247 | siedziskami | 30 | siedzisko | forma dawna | tak |
-| 1248 | sierpca | 30 | Sierpc | nazwa własna |  |
-| 1249 | skarbówce | 30 | skarbówka | forma dawna | tak |
-| 1250 | spider | 30 |  | brak w SGJP |  |
-| 1251 | subito | 30 |  | brak w SGJP |  |
-| 1252 | szkatuła | 30 | Szkatuła, szkatuła | nazwa własna, forma dawna | tak |
-| 1253 | szwedki | 30 | Szwedek, Szwedka, Szwedko | wielka litera |  |
-| 1254 | tapas | 30 |  | brak w SGJP |  |
-| 1255 | tuziemców | 30 | tuziemiec | forma dawna | tak |
-| 1256 | wniwecz | 30 | wniwecz | forma dawna | tak |
-| 1257 | wparowała | 30 | wparować | forma dawna | tak |
-| 1258 | wychudzonych | 30 | wychudzić | forma dawna | tak |
-| 1259 | wydyszała | 30 | wydyszać, wydyszeć | forma dawna | tak |
-| 1260 | wynegocjowanie | 30 | wynegocjować | forma dawna | tak |
-| 1261 | zbójca | 30 | zbójca | forma dawna | tak |
-| 1262 | zbóje | 30 | zbój | forma dawna | tak |
-| 1263 | zelotów | 30 | zelota | forma dawna | tak |
-| 1264 | średniorocznie | 30 |  | brak w SGJP |  |
-| 1265 | abwehry | 29 |  | brak w SGJP |  |
-| 1266 | antysmogowej | 29 |  | brak w SGJP |  |
-| 1267 | antysystemowe | 29 |  | brak w SGJP |  |
-| 1268 | apollina | 29 | Apollin, Apollo | nazwa własna |  |
-| 1269 | augustowie | 29 | August, Augustowo, Augustów | nazwa własna |  |
-| 1270 | bookera | 29 |  | brak w SGJP |  |
-| 1271 | bukowina | 29 | Bukowina, bukowina | nazwa własna, forma dawna | tak |
-| 1272 | chlebodawcy | 29 | chlebodawca | forma dawna | tak |
-| 1273 | desperatów | 29 | desperat | forma dawna | tak |
-| 1274 | dianie | 29 | Diana | nazwa własna |  |
-| 1275 | duran | 29 | Duran | nazwa własna |  |
-| 1276 | dziatwy | 29 | dziatwa | forma dawna | tak |
-| 1277 | edukowania | 29 | edukować | forma dawna | tak |
-| 1278 | elo | 29 |  | brak w SGJP |  |
-| 1279 | hausa | 29 | Haus | nazwa własna |  |
-| 1280 | hulanki | 29 | Hulanka, hulanka | nazwa własna, forma dawna | tak |
-| 1281 | iwanowi | 29 | Iwan | nazwa własna |  |
-| 1282 | janosik | 29 | Janosik | nazwa własna |  |
-| 1283 | lamentował | 29 | lamentować | forma dawna | tak |
-| 1284 | maggiore | 29 |  | brak w SGJP |  |
-| 1285 | melo | 29 | Mela | nazwa własna |  |
-| 1286 | mickiewiczowi | 29 | Mickiewicz | nazwa własna |  |
-| 1287 | mikrokredyt | 29 |  | brak w SGJP |  |
-| 1288 | mob | 29 |  | brak w SGJP |  |
-| 1289 | negocjatorem | 29 | negocjator | forma dawna | tak |
-| 1290 | ordoliberalizm | 29 |  | brak w SGJP |  |
-| 1291 | przywdziewa | 29 | przywdziewać | forma dawna | tak |
-| 1292 | pątnik | 29 | pątnik | forma dawna | tak |
-| 1293 | reintegracji | 29 | reintegracja | forma dawna | tak |
-| 1294 | sołtyska | 29 | Sołtysek, sołtyska | nazwa własna, forma dawna | tak |
-| 1295 | stefanek | 29 | Stefanek | nazwa własna |  |
-| 1296 | szacowne | 29 | szacowny | forma dawna | tak |
-| 1297 | szacownej | 29 | szacowny | forma dawna | tak |
-| 1298 | szamanka | 29 | szamanka | forma dawna | tak |
-| 1299 | szarm | 29 |  | brak w SGJP |  |
-| 1300 | uzurpacja | 29 | uzurpacja | forma dawna | tak |
-| 1301 | wandei | 29 | Wandea | nazwa własna |  |
-| 1302 | wronki | 29 | Wronek, Wronka, Wronki | nazwa własna |  |
-| 1303 | wysługi | 29 | wysługa | forma dawna | tak |
-| 1304 | zagościło | 29 | zagościć | forma dawna | tak |
-| 1305 | amelią | 28 | Amelia | nazwa własna |  |
-| 1306 | antydopingowej | 28 |  | brak w SGJP |  |
-| 1307 | antysystemowy | 28 |  | brak w SGJP |  |
-| 1308 | antysystemowych | 28 |  | brak w SGJP |  |
-| 1309 | bikiniarzy | 28 | bikiniarz | forma dawna | tak |
-| 1310 | brownie | 28 | Brown | nazwa własna |  |
-| 1311 | brytyjczykiem | 28 | Brytyjczyk | wielka litera |  |
-| 1312 | catch | 28 |  | brak w SGJP |  |
-| 1313 | channeling | 28 |  | brak w SGJP |  |
-| 1314 | cii | 28 |  | brak w SGJP |  |
-| 1315 | communio | 28 |  | brak w SGJP |  |
-| 1316 | crowdfundingu | 28 |  | brak w SGJP |  |
-| 1317 | czi | 28 |  | brak w SGJP |  |
-| 1318 | czteropokojowe | 28 |  | brak w SGJP |  |
-| 1319 | dinozaurami | 28 | dinozaur | forma dawna | tak |
-| 1320 | dystrykt | 28 | dystrykt | forma dawna | tak |
-| 1321 | ermitażu | 28 | ermitaż | forma dawna | tak |
-| 1322 | euler | 28 | Euler | nazwa własna |  |
-| 1323 | fighter | 28 |  | brak w SGJP |  |
-| 1324 | gajdy | 28 | Gajda, Gajdy, gajda | nazwa własna, forma dawna | tak |
-| 1325 | hardkor | 28 |  | brak w SGJP |  |
-| 1326 | intermodalnego | 28 |  | brak w SGJP |  |
-| 1327 | janosika | 28 | Janosik | nazwa własna |  |
-| 1328 | jarstwa | 28 | jarstwo | forma dawna | tak |
-| 1329 | jonaszu | 28 | Jonasz | nazwa własna |  |
-| 1330 | kadarka | 28 |  | brak w SGJP |  |
-| 1331 | kajet | 28 | kajet | forma dawna | tak |
-| 1332 | kasztelanki | 28 | kasztelanka | forma dawna | tak |
-| 1333 | killer | 28 |  | brak w SGJP |  |
-| 1334 | kofty | 28 |  | brak w SGJP |  |
-| 1335 | konkury | 28 | konkury | forma dawna | tak |
-| 1336 | kraka | 28 | Krak, Kraka | nazwa własna |  |
-| 1337 | krakus | 28 | Krakus, krakus | mieszkaniec (wielka litera od 2026), nazwa własna |  |
-| 1338 | krzesiwowych | 28 |  | brak w SGJP |  |
-| 1339 | letniska | 28 | Letnisko, letnisko | nazwa własna, forma dawna | tak |
-| 1340 | matuli | 28 | Matula, matula | nazwa własna, forma dawna | tak |
-| 1341 | maziarz | 28 | Maziarz, Maziarze, maziarz | nazwa własna, forma dawna | tak |
-| 1342 | możne | 28 | Możne, możny | nazwa własna, forma dawna | tak |
-| 1343 | mrr | 28 | MRR | nazwa własna |  |
-| 1344 | networking | 28 |  | brak w SGJP |  |
-| 1345 | niskopodłogowe | 28 |  | brak w SGJP |  |
-| 1346 | nominowanym | 28 | nominować | forma dawna | tak |
-| 1347 | odzieniu | 28 | odzienie | forma dawna | tak |
-| 1348 | onego | 28 | Onega, on | nazwa własna, forma dawna | tak |
-| 1349 | peakiem | 28 |  | brak w SGJP |  |
-| 1350 | peregrynacje | 28 | peregrynacja | forma dawna | tak |
-| 1351 | pełnoziarniste | 28 |  | brak w SGJP |  |
-| 1352 | pobłocki | 28 | Pobłocki | nazwa własna |  |
-| 1353 | pojmali | 28 | pojmać | forma dawna | tak |
-| 1354 | proeuropejskich | 28 |  | brak w SGJP |  |
-| 1355 | prozwierzęcych | 28 |  | brak w SGJP |  |
-| 1356 | pątnika | 28 | pątnik | forma dawna | tak |
-| 1357 | płota | 28 |  | brak w SGJP |  |
-| 1358 | rally | 28 |  | brak w SGJP |  |
-| 1359 | rozsypkę | 28 | rozsypka | forma dawna | tak |
-| 1360 | shake | 28 |  | brak w SGJP |  |
-| 1361 | sich | 28 | si | forma dawna | tak |
-| 1362 | spękaną | 28 | spękać | forma dawna | tak |
-| 1363 | swarzędzu | 28 | Swarzędz | nazwa własna |  |
-| 1364 | szymborski | 28 | Szymborski | nazwa własna |  |
-| 1365 | tuwimowskiego | 28 |  | brak w SGJP |  |
-| 1366 | wejrzeć | 28 | wejrzeć | forma dawna | tak |
-| 1367 | zarzeczu | 28 | Zarzecz, Zarzecze, zarzecze | nazwa własna, forma dawna | tak |
-| 1368 | zbója | 28 | zbój | forma dawna | tak |
-| 1369 | łabuniach | 28 | Łabunie, Łabuń | nazwa własna |  |
-| 1370 | śliż | 28 | Śliż | nazwa własna |  |
-| 1371 | allure | 27 |  | brak w SGJP |  |
-| 1372 | białowąs | 27 | Białowąs | nazwa własna |  |
-| 1373 | buddę | 27 | Budda | nazwa własna |  |
-| 1374 | cepelia | 27 | Cepelia | nazwa własna |  |
-| 1375 | chinkali | 27 |  | brak w SGJP |  |
-| 1376 | ciżby | 27 | ciżba | forma dawna | tak |
-| 1377 | comes | 27 |  | brak w SGJP |  |
-| 1378 | cru | 27 |  | brak w SGJP |  |
-| 1379 | cyrulika | 27 | Cyrulik, cyrulik | nazwa własna, forma dawna | tak |
-| 1380 | delete | 27 |  | brak w SGJP |  |
-| 1381 | desperaci | 27 | desperat | forma dawna | tak |
-| 1382 | dinner | 27 |  | brak w SGJP |  |
-| 1383 | dy | 27 |  | brak w SGJP |  |
-| 1384 | dystynkcja | 27 | dystynkcja | forma dawna | tak |
-| 1385 | dyzma | 27 | Dyzma | nazwa własna |  |
-| 1386 | dżdżu | 27 | deszcz | forma dawna | tak |
-| 1387 | egzoplanet | 27 |  | brak w SGJP |  |
-| 1388 | eugenię | 27 | Eugenia | nazwa własna |  |
-| 1389 | familię | 27 | familia | forma dawna | tak |
-| 1390 | forysia | 27 | Foryś, foryś | nazwa własna, forma dawna | tak |
-| 1391 | gastro | 27 |  | brak w SGJP |  |
-| 1392 | goodbye | 27 |  | brak w SGJP |  |
-| 1393 | helenkę | 27 | Helenka | nazwa własna |  |
-| 1394 | huan | 27 |  | brak w SGJP |  |
-| 1395 | ignacjańskiej | 27 |  | brak w SGJP |  |
-| 1396 | industrialne | 27 | industrialny | forma dawna | tak |
-| 1397 | konkludował | 27 | konkludować | forma dawna | tak |
-| 1398 | lazaret | 27 | lazaret | forma dawna | tak |
-| 1399 | lisiecka | 27 | Lisiecka | nazwa własna |  |
-| 1400 | madziarów | 27 | Madziar, Madziara | wielka litera |  |
-| 1401 | mańki | 27 | Maniek, Mańk, Mańka | nazwa własna, forma dawna | tak |
-| 1402 | neoliberałów | 27 |  | brak w SGJP |  |
-| 1403 | nilem | 27 | Nil | nazwa własna |  |
-| 1404 | niskoemisyjnych | 27 |  | brak w SGJP |  |
-| 1405 | obyczajności | 27 | obyczajność | forma dawna | tak |
-| 1406 | piastunki | 27 | piastunka | forma dawna | tak |
-| 1407 | preferować | 27 | preferować | forma dawna | tak |
-| 1408 | preferowała | 27 | preferować | forma dawna | tak |
-| 1409 | proeuropejski | 27 |  | brak w SGJP |  |
-| 1410 | przytulisko | 27 | przytulisko | forma dawna | tak |
-| 1411 | rataja | 27 | Rataj, rataj | nazwa własna, forma dawna | tak |
-| 1412 | reichu | 27 | Reich | nazwa własna |  |
-| 1413 | rewolwerowiec | 27 | rewolwerowiec | forma dawna | tak |
-| 1414 | rogozińska | 27 | Rogozińska | nazwa własna |  |
-| 1415 | rule | 27 | Ruła | nazwa własna |  |
-| 1416 | straszno | 27 | straszno, straszny | cząstka niesamodzielna, forma dawna | tak |
-| 1417 | thompsona | 27 |  | brak w SGJP |  |
-| 1418 | utrechcie | 27 | Utrecht, utrecht | nazwa własna, forma dawna | tak |
-| 1419 | waćpan | 27 | waćpan | forma dawna | tak |
-| 1420 | weroniko | 27 | Weronika | nazwa własna |  |
-| 1421 | wychudzeni | 27 | wychudzić | forma dawna | tak |
-| 1422 | wykasować | 27 | wykasować | forma dawna | tak |
-| 1423 | zatchnęło | 27 | zatchnąć | forma dawna | tak |
-| 1424 | zewnętrzności | 27 | zewnętrzność | forma dawna | tak |
-| 1425 | zmyłki | 27 | zmyłka | forma dawna | tak |
-| 1426 | złotówa | 27 |  | brak w SGJP |  |
-| 1427 | ługańsku | 27 | Ługańsk | nazwa własna |  |
-| 1428 | ślązakami | 27 | Ślązak | wielka litera |  |
-| 1429 | auć | 26 |  | brak w SGJP |  |
-| 1430 | ayahuasca | 26 |  | brak w SGJP |  |
-| 1431 | bean | 26 | Bean, bean | nazwa własna, forma dawna | tak |
-| 1432 | bezstopniową | 26 |  | brak w SGJP |  |
-| 1433 | borderline | 26 |  | brak w SGJP |  |
-| 1434 | content | 26 |  | brak w SGJP |  |
-| 1435 | crowdfunding | 26 |  | brak w SGJP |  |
-| 1436 | crown | 26 |  | brak w SGJP |  |
-| 1437 | decathlon | 26 |  | brak w SGJP |  |
-| 1438 | dub | 26 | Dub, Duba | nazwa własna |  |
-| 1439 | eo | 26 |  | brak w SGJP |  |
-| 1440 | fidelis | 26 | Fidelis, fidelis | nazwa własna, forma dawna | tak |
-| 1441 | gadu | 26 |  | brak w SGJP |  |
-| 1442 | goje | 26 | Goj, goj | nazwa własna, forma dawna | tak |
-| 1443 | gratisa | 26 |  | brak w SGJP |  |
-| 1444 | gębala | 26 | Gębal, Gębala | nazwa własna |  |
-| 1445 | jajca | 26 | jajca, jajco | forma dawna | tak |
-| 1446 | kanak | 26 | Kanak, kanak | nazwa własna, forma dawna | tak |
-| 1447 | konsens | 26 | konsens | forma dawna | tak |
-| 1448 | lolą | 26 |  | brak w SGJP |  |
-| 1449 | longa | 26 | Longa | nazwa własna |  |
-| 1450 | majzel | 26 | Majzel | nazwa własna |  |
-| 1451 | malibu | 26 |  | brak w SGJP |  |
-| 1452 | mapping | 26 |  | brak w SGJP |  |
-| 1453 | mikrofirmy | 26 |  | brak w SGJP |  |
-| 1454 | miniserial | 26 |  | brak w SGJP |  |
-| 1455 | nostradamusa | 26 |  | brak w SGJP |  |
-| 1456 | pielgrzymstwa | 26 | pielgrzymstwo | forma dawna | tak |
-| 1457 | pilno | 26 | pilno, pilny | cząstka niesamodzielna, forma dawna | tak |
-| 1458 | podstrefie | 26 |  | brak w SGJP |  |
-| 1459 | pojmania | 26 | pojmać | forma dawna | tak |
-| 1460 | postkomuny | 26 |  | brak w SGJP |  |
-| 1461 | preferowanego | 26 | preferować | forma dawna | tak |
-| 1462 | preferuję | 26 | preferować | forma dawna | tak |
-| 1463 | pryncypium | 26 | pryncypium | forma dawna | tak |
-| 1464 | romanowskiego | 26 | Romanowski | nazwa własna |  |
-| 1465 | rudziaka | 26 | Rudziak | nazwa własna |  |
-| 1466 | ruszczyk | 26 | Ruszczyk | nazwa własna |  |
-| 1467 | samoróbki | 26 |  | brak w SGJP |  |
-| 1468 | serrano | 26 |  | brak w SGJP |  |
-| 1469 | sześciobiegową | 26 |  | brak w SGJP |  |
-| 1470 | szkatuły | 26 | Szkatuła, szkatuła | nazwa własna, forma dawna | tak |
-| 1471 | szwajcarem | 26 | Szwajcar, szwajcar | wielka litera, forma dawna | tak |
-| 1472 | tertio | 26 |  | brak w SGJP |  |
-| 1473 | trader | 26 |  | brak w SGJP |  |
-| 1474 | trupę | 26 | trupa | forma dawna | tak |
-| 1475 | tuwimowski | 26 |  | brak w SGJP |  |
-| 1476 | utytułowanym | 26 | utytułowana, utytułowany, utytułować | forma dawna | tak |
-| 1477 | windowsa | 26 | Windows | nazwa własna |  |
-| 1478 | wisłocka | 26 | Wisłocka | nazwa własna |  |
-| 1479 | wynegocjowany | 26 | wynegocjować | forma dawna | tak |
-| 1480 | zapowiednika | 26 | Zapowiednik, zapowiednik | nazwa własna, forma dawna | tak |
-| 1481 | zeloci | 26 | zelota | forma dawna | tak |
-| 1482 | żarek | 26 | Żarek, Żarka, Żarki | nazwa własna |  |
-| 1483 | agrowłókniną | 25 |  | brak w SGJP |  |
-| 1484 | aletheia | 25 |  | brak w SGJP |  |
-| 1485 | alkowie | 25 | Alek, alkowa | nazwa własna, forma dawna | tak |
-| 1486 | andromedy | 25 | Andromeda | nazwa własna |  |
-| 1487 | antyniemieckiej | 25 |  | brak w SGJP |  |
-| 1488 | arco | 25 |  | brak w SGJP |  |
-| 1489 | asany | 25 | asan | forma dawna | tak |
-| 1490 | baczyć | 25 | baczyć | forma dawna | tak |
-| 1491 | bambuko | 25 |  | brak w SGJP |  |
-| 1492 | basma | 25 |  | brak w SGJP |  |
-| 1493 | blaza | 25 |  | brak w SGJP |  |
-| 1494 | border | 25 |  | brak w SGJP |  |
-| 1495 | caballero | 25 |  | brak w SGJP |  |
-| 1496 | chyra | 25 | Chyra | nazwa własna |  |
-| 1497 | cyklista | 25 | cyklista | forma dawna | tak |
-| 1498 | damien | 25 | Damno | nazwa własna |  |
-| 1499 | defensor | 25 | defensor | forma dawna | tak |
-| 1500 | defensorów | 25 | defensor | forma dawna | tak |
-| 1501 | diariusza | 25 | diariusz | forma dawna | tak |
-| 1502 | dratewka | 25 |  | brak w SGJP |  |
-| 1503 | dziatek | 25 | dziatki | forma dawna | tak |
-| 1504 | elenie | 25 | Elena | nazwa własna |  |
-| 1505 | europo | 25 | Europa | nazwa własna |  |
-| 1506 | finalną | 25 | finalny | forma dawna | tak |
-| 1507 | fiz | 25 |  | brak w SGJP |  |
-| 1508 | fotopułapki | 25 |  | brak w SGJP |  |
-| 1509 | fugu | 25 |  | brak w SGJP |  |
-| 1510 | goja | 25 | Goj, goj | nazwa własna, forma dawna | tak |
-| 1511 | gringos | 25 |  | brak w SGJP |  |
-| 1512 | hubem | 25 |  | brak w SGJP |  |
-| 1513 | influence | 25 | influenca | forma dawna | tak |
-| 1514 | iwiński | 25 | Iwiński | nazwa własna |  |
-| 1515 | jingle | 25 |  | brak w SGJP |  |
-| 1516 | kannabinoidów | 25 |  | brak w SGJP |  |
-| 1517 | kogeneracji | 25 |  | brak w SGJP |  |
-| 1518 | konkludując | 25 | konkludować | forma dawna | tak |
-| 1519 | kossakowskiego | 25 | Kossakowski | nazwa własna |  |
-| 1520 | lednicy | 25 | Lednica, lednica | nazwa własna, forma dawna | tak |
-| 1521 | miracle | 25 |  | brak w SGJP |  |
-| 1522 | monastyr | 25 | monastyr | forma dawna | tak |
-| 1523 | mung | 25 |  | brak w SGJP |  |
-| 1524 | musik | 25 | Musik | nazwa własna |  |
-| 1525 | niskobudżetowe | 25 |  | brak w SGJP |  |
-| 1526 | nominował | 25 | nominować | forma dawna | tak |
-| 1527 | odmieńczej | 25 |  | brak w SGJP |  |
-| 1528 | paleo | 25 |  | brak w SGJP |  |
-| 1529 | passim | 25 |  | brak w SGJP |  |
-| 1530 | pounda | 25 |  | brak w SGJP |  |
-| 1531 | proweniencję | 25 | proweniencja | forma dawna | tak |
-| 1532 | prozwierzęcego | 25 |  | brak w SGJP |  |
-| 1533 | rakowcu | 25 | Rakowiec | nazwa własna |  |
-| 1534 | rozalią | 25 | Rozalia | nazwa własna |  |
-| 1535 | secundo | 25 |  | brak w SGJP |  |
-| 1536 | skarbówkę | 25 | skarbówka | forma dawna | tak |
-| 1537 | sleep | 25 |  | brak w SGJP |  |
-| 1538 | spożytkowane | 25 | spożytkować | forma dawna | tak |
-| 1539 | startupu | 25 |  | brak w SGJP |  |
-| 1540 | strzykaczy | 25 |  | brak w SGJP |  |
-| 1541 | sut | 25 | Sut | nazwa własna |  |
-| 1542 | syr | 25 | Księga Syracha, Syry, syr | skrót, nazwa własna, forma dawna | tak |
-| 1543 | szajch | 25 |  | brak w SGJP |  |
-| 1544 | szkoleniowo | 25 | szkoleniowy | cząstka niesamodzielna |  |
-| 1545 | szuby | 25 | Szuba, Szuby, szuba | nazwa własna, forma dawna | tak |
-| 1546 | talmudem | 25 | Talmud | nazwa własna |  |
-| 1547 | transpłciowości | 25 |  | brak w SGJP |  |
-| 1548 | unicum | 25 |  | brak w SGJP |  |
-| 1549 | utowarowienia | 25 |  | brak w SGJP |  |
-| 1550 | waszmość | 25 | waszmość | forma dawna | tak |
-| 1551 | wańka | 25 | Waniek | nazwa własna |  |
-| 1552 | wenge | 25 |  | brak w SGJP |  |
-| 1553 | wronka | 25 | Wronek, Wronka | nazwa własna |  |
-| 1554 | zdzierżyć | 25 | zdzierżyć | forma dawna | tak |
-| 1555 | zgliszczy | 25 | zgliszcze | forma dawna | tak |
-| 1556 | łabą | 25 | Łaba | nazwa własna |  |
-| 1557 | akron | 24 |  | brak w SGJP |  |
-| 1558 | antyimigranckie | 24 |  | brak w SGJP |  |
-| 1559 | antykryzysową | 24 |  | brak w SGJP |  |
-| 1560 | antymonopolowe | 24 |  | brak w SGJP |  |
-| 1561 | askari | 24 |  | brak w SGJP |  |
-| 1562 | badach | 24 | Badach, Bado, bad | nazwa własna, forma dawna | tak |
-| 1563 | bartkowski | 24 | Bartkowski | nazwa własna |  |
-| 1564 | batmanie | 24 |  | brak w SGJP |  |
-| 1565 | bourgeois | 24 |  | brak w SGJP |  |
-| 1566 | bracka | 24 | Bracka, bracki | nazwa własna, forma dawna | tak |
-| 1567 | buchary | 24 |  | brak w SGJP |  |
-| 1568 | burberry | 24 | burberry | marka |  |
-| 1569 | cyberataków | 24 |  | brak w SGJP |  |
-| 1570 | dwustrefowa | 24 |  | brak w SGJP |  |
-| 1571 | dżesiki | 24 |  | brak w SGJP |  |
-| 1572 | fircyk | 24 | fircyk | forma dawna | tak |
-| 1573 | genderyzm | 24 |  | brak w SGJP |  |
-| 1574 | glam | 24 | Glama | nazwa własna |  |
-| 1575 | gładysz | 24 | Gładysz, gładysz | nazwa własna, forma dawna | tak |
-| 1576 | głaski | 24 | Głasek | nazwa własna |  |
-| 1577 | hubu | 24 |  | brak w SGJP |  |
-| 1578 | industrialnym | 24 | industrialny | forma dawna | tak |
-| 1579 | jagnięcinę | 24 | jagnięcina | forma dawna | tak |
-| 1580 | jasień | 24 | Jasienie, Jasień | nazwa własna |  |
-| 1581 | kotula | 24 | Kotula | nazwa własna |  |
-| 1582 | kyokushin | 24 |  | brak w SGJP |  |
-| 1583 | launch | 24 |  | brak w SGJP |  |
-| 1584 | luo | 24 |  | brak w SGJP |  |
-| 1585 | mayo | 24 |  | brak w SGJP |  |
-| 1586 | metamfetaminy | 24 |  | brak w SGJP |  |
-| 1587 | mikroplastik | 24 |  | brak w SGJP |  |
-| 1588 | milieu | 24 |  | brak w SGJP |  |
-| 1589 | multikina | 24 | multikino | marka |  |
-| 1590 | nienawistników | 24 | nienawistnik | forma dawna | tak |
-| 1591 | oczki | 24 | Oczek, Oczki, Oczko | nazwa własna |  |
-| 1592 | odnowiciela | 24 | odnowiciel | forma dawna | tak |
-| 1593 | panka | 24 | Panek, panek | nazwa własna, forma dawna | tak |
-| 1594 | pena | 24 | Pen, Pena, Peno | nazwa własna |  |
-| 1595 | podsiadły | 24 | Podsiadło, Podsiadły, podsiąść | nazwa własna, forma dawna | tak |
-| 1596 | postsowiecki | 24 |  | brak w SGJP |  |
-| 1597 | przedczołowa | 24 |  | brak w SGJP |  |
-| 1598 | płask | 24 | płask | forma dawna | tak |
-| 1599 | sinfonia | 24 |  | brak w SGJP |  |
-| 1600 | solary | 24 |  | brak w SGJP |  |
-| 1601 | spalinowo | 24 | spalinowy | cząstka niesamodzielna |  |
-| 1602 | stinger | 24 |  | brak w SGJP |  |
-| 1603 | szacownym | 24 | szacowny | forma dawna | tak |
-| 1604 | sztaludze | 24 | sztaluga | forma dawna | tak |
-| 1605 | szynkarz | 24 | szynkarz | forma dawna | tak |
-| 1606 | telesprzedaży | 24 |  | brak w SGJP |  |
-| 1607 | traczyk | 24 | Traczyk | nazwa własna |  |
-| 1608 | tuwimowska | 24 |  | brak w SGJP |  |
-| 1609 | uni | 24 |  | brak w SGJP |  |
-| 1610 | uto | 24 |  | brak w SGJP |  |
-| 1611 | wani | 24 | Wania | nazwa własna |  |
-| 1612 | wychudzonej | 24 | wychudzić | forma dawna | tak |
-| 1613 | wynegocjowała | 24 | wynegocjować | forma dawna | tak |
-| 1614 | yorkshire | 24 |  | brak w SGJP |  |
-| 1615 | zampolit | 24 |  | brak w SGJP |  |
-| 1616 | zawidzka | 24 | Zawidzka | nazwa własna |  |
-| 1617 | zbójów | 24 | zbój | forma dawna | tak |
-| 1618 | łojek | 24 | Łojek, Łojki, łojek | nazwa własna, forma dawna | tak |
-| 1619 | ługańskiego | 24 |  | brak w SGJP |  |
-| 1620 | ługańskim | 24 |  | brak w SGJP |  |
-| 1621 | żurawskiego | 24 | Żurawski | nazwa własna |  |
-| 1622 | adwersarz | 23 | adwersarz | forma dawna | tak |
-| 1623 | alą | 23 | Ala | nazwa własna |  |
-| 1624 | amstaf | 23 |  | brak w SGJP |  |
-| 1625 | antykryzysowe | 23 |  | brak w SGJP |  |
-| 1626 | antykryzysowych | 23 |  | brak w SGJP |  |
-| 1627 | antypoślizgowy | 23 |  | brak w SGJP |  |
-| 1628 | aspergerem | 23 |  | brak w SGJP |  |
-| 1629 | benzynowiec | 23 |  | brak w SGJP |  |
-| 1630 | bikiniarze | 23 | bikiniarz | forma dawna | tak |
-| 1631 | bioodpady | 23 |  | brak w SGJP |  |
-| 1632 | brief | 23 |  | brak w SGJP |  |
-| 1633 | brocha | 23 |  | brak w SGJP |  |
-| 1634 | bronksie | 23 |  | brak w SGJP |  |
-| 1635 | brunner | 23 |  | brak w SGJP |  |
-| 1636 | buchalterii | 23 | buchalteria | forma dawna | tak |
-| 1637 | bukowinę | 23 | Bukowina, bukowina | nazwa własna, forma dawna | tak |
-| 1638 | choi | 23 | Choja, choja | nazwa własna, forma dawna | tak |
-| 1639 | commercial | 23 |  | brak w SGJP |  |
-| 1640 | comte | 23 |  | brak w SGJP |  |
-| 1641 | czipsów | 23 |  | brak w SGJP |  |
-| 1642 | dagi | 23 | daga | forma dawna | tak |
-| 1643 | disneylandzie | 23 | Disneyland | nazwa własna |  |
-| 1644 | edukował | 23 | edukować | forma dawna | tak |
-| 1645 | etnos | 23 |  | brak w SGJP |  |
-| 1646 | figara | 23 | figaro | forma dawna | tak |
-| 1647 | finis | 23 |  | brak w SGJP |  |
-| 1648 | genderyści | 23 |  | brak w SGJP |  |
-| 1649 | godziwie | 23 | godziwie | forma dawna | tak |
-| 1650 | gorzałką | 23 | Gorzałka, gorzałka | nazwa własna, forma dawna | tak |
-| 1651 | głogówka | 23 | Głogówek, Głogówko | nazwa własna |  |
-| 1652 | horyzontalnie | 23 | horyzontalnie | forma dawna | tak |
-| 1653 | hulka | 23 | Hulek, hulka | nazwa własna, forma dawna | tak |
-| 1654 | humana | 23 |  | brak w SGJP |  |
-| 1655 | itepe | 23 |  | brak w SGJP |  |
-| 1656 | jagnięciny | 23 | jagnięcina | forma dawna | tak |
-| 1657 | kannabinoidy | 23 |  | brak w SGJP |  |
-| 1658 | kilkakroć | 23 | kilkakroć | forma dawna | tak |
-| 1659 | kmiecie | 23 | Kmieć, kmieci, kmieć | nazwa własna, forma dawna | tak |
-| 1660 | kolasy | 23 | Kolas, Kolasa, kolasa | nazwa własna, forma dawna | tak |
-| 1661 | kurzak | 23 | Kurzak | nazwa własna |  |
-| 1662 | lakierobejca | 23 |  | brak w SGJP |  |
-| 1663 | mamulki | 23 |  | brak w SGJP |  |
-| 1664 | mikrokredytu | 23 |  | brak w SGJP |  |
-| 1665 | momentum | 23 |  | brak w SGJP |  |
-| 1666 | morfeusza | 23 | Morfeusz | nazwa własna |  |
-| 1667 | naonczas | 23 | naonczas | forma dawna | tak |
-| 1668 | obligują | 23 | obligować | forma dawna | tak |
-| 1669 | oblubienicą | 23 | oblubienica | forma dawna | tak |
-| 1670 | odnowicieli | 23 | odnowiciel | forma dawna | tak |
-| 1671 | outside | 23 |  | brak w SGJP |  |
-| 1672 | palpitacje | 23 | palpitacja | forma dawna | tak |
-| 1673 | patrzaj | 23 |  | brak w SGJP |  |
-| 1674 | pho | 23 |  | brak w SGJP |  |
-| 1675 | plebani | 23 | pleban | forma dawna | tak |
-| 1676 | postsowieckie | 23 |  | brak w SGJP |  |
-| 1677 | powidło | 23 | powidło | forma dawna | tak |
-| 1678 | proeuropejskiej | 23 |  | brak w SGJP |  |
-| 1679 | prorosyjskim | 23 |  | brak w SGJP |  |
-| 1680 | prowadzał | 23 | prowadzać | forma dawna | tak |
-| 1681 | prozwierzęce | 23 |  | brak w SGJP |  |
-| 1682 | pusia | 23 | Puś | nazwa własna |  |
-| 1683 | rekonkwista | 23 |  | brak w SGJP |  |
-| 1684 | rewolwerowców | 23 | rewolwerowiec | forma dawna | tak |
-| 1685 | rozbójników | 23 | rozbójnik | forma dawna | tak |
-| 1686 | specjalsi | 23 |  | brak w SGJP |  |
-| 1687 | spękany | 23 | spękać | forma dawna | tak |
-| 1688 | stalkerka | 23 |  | brak w SGJP |  |
-| 1689 | surround | 23 |  | brak w SGJP |  |
-| 1690 | szaron | 23 |  | brak w SGJP |  |
-| 1691 | sześciodniowej | 23 |  | brak w SGJP |  |
-| 1692 | szwaczka | 23 | Szwaczka, szwaczka | nazwa własna, forma dawna | tak |
-| 1693 | terytorialsi | 23 |  | brak w SGJP |  |
-| 1694 | traderów | 23 |  | brak w SGJP |  |
-| 1695 | tres | 23 |  | brak w SGJP |  |
-| 1696 | utytułowana | 23 | utytułowana, utytułować | forma dawna | tak |
-| 1697 | warzone | 23 | warzyć | forma dawna | tak |
-| 1698 | warzy | 23 | warza, warzyć | forma dawna | tak |
-| 1699 | wieczernika | 23 | wieczernik | forma dawna | tak |
-| 1700 | wieczerzą | 23 | Wieczerza, wieczerza | nazwa własna, forma dawna | tak |
-| 1701 | wieloetnicznej | 23 |  | brak w SGJP |  |
-| 1702 | wielopole | 23 | Wielopole | nazwa własna |  |
-| 1703 | wiktuałów | 23 | wiktuały | forma dawna | tak |
-| 1704 | wilczak | 23 | Wilczak | nazwa własna |  |
-| 1705 | wisłockiej | 23 | Wisłocka | nazwa własna |  |
-| 1706 | wronek | 23 | Wronek, Wronka, Wronki | nazwa własna |  |
-| 1707 | wyedukowani | 23 | wyedukować | forma dawna | tak |
-| 1708 | wynegocjowali | 23 | wynegocjować | forma dawna | tak |
-| 1709 | wyoutowany | 23 |  | brak w SGJP |  |
-| 1710 | zali | 23 | zali | forma dawna | tak |
-| 1711 | zaślubinach | 23 | zaślubiny | forma dawna | tak |
-| 1712 | ślązakom | 23 | Ślązak | wielka litera |  |
-| 1713 | acedii | 22 |  | brak w SGJP |  |
-| 1714 | admiratorów | 22 | admirator | forma dawna | tak |
-| 1715 | andromeda | 22 | Andromeda | nazwa własna |  |
-| 1716 | beduinów | 22 | Beduin, beduin | wielka litera, forma dawna | tak |
-| 1717 | bezkluczykowego | 22 |  | brak w SGJP |  |
-| 1718 | bezkluczykowy | 22 |  | brak w SGJP |  |
-| 1719 | bezmleczny | 22 |  | brak w SGJP |  |
-| 1720 | bidulu | 22 |  | brak w SGJP |  |
-| 1721 | bioetycznej | 22 |  | brak w SGJP |  |
-| 1722 | biokominek | 22 |  | brak w SGJP |  |
-| 1723 | ble | 22 |  | brak w SGJP |  |
-| 1724 | borzęcki | 22 | Borzęcki | nazwa własna |  |
-| 1725 | braciak | 22 |  | brak w SGJP |  |
-| 1726 | bułat | 22 | Bułat, bułat | nazwa własna, forma dawna | tak |
-| 1727 | bułata | 22 | Bułat, bułat | nazwa własna, forma dawna | tak |
-| 1728 | bębniarz | 22 | bębniarz | forma dawna | tak |
-| 1729 | campos | 22 |  | brak w SGJP |  |
-| 1730 | cyberataki | 22 |  | brak w SGJP |  |
-| 1731 | dmuchańce | 22 |  | brak w SGJP |  |
-| 1732 | dwupłytowy | 22 |  | brak w SGJP |  |
-| 1733 | eureko | 22 | Eureka | nazwa własna |  |
-| 1734 | farę | 22 | Fara, fara | nazwa własna, forma dawna | tak |
-| 1735 | fastback | 22 |  | brak w SGJP |  |
-| 1736 | firefly | 22 |  | brak w SGJP |  |
-| 1737 | foot | 22 |  | brak w SGJP |  |
-| 1738 | gaming | 22 |  | brak w SGJP |  |
-| 1739 | gder | 22 | gdera | forma dawna | tak |
-| 1740 | glee | 22 |  | brak w SGJP |  |
-| 1741 | gorzałka | 22 | Gorzałek, Gorzałka, gorzałka | nazwa własna, forma dawna | tak |
-| 1742 | heimat | 22 |  | brak w SGJP |  |
-| 1743 | helence | 22 | Helenka | nazwa własna |  |
-| 1744 | heteronimów | 22 |  | brak w SGJP |  |
-| 1745 | icek | 22 | Icek | nazwa własna |  |
-| 1746 | industrialnego | 22 | industrialny | forma dawna | tak |
-| 1747 | jagnięcina | 22 | jagnięcina | forma dawna | tak |
-| 1748 | jarstwo | 22 | jarstwo | forma dawna | tak |
-| 1749 | jerez | 22 |  | brak w SGJP |  |
-| 1750 | kanoniczej | 22 |  | brak w SGJP |  |
-| 1751 | karmiciele | 22 | karmiciel | forma dawna | tak |
-| 1752 | ketamina | 22 |  | brak w SGJP |  |
-| 1753 | kompostownik | 22 |  | brak w SGJP |  |
-| 1754 | kulturkampf | 22 |  | brak w SGJP |  |
-| 1755 | lipnie | 22 | Lipna, Lipno, lipnąć | nazwa własna, forma dawna | tak |
-| 1756 | messenger | 22 |  | brak w SGJP |  |
-| 1757 | mikrobiom | 22 |  | brak w SGJP |  |
-| 1758 | możny | 22 | możny | forma dawna | tak |
-| 1759 | mrówa | 22 |  | brak w SGJP |  |
-| 1760 | muffinki | 22 |  | brak w SGJP |  |
-| 1761 | nata | 22 | Nata | nazwa własna |  |
-| 1762 | natenczas | 22 | natenczas | forma dawna | tak |
-| 1763 | nebraski | 22 | Nebraska | nazwa własna |  |
-| 1764 | negra | 22 | Negr | wielka litera |  |
-| 1765 | niskoemisyjne | 22 |  | brak w SGJP |  |
-| 1766 | niwy | 22 | Niwa, Niwy, niwa | nazwa własna, forma dawna | tak |
-| 1767 | olender | 22 | Olender | nazwa własna |  |
-| 1768 | orzeszkową | 22 | Orzeszkowa | nazwa własna |  |
-| 1769 | paliwoda | 22 | Paliwoda, paliwoda | nazwa własna, forma dawna | tak |
-| 1770 | palpitacji | 22 | palpitacja | forma dawna | tak |
-| 1771 | peri | 22 |  | brak w SGJP |  |
-| 1772 | petroleum | 22 |  | brak w SGJP |  |
-| 1773 | proof | 22 |  | brak w SGJP |  |
-| 1774 | prowadzać | 22 | prowadzać | forma dawna | tak |
-| 1775 | przednio | 22 | przedni, przednio | cząstka niesamodzielna, forma dawna | tak |
-| 1776 | przekupniów | 22 | przekupień | forma dawna | tak |
-| 1777 | przywdziać | 22 | przywdziać | forma dawna | tak |
-| 1778 | przywdziała | 22 | przywdziać | forma dawna | tak |
-| 1779 | psycho | 22 | psycha | forma dawna | tak |
-| 1780 | pulsoksymetr | 22 |  | brak w SGJP |  |
-| 1781 | płoche | 22 | płochy | forma dawna | tak |
-| 1782 | rybińska | 22 | Rybińska | nazwa własna |  |
-| 1783 | schadzkę | 22 | schadzka | forma dawna | tak |
-| 1784 | shea | 22 |  | brak w SGJP |  |
-| 1785 | siciński | 22 | Siciński | nazwa własna |  |
-| 1786 | skrzydłokwiat | 22 |  | brak w SGJP |  |
-| 1787 | spękania | 22 | spękać | forma dawna | tak |
-| 1788 | spękanych | 22 | spękać | forma dawna | tak |
-| 1789 | stety | 22 |  | brak w SGJP |  |
-| 1790 | szczętem | 22 | szcząt, szczęt | forma dawna | tak |
-| 1791 | służebnicą | 22 | służebnica | forma dawna | tak |
-| 1792 | watt | 22 | Watt | nazwa własna |  |
-| 1793 | wczesnoszkolnym | 22 |  | brak w SGJP |  |
-| 1794 | wybrance | 22 | wybranka | forma dawna | tak |
-| 1795 | wykasował | 22 | wykasować | forma dawna | tak |
-| 1796 | zalotników | 22 | zalotnik | forma dawna | tak |
-| 1797 | ziutek | 22 | Ziutek, Ziutka | nazwa własna |  |
-| 1798 | zmełł | 22 | zemleć | forma dawna | tak |
-| 1799 | angola | 21 | Angol, Angola | wielka litera |  |
-| 1800 | antysmogowe | 21 |  | brak w SGJP |  |
-| 1801 | antysmogową | 21 |  | brak w SGJP |  |
-| 1802 | antysystemowej | 21 |  | brak w SGJP |  |
-| 1803 | batmanem | 21 |  | brak w SGJP |  |
-| 1804 | białce | 21 | Białka, Białko, białka | nazwa własna, forma dawna | tak |
-| 1805 | bielana | 21 | Bielan | nazwa własna |  |
-| 1806 | bielec | 21 | Bielec | nazwa własna |  |
-| 1807 | brandingu | 21 |  | brak w SGJP |  |
-| 1808 | bukłak | 21 | bukłak | forma dawna | tak |
-| 1809 | compendium | 21 |  | brak w SGJP |  |
-| 1810 | dobywający | 21 | dobywać | forma dawna | tak |
-| 1811 | dolby | 21 | dolby | marka |  |
-| 1812 | doradztwie | 21 | doradztwo | forma dawna | tak |
-| 1813 | dresa | 21 |  | brak w SGJP |  |
-| 1814 | elektroodpadów | 21 |  | brak w SGJP |  |
-| 1815 | faille | 21 |  | brak w SGJP |  |
-| 1816 | familią | 21 | familia | forma dawna | tak |
-| 1817 | firek | 21 | Firek, firka | nazwa własna, forma dawna | tak |
-| 1818 | gaona | 21 |  | brak w SGJP |  |
-| 1819 | generyczne | 21 | generyczny | forma dawna | tak |
-| 1820 | hifie | 21 |  | brak w SGJP |  |
-| 1821 | hospodarstwa | 21 | hospodarstwo | forma dawna | tak |
-| 1822 | iliryzmu | 21 |  | brak w SGJP |  |
-| 1823 | iluzjon | 21 | iluzjon | forma dawna | tak |
-| 1824 | jarecka | 21 | Jarecka | nazwa własna |  |
-| 1825 | jun | 21 | junior | skrót |  |
-| 1826 | kaduka | 21 | Kaduk, kaduk | nazwa własna, forma dawna | tak |
-| 1827 | karolinkę | 21 | Karolinka | nazwa własna |  |
-| 1828 | kasztelance | 21 | kasztelanka | forma dawna | tak |
-| 1829 | kasztelankę | 21 | kasztelanka | forma dawna | tak |
-| 1830 | kogeneracja | 21 |  | brak w SGJP |  |
-| 1831 | konsultorów | 21 | konsultor | forma dawna | tak |
-| 1832 | księżnę | 21 | księżna | forma dawna | tak |
-| 1833 | kukuła | 21 | Kukuł, Kukuła | nazwa własna |  |
-| 1834 | kwasowo | 21 | Kwasowo, kwasowy | cząstka niesamodzielna, nazwa własna |  |
-| 1835 | lachów | 21 | Lach, Lachowo, Lachy | nazwa własna, forma dawna | tak |
-| 1836 | lamentuje | 21 | lamentować | forma dawna | tak |
-| 1837 | leutnanta | 21 |  | brak w SGJP |  |
-| 1838 | marsjan | 21 | Marsjanin | wielka litera |  |
-| 1839 | masala | 21 |  | brak w SGJP |  |
-| 1840 | metadanych | 21 |  | brak w SGJP |  |
-| 1841 | minizoo | 21 |  | brak w SGJP |  |
-| 1842 | napitku | 21 | napitek | forma dawna | tak |
-| 1843 | niewiasto | 21 | niewiasta | forma dawna | tak |
-| 1844 | nominować | 21 | nominować | forma dawna | tak |
-| 1845 | nul | 21 | nul, nula | forma dawna | tak |
-| 1846 | nędzników | 21 | nędznik | forma dawna | tak |
-| 1847 | okazjonalny | 21 | okazjonalny | forma dawna | tak |
-| 1848 | pensjonarka | 21 | pensjonarka | forma dawna | tak |
-| 1849 | pera | 21 | Per, Pera | nazwa własna |  |
-| 1850 | period | 21 | period | forma dawna | tak |
-| 1851 | pokłonach | 21 | pokłon | forma dawna | tak |
-| 1852 | pokłonu | 21 | pokłon | forma dawna | tak |
-| 1853 | polaczki | 21 | Polaczek | nazwa własna |  |
-| 1854 | policystycznych | 21 |  | brak w SGJP |  |
-| 1855 | prunus | 21 |  | brak w SGJP |  |
-| 1856 | prywatka | 21 | prywatka | forma dawna | tak |
-| 1857 | przednowoczesne | 21 |  | brak w SGJP |  |
-| 1858 | przystoją | 21 | przystać | forma dawna | tak |
-| 1859 | punctum | 21 |  | brak w SGJP |  |
-| 1860 | rangera | 21 |  | brak w SGJP |  |
-| 1861 | rank | 21 |  | brak w SGJP |  |
-| 1862 | rewolwerowca | 21 | rewolwerowiec | forma dawna | tak |
-| 1863 | rumuna | 21 | Rumun | wielka litera |  |
-| 1864 | salwować | 21 | salwować | forma dawna | tak |
-| 1865 | sherlocku | 21 | Sherlock | nazwa własna |  |
-| 1866 | signifiant | 21 |  | brak w SGJP |  |
-| 1867 | skonfundowana | 21 | skonfundować | forma dawna | tak |
-| 1868 | sprezentowała | 21 | sprezentować | forma dawna | tak |
-| 1869 | stróżyk | 21 | Stróżyk | nazwa własna |  |
-| 1870 | surogacji | 21 |  | brak w SGJP |  |
-| 1871 | szadkowska | 21 | Szadkowska | nazwa własna |  |
-| 1872 | szoł | 21 | Szoła | nazwa własna |  |
-| 1873 | taborski | 21 | Taborski | nazwa własna |  |
-| 1874 | thai | 21 |  | brak w SGJP |  |
-| 1875 | trash | 21 |  | brak w SGJP |  |
-| 1876 | tycoon | 21 |  | brak w SGJP |  |
-| 1877 | ubogacić | 21 | ubogacić | forma dawna | tak |
-| 1878 | wieloetnicznym | 21 |  | brak w SGJP |  |
-| 1879 | wojażach | 21 | wojaż | forma dawna | tak |
-| 1880 | włościanie | 21 | włościanin | forma dawna | tak |
-| 1881 | łabuń | 21 | Łabunie, Łabuń | nazwa własna |  |
-| 1882 | żołądkowo | 21 | żołądkowy | cząstka niesamodzielna |  |
-| 1883 | aja | 20 |  | brak w SGJP |  |
-| 1884 | antyniemieckich | 20 |  | brak w SGJP |  |
-| 1885 | antyniemieckie | 20 |  | brak w SGJP |  |
-| 1886 | antysystemowa | 20 |  | brak w SGJP |  |
-| 1887 | aukcyjne | 20 | aukcyjny | forma dawna | tak |
-| 1888 | aurorę | 20 | Aurora | nazwa własna |  |
-| 1889 | bengalu | 20 | Bengal | nazwa własna |  |
-| 1890 | bieży | 20 | bieżeć | forma dawna | tak |
-| 1891 | blackout | 20 |  | brak w SGJP |  |
-| 1892 | borelowskiego | 20 |  | brak w SGJP |  |
-| 1893 | celebrity | 20 |  | brak w SGJP |  |
-| 1894 | ciżbie | 20 | ciżba | forma dawna | tak |
-| 1895 | cruisera | 20 |  | brak w SGJP |  |
-| 1896 | diakonii | 20 | diakonia | forma dawna | tak |
-| 1897 | dulcynea | 20 | dulcynea | forma dawna | tak |
-| 1898 | dżelady | 20 |  | brak w SGJP |  |
-| 1899 | fary | 20 | Fara, far, fara | nazwa własna, forma dawna | tak |
-| 1900 | gangsta | 20 |  | brak w SGJP |  |
-| 1901 | gruzinka | 20 | Gruzinka | wielka litera |  |
-| 1902 | intermodalne | 20 |  | brak w SGJP |  |
-| 1903 | iwanowski | 20 | Iwanowski | nazwa własna |  |
-| 1904 | jagodziak | 20 |  | brak w SGJP |  |
-| 1905 | kajetu | 20 | kajet | forma dawna | tak |
-| 1906 | kamienicznik | 20 | kamienicznik | forma dawna | tak |
-| 1907 | kernel | 20 |  | brak w SGJP |  |
-| 1908 | konfraterni | 20 | konfraternia | forma dawna | tak |
-| 1909 | kraja | 20 | Kraj | nazwa własna |  |
-| 1910 | kresowianie | 20 | kresowianin | mieszkaniec (wielka litera od 2026) |  |
-| 1911 | krokusowa | 20 |  | brak w SGJP |  |
-| 1912 | label | 20 |  | brak w SGJP |  |
-| 1913 | lamentują | 20 | lamentować | forma dawna | tak |
-| 1914 | lokalsów | 20 |  | brak w SGJP |  |
-| 1915 | lutrem | 20 | Luter, luter | nazwa własna, forma dawna | tak |
-| 1916 | malczyk | 20 | Malczyk | nazwa własna |  |
-| 1917 | mercedesami | 20 | mercedes | marka |  |
-| 1918 | mizia | 20 | Mizia | nazwa własna |  |
-| 1919 | motorsport | 20 |  | brak w SGJP |  |
-| 1920 | mołodecki | 20 | Mołodecki | nazwa własna |  |
-| 1921 | możnego | 20 | Możne, możny | nazwa własna, forma dawna | tak |
-| 1922 | node | 20 |  | brak w SGJP |  |
-| 1923 | nyssy | 20 |  | brak w SGJP |  |
-| 1924 | patch | 20 |  | brak w SGJP |  |
-| 1925 | pompadour | 20 | pompadour | forma dawna | tak |
-| 1926 | potańcówka | 20 | potańcówka | forma dawna | tak |
-| 1927 | predyktorem | 20 |  | brak w SGJP |  |
-| 1928 | prokreację | 20 | prokreacja | forma dawna | tak |
-| 1929 | prorodzinna | 20 |  | brak w SGJP |  |
-| 1930 | prot | 20 | Prot | nazwa własna |  |
-| 1931 | przepiórcze | 20 | przepiórczy | forma dawna | tak |
-| 1932 | przyodziewku | 20 | przyodziewek | forma dawna | tak |
-| 1933 | rolls | 20 |  | brak w SGJP |  |
-| 1934 | rumunem | 20 | Rumun | wielka litera |  |
-| 1935 | rwanda | 20 | Rwanda | nazwa własna |  |
-| 1936 | rzyć | 20 | rzyć | forma dawna | tak |
-| 1937 | sandwich | 20 |  | brak w SGJP |  |
-| 1938 | smoothie | 20 |  | brak w SGJP |  |
-| 1939 | soc | 20 |  | brak w SGJP |  |
-| 1940 | sołdat | 20 | sołdat | forma dawna | tak |
-| 1941 | sukcesyjnego | 20 | sukcesyjny | forma dawna | tak |
-| 1942 | surduty | 20 | surdut | forma dawna | tak |
-| 1943 | szoa | 20 | Szoa | wielka litera |  |
-| 1944 | tadam | 20 |  | brak w SGJP |  |
-| 1945 | telemedycyna | 20 |  | brak w SGJP |  |
-| 1946 | telemedycyny | 20 |  | brak w SGJP |  |
-| 1947 | tinker | 20 |  | brak w SGJP |  |
-| 1948 | tip | 20 |  | brak w SGJP |  |
-| 1949 | trygony | 20 |  | brak w SGJP |  |
-| 1950 | tumska | 20 | tumski | forma dawna | tak |
-| 1951 | tumski | 20 | tumski | forma dawna | tak |
-| 1952 | warrozy | 20 |  | brak w SGJP |  |
-| 1953 | wczesnoporonne | 20 |  | brak w SGJP |  |
-| 1954 | wdział | 20 | wdziać | forma dawna | tak |
-| 1955 | weselnicy | 20 | weselnica, weselnik | forma dawna | tak |
-| 1956 | wyedukowanych | 20 | wyedukować | forma dawna | tak |
-| 1957 | wysługę | 20 | wysługa | forma dawna | tak |
-| 1958 | yassu | 20 |  | brak w SGJP |  |
-| 1959 | zaszalał | 20 | zaszaleć | forma dawna | tak |
-| 1960 | ziu | 20 |  | brak w SGJP |  |
-| 1961 | łabędzka | 20 | Łabędzka | nazwa własna |  |
-| 1962 | łgał | 20 | łgać | forma dawna | tak |
-| 1963 | abdula | 19 |  | brak w SGJP |  |
-| 1964 | ambu | 19 |  | brak w SGJP |  |
-| 1965 | antysystemowego | 19 |  | brak w SGJP |  |
-| 1966 | astralu | 19 |  | brak w SGJP |  |
-| 1967 | ausweis | 19 |  | brak w SGJP |  |
-| 1968 | bacz | 19 | Bacz, Bacza, Bacze | nazwa własna, forma dawna | tak |
-| 1969 | bezkosztowo | 19 |  | brak w SGJP |  |
-| 1970 | billym | 19 |  | brak w SGJP |  |
-| 1971 | bolku | 19 | Bolek, Bolko | nazwa własna |  |
-| 1972 | branding | 19 |  | brak w SGJP |  |
-| 1973 | chillout | 19 |  | brak w SGJP |  |
-| 1974 | cioch | 19 | Cioch | nazwa własna |  |
-| 1975 | defensorzy | 19 | defensor | forma dawna | tak |
-| 1976 | desa | 19 | desa | wyłączenie z zasad SJP.pl (ZDS) |  |
-| 1977 | diariusz | 19 | diariusz | forma dawna | tak |
-| 1978 | disko | 19 |  | brak w SGJP |  |
-| 1979 | dulcynei | 19 | dulcynea | forma dawna | tak |
-| 1980 | eugenio | 19 | Eugenia | nazwa własna |  |
-| 1981 | eurowybory | 19 |  | brak w SGJP |  |
-| 1982 | fedor | 19 | Fedor | nazwa własna |  |
-| 1983 | feldgrau | 19 |  | brak w SGJP |  |
-| 1984 | filemon | 19 | Filemon | nazwa własna |  |
-| 1985 | fiume | 19 | fiume | forma dawna | tak |
-| 1986 | fotę | 19 | Fota | nazwa własna |  |
-| 1987 | frymark | 19 | Frymark, frymark | nazwa własna, forma dawna | tak |
-| 1988 | gilaków | 19 |  | brak w SGJP |  |
-| 1989 | golibroda | 19 | golibroda | forma dawna | tak |
-| 1990 | gwałtowanie | 19 | gwałtować | forma dawna | tak |
-| 1991 | górak | 19 | Górak | nazwa własna |  |
-| 1992 | hangarowej | 19 |  | brak w SGJP |  |
-| 1993 | hebe | 19 |  | brak w SGJP |  |
-| 1994 | ibuprofen | 19 |  | brak w SGJP |  |
-| 1995 | icka | 19 | Icek | nazwa własna |  |
-| 1996 | industrialnych | 19 | industrialny | forma dawna | tak |
-| 1997 | industrie | 19 | industria | forma dawna | tak |
-| 1998 | intermodalny | 19 |  | brak w SGJP |  |
-| 1999 | jawnogrzesznicy | 19 | jawnogrzesznica, jawnogrzesznik | forma dawna | tak |
-| 2000 | jungle | 19 |  | brak w SGJP |  |
+| 313 | saida | 106 |  | brak w SGJP |  |
+| 314 | thompson | 106 |  | brak w SGJP |  |
+| 315 | tora | 106 | Tor, Tora | nazwa własna |  |
+| 316 | czartoryskich | 105 | Czartoryska, Czartoryski | nazwa własna |  |
+| 317 | filipem | 105 | Filip, filip | nazwa własna, forma dawna | tak |
+| 318 | antydumpingowe | 104 |  | brak w SGJP |  |
+| 319 | borowiak | 104 | Borowiak | nazwa własna |  |
+| 320 | limited | 104 |  | brak w SGJP |  |
+| 321 | włocławek | 104 | Włocławek | nazwa własna |  |
+| 322 | grażynę | 103 | Grażyna | nazwa własna |  |
+| 323 | job | 103 | Job, Księga Joba | wielka litera |  |
+| 324 | weronice | 103 | Weronika | nazwa własna |  |
+| 325 | iże | 102 | iże | forma dawna | tak |
+| 326 | januszowi | 102 | Janusz | nazwa własna |  |
+| 327 | piechociński | 102 | Piechociński | nazwa własna |  |
+| 328 | ultra | 102 |  | brak w SGJP |  |
+| 329 | bull | 101 | Bulla | nazwa własna |  |
+| 330 | focha | 101 | Foch | nazwa własna |  |
+| 331 | marysią | 101 | Marysia | nazwa własna |  |
+| 332 | pańci | 101 |  | brak w SGJP |  |
+| 333 | augustem | 100 | August, august | nazwa własna, forma dawna | tak |
+| 334 | jantar | 100 | Jantar, jantar | nazwa własna, forma dawna | tak |
+| 335 | japończyk | 100 | Japończyk | wielka litera |  |
+| 336 | miłoszowi | 100 | Miłosz | nazwa własna |  |
+| 337 | second | 100 |  | brak w SGJP |  |
+| 338 | ew | 99 | Ewa, Ewy, ewentualnie | skrót, nazwa własna |  |
+| 339 | fanpage | 99 |  | brak w SGJP |  |
+| 340 | rollo | 99 | Rolla | nazwa własna |  |
+| 341 | sharon | 99 |  | brak w SGJP |  |
+| 342 | aldis | 98 |  | brak w SGJP |  |
+| 343 | gajda | 98 | Gajda, gajda | nazwa własna, forma dawna | tak |
+| 344 | newtona | 98 | Newton | nazwa własna |  |
+| 345 | superbohaterów | 98 |  | brak w SGJP |  |
+| 346 | bio | 97 |  | brak w SGJP |  |
+| 347 | chazan | 97 | Chazan | nazwa własna |  |
+| 348 | flow | 97 |  | brak w SGJP |  |
+| 349 | oksfordzie | 97 | Oksford | nazwa własna |  |
+| 350 | angoli | 96 | Angol, Angola | wielka litera |  |
+| 351 | bristol | 96 | Bristol | nazwa własna |  |
+| 352 | budda | 95 | Budda | nazwa własna |  |
+| 353 | maniek | 95 | Maniek, Mańka, Mańki | nazwa własna, forma dawna | tak |
+| 354 | mel | 95 | Mela | nazwa własna |  |
+| 355 | węgrom | 95 | Węgier, Węgra, Węgry | nazwa własna, forma dawna | tak |
+| 356 | aurora | 94 | Aurora | nazwa własna |  |
+| 357 | essen | 94 | Essen | nazwa własna |  |
+| 358 | jadzi | 94 | Jadzia | nazwa własna |  |
+| 359 | wit | 94 | Wit, Wita, Wity | nazwa własna |  |
+| 360 | gay | 93 | Gay | nazwa własna |  |
+| 361 | sia | 93 | si | forma dawna | tak |
+| 362 | springer | 93 | Springer | nazwa własna |  |
+| 363 | trygon | 93 |  | brak w SGJP |  |
+| 364 | carol | 92 |  | brak w SGJP |  |
+| 365 | wiktorze | 92 | Wiktor, wiktor | nazwa własna, forma dawna | tak |
+| 366 | bridge | 91 |  | brak w SGJP |  |
+| 367 | helenki | 91 | Helenka | nazwa własna |  |
+| 368 | majskiego | 91 |  | brak w SGJP |  |
+| 369 | ozana | 91 |  | brak w SGJP |  |
+| 370 | relokacji | 91 |  | brak w SGJP |  |
+| 371 | aspergera | 90 |  | brak w SGJP |  |
+| 372 | frankensteina | 90 | Frankenstein | nazwa własna |  |
+| 373 | karolinka | 90 | Karolinka | nazwa własna |  |
+| 374 | lisiecki | 90 | Lisiecki | nazwa własna |  |
+| 375 | postsowieckim | 90 |  | brak w SGJP |  |
+| 376 | włochom | 90 | Włoch, Włochy | wielka litera |  |
+| 377 | flis | 89 | Flis, flis | nazwa własna, forma dawna | tak |
+| 378 | outu | 89 |  | brak w SGJP |  |
+| 379 | pandory | 89 | Pandora | nazwa własna |  |
+| 380 | kossakowski | 88 | Kossakowski | nazwa własna |  |
+| 381 | menem | 88 | Men | nazwa własna |  |
+| 382 | sas | 88 | SAS, Sas | nazwa własna |  |
+| 383 | bi | 87 |  | brak w SGJP |  |
+| 384 | figaro | 87 | figaro | forma dawna | tak |
+| 385 | hawajach | 87 | Hawaje | nazwa własna |  |
+| 386 | nastka | 87 | Nastek, Nastka | nazwa własna |  |
+| 387 | afryką | 86 | Afryka | nazwa własna |  |
+| 388 | bang | 86 |  | brak w SGJP |  |
+| 389 | chazana | 86 | Chazan | nazwa własna |  |
+| 390 | hiszpana | 86 | Hiszpan | wielka litera |  |
+| 391 | peszek | 86 | Peszek, Peszka | nazwa własna |  |
+| 392 | blanco | 85 |  | brak w SGJP |  |
+| 393 | cupra | 85 |  | brak w SGJP |  |
+| 394 | dorotką | 85 | Dorotka | nazwa własna |  |
+| 395 | fine | 85 |  | brak w SGJP |  |
+| 396 | maya | 85 | May | nazwa własna |  |
+| 397 | modi | 85 |  | brak w SGJP |  |
+| 398 | prorosyjskie | 85 |  | brak w SGJP |  |
+| 399 | drug | 84 |  | brak w SGJP |  |
+| 400 | focusa | 84 |  | brak w SGJP |  |
+| 401 | grażyną | 84 | Grażyna | nazwa własna |  |
+| 402 | help | 84 |  | brak w SGJP |  |
+| 403 | lambert | 84 | Lambert, Lamberta, lambert | nazwa własna, forma dawna | tak |
+| 404 | podsiadło | 84 | Podsiadło, podsiąść | nazwa własna, forma dawna | tak |
+| 405 | wang | 84 |  | brak w SGJP |  |
+| 406 | zborowski | 84 | Zborowski | nazwa własna |  |
+| 407 | pie | 82 | Pia | nazwa własna |  |
+| 408 | wszytko | 82 |  | brak w SGJP |  |
+| 409 | bogdanka | 81 | Bogdanek, Bogdanka, bogdanka | nazwa własna, forma dawna | tak |
+| 410 | jednoróg | 81 | Jednoróg, jednoróg | nazwa własna, forma dawna | tak |
+| 411 | oberży | 81 | oberża | forma dawna | tak |
+| 412 | odzienie | 81 | odzienie | forma dawna | tak |
+| 413 | romanowski | 81 | Romanowski | nazwa własna |  |
+| 414 | rudnik | 81 | Rudnik, Rudniki, rudnik | nazwa własna, forma dawna | tak |
+| 415 | sandy | 81 |  | brak w SGJP |  |
+| 416 | wania | 81 | Wania, Wanio | nazwa własna |  |
+| 417 | abby | 80 | Abba, abba | nazwa własna, forma dawna | tak |
+| 418 | cannabis | 80 |  | brak w SGJP |  |
+| 419 | legal | 80 |  | brak w SGJP |  |
+| 420 | penny | 80 |  | brak w SGJP |  |
+| 421 | sajgon | 80 | Sajgon | nazwa własna |  |
+| 422 | tab | 80 | TAB, tabela | skrót, wielka litera |  |
+| 423 | żurawski | 80 | Żurawski | nazwa własna |  |
+| 424 | helenko | 79 | Helenka | nazwa własna |  |
+| 425 | krokusowej | 79 |  | brak w SGJP |  |
+| 426 | lolita | 79 | Lolita | nazwa własna |  |
+| 427 | lolity | 79 | Lolita | nazwa własna |  |
+| 428 | manchesterze | 79 | Manchester | nazwa własna |  |
+| 429 | rataj | 79 | Rataj, Rataje, rataj | nazwa własna, forma dawna | tak |
+| 430 | total | 79 |  | brak w SGJP |  |
+| 431 | warszawianka | 79 | Warszawianka, warszawianka | mieszkaniec (wielka litera od 2026), nazwa własna |  |
+| 432 | warszawianki | 79 | Warszawianka, warszawianka | mieszkaniec (wielka litera od 2026), nazwa własna |  |
+| 433 | kongo | 78 | Kongo | nazwa własna |  |
+| 434 | frankenstein | 77 | Frankenstein | nazwa własna |  |
+| 435 | prawił | 77 | prawić | forma dawna | tak |
+| 436 | regon | 77 | REGON | wielka litera |  |
+| 437 | han | 76 | Han, han | nazwa własna, forma dawna | tak |
+| 438 | ikar | 76 | Ikar | nazwa własna |  |
+| 439 | januszu | 76 | Janusz | nazwa własna |  |
+| 440 | kamp | 76 | Kampa | nazwa własna |  |
+| 441 | małachowskiego | 76 | Małachowski | nazwa własna |  |
+| 442 | sensei | 76 |  | brak w SGJP |  |
+| 443 | synowiec | 76 | Synowiec, synowiec | nazwa własna, forma dawna | tak |
+| 444 | bogdanem | 75 | Bogdan, bogdan | nazwa własna, forma dawna | tak |
+| 445 | dans | 75 |  | brak w SGJP |  |
+| 446 | helmut | 75 | Helmut | nazwa własna |  |
+| 447 | kaleta | 75 | Kaleta, kaleta | nazwa własna, forma dawna | tak |
+| 448 | lounge | 75 |  | brak w SGJP |  |
+| 449 | nazad | 75 | nazad | forma dawna | tak |
+| 450 | ups | 75 | UPS | wielka litera |  |
+| 451 | abba | 74 | ABBA, Abba, abba | nazwa własna, forma dawna | tak |
+| 452 | achillesa | 74 | Achilles | nazwa własna |  |
+| 453 | double | 74 |  | brak w SGJP |  |
+| 454 | handball | 74 |  | brak w SGJP |  |
+| 455 | hip | 74 |  | brak w SGJP |  |
+| 456 | kentucky | 74 |  | brak w SGJP |  |
+| 457 | krupniczej | 74 | krupniczy | forma dawna | tak |
+| 458 | personal | 74 |  | brak w SGJP |  |
+| 459 | szwajcarów | 74 | Szwajcar, szwajcar | wielka litera, forma dawna | tak |
+| 460 | łabunie | 74 | Łabunie, Łabuń | nazwa własna |  |
+| 461 | abdul | 73 |  | brak w SGJP |  |
+| 462 | kali | 73 | Kal, Kala, Kali | nazwa własna, forma dawna | tak |
+| 463 | nilu | 73 | Nil | nazwa własna |  |
+| 464 | rebeka | 73 | Rebeka | nazwa własna |  |
+| 465 | krawczyka | 72 | Krawczyk, krawczyk | nazwa własna, forma dawna | tak |
+| 466 | kumite | 72 |  | brak w SGJP |  |
+| 467 | leutnant | 72 |  | brak w SGJP |  |
+| 468 | solar | 72 |  | brak w SGJP |  |
+| 469 | tera | 72 | terać | forma dawna | tak |
+| 470 | leśniak | 71 | Leśniak | nazwa własna |  |
+| 471 | marianki | 71 | Marianek, Marianka, Marianki | nazwa własna |  |
+| 472 | morgenstern | 71 |  | brak w SGJP |  |
+| 473 | ny | 71 |  | brak w SGJP |  |
+| 474 | prometeusz | 71 | Prometeusz | nazwa własna |  |
+| 475 | rozalii | 71 | Rozalia | nazwa własna |  |
+| 476 | tipo | 71 | tipo | marka |  |
+| 477 | brytyjczyka | 70 | Brytyjczyk | wielka litera |  |
+| 478 | nil | 70 | Nil | nazwa własna |  |
+| 479 | pitt | 70 |  | brak w SGJP |  |
+| 480 | taszka | 70 |  | brak w SGJP |  |
+| 481 | uuu | 70 |  | brak w SGJP |  |
+| 482 | ślązak | 70 | Ślązak | wielka litera |  |
+| 483 | bobby | 69 |  | brak w SGJP |  |
+| 484 | cabrio | 69 |  | brak w SGJP |  |
+| 485 | jaruga | 69 | Jaruga, jaruga | nazwa własna, forma dawna | tak |
+| 486 | królewca | 69 | Królewiec | nazwa własna |  |
+| 487 | sasa | 69 | Sas | nazwa własna |  |
+| 488 | skarbek | 69 | Skarbek, Skarbka, skarbek | nazwa własna, forma dawna | tak |
+| 489 | włochem | 69 | Włoch | wielka litera |  |
+| 490 | ewo | 68 | Ewa | nazwa własna |  |
+| 491 | gaga | 68 |  | brak w SGJP |  |
+| 492 | ksenia | 68 | Ksenia, Kseń | nazwa własna |  |
+| 493 | mercedesy | 68 | mercedes | marka |  |
+| 494 | pentagonu | 68 | Pentagon, pentagon | nazwa własna, forma dawna | tak |
+| 495 | anielka | 67 | Anielka | nazwa własna |  |
+| 496 | brytyjczykami | 67 | Brytyjczyk | wielka litera |  |
+| 497 | cruiser | 67 |  | brak w SGJP |  |
+| 498 | imperial | 67 | Imperial | nazwa własna |  |
+| 499 | kitty | 67 | Kitta | nazwa własna |  |
+| 500 | sojuz | 67 | Sojuz | nazwa własna |  |
+| 501 | trzykroć | 67 | trzykroć | forma dawna | tak |
+| 502 | uta | 67 |  | brak w SGJP |  |
+| 503 | brytyjczykom | 66 | Brytyjczyk | wielka litera |  |
+| 504 | czartoryskiego | 66 | Czartoryski | nazwa własna |  |
+| 505 | hackney | 66 |  | brak w SGJP |  |
+| 506 | hawaje | 66 | Hawaje | nazwa własna |  |
+| 507 | mirror | 66 |  | brak w SGJP |  |
+| 508 | neoliberalnego | 66 |  | brak w SGJP |  |
+| 509 | petar | 66 |  | brak w SGJP |  |
+| 510 | sherlock | 66 | Sherlock | nazwa własna |  |
+| 511 | streamu | 66 |  | brak w SGJP |  |
+| 512 | superbohatera | 66 |  | brak w SGJP |  |
+| 513 | aliści | 65 | aliści | forma dawna | tak |
+| 514 | bawialni | 65 | bawialnia, bawialny | forma dawna | tak |
+| 515 | gan | 65 | Gan, Gana, Gany | nazwa własna |  |
+| 516 | inków | 65 | Inka | nazwa własna |  |
+| 517 | newton | 65 | Newton | nazwa własna |  |
+| 518 | sand | 65 | Sand | nazwa własna |  |
+| 519 | blachodachówki | 64 |  | brak w SGJP |  |
+| 520 | donem | 64 | Don | nazwa własna |  |
+| 521 | filipowi | 64 | Filip, filip | nazwa własna, forma dawna | tak |
+| 522 | highway | 64 |  | brak w SGJP |  |
+| 523 | jopek | 64 | Jopek, jopka | nazwa własna, forma dawna | tak |
+| 524 | prorodzinnej | 64 |  | brak w SGJP |  |
+| 525 | wydyszał | 64 | wydyszać, wydyszeć | forma dawna | tak |
+| 526 | zyga | 64 | Zyga, zygać | nazwa własna, forma dawna | tak |
+| 527 | dona | 63 |  | brak w SGJP |  |
+| 528 | dwakroć | 63 | dwakroć | forma dawna | tak |
+| 529 | kaina | 63 | Kain | nazwa własna |  |
+| 530 | koreańczyków | 63 | Koreańczyk | wielka litera |  |
+| 531 | lolę | 63 |  | brak w SGJP |  |
+| 532 | odczepnego | 63 | odczepne, odczepny | forma dawna | tak |
+| 533 | prime | 63 |  | brak w SGJP |  |
+| 534 | rybiński | 63 | Rybiński | nazwa własna |  |
+| 535 | achilles | 62 | Achilles | nazwa własna |  |
+| 536 | bukowinie | 62 | Bukowina, bukowina | nazwa własna, forma dawna | tak |
+| 537 | charme | 62 |  | brak w SGJP |  |
+| 538 | community | 62 |  | brak w SGJP |  |
+| 539 | definitor | 62 | definitor | forma dawna | tak |
+| 540 | fus | 62 | Fus, fus | nazwa własna, forma dawna | tak |
+| 541 | gate | 62 |  | brak w SGJP |  |
+| 542 | glamour | 62 |  | brak w SGJP |  |
+| 543 | owocowo | 62 | owocowy | cząstka niesamodzielna |  |
+| 544 | pantałyku | 62 | pantałyk | forma dawna | tak |
+| 545 | podhale | 62 | Podhale | nazwa własna |  |
+| 546 | podorędziu | 62 | podorędzie | forma dawna | tak |
+| 547 | szymborską | 62 | Szymborska | nazwa własna |  |
+| 548 | białas | 61 | Białas, Białasy | nazwa własna |  |
+| 549 | bip | 61 |  | brak w SGJP |  |
+| 550 | brytyjka | 61 | Brytyjka | wielka litera |  |
+| 551 | bukowiny | 61 | Bukowina, Bukowiny, bukowina | nazwa własna, forma dawna | tak |
+| 552 | chia | 61 |  | brak w SGJP |  |
+| 553 | chor | 61 |  | brak w SGJP |  |
+| 554 | jakoż | 61 | jakoż | forma dawna | tak |
+| 555 | miecznikowski | 61 | Miecznikowski, miecznikowski | nazwa własna, forma dawna | tak |
+| 556 | odzienia | 61 | odzienie | forma dawna | tak |
+| 557 | postsowieckiej | 61 |  | brak w SGJP |  |
+| 558 | aua | 60 |  | brak w SGJP |  |
+| 559 | bondzie | 60 | Bonda, Bondzio | nazwa własna |  |
+| 560 | comics | 60 |  | brak w SGJP |  |
+| 561 | far | 60 | Fara, far, fara | nazwa własna, forma dawna | tak |
+| 562 | intermodalnych | 60 |  | brak w SGJP |  |
+| 563 | jałocha | 60 | Jałocha | nazwa własna |  |
+| 564 | luny | 60 | luna | forma dawna | tak |
+| 565 | panek | 60 | Panek, Panki, panek | nazwa własna, forma dawna | tak |
+| 566 | pank | 60 |  | brak w SGJP |  |
+| 567 | polaczek | 60 | Polaczek | nazwa własna |  |
+| 568 | proekologiczne | 60 |  | brak w SGJP |  |
+| 569 | romea | 60 | Romeo | nazwa własna |  |
+| 570 | tarzan | 60 | Tarzan | nazwa własna |  |
+| 571 | wychudzona | 60 | wychudzić | forma dawna | tak |
+| 572 | brackiej | 59 | Bracka, bracki | nazwa własna, forma dawna | tak |
+| 573 | deng | 59 |  | brak w SGJP |  |
+| 574 | gdula | 59 | Gdula | nazwa własna |  |
+| 575 | kazi | 59 | Kazia, kazić | nazwa własna, forma dawna | tak |
+| 576 | kuczma | 59 | Kuczma, kuczma | nazwa własna, forma dawna | tak |
+| 577 | pentagon | 59 | Pentagon, pentagon | nazwa własna, forma dawna | tak |
+| 578 | sterna | 59 | Stern, Sterna | nazwa własna |  |
+| 579 | zbójców | 59 | zbójca | forma dawna | tak |
+| 580 | ayahuaski | 58 |  | brak w SGJP |  |
+| 581 | grażynie | 58 | Grażyna | nazwa własna |  |
+| 582 | ikara | 58 | Ikar | nazwa własna |  |
+| 583 | królewcu | 58 | Królewiec | nazwa własna |  |
+| 584 | mmm | 58 |  | brak w SGJP |  |
+| 585 | pon | 58 | Pona | nazwa własna |  |
+| 586 | postsowieckiego | 58 |  | brak w SGJP |  |
+| 587 | sherlocka | 58 | Sherlock | nazwa własna |  |
+| 588 | sokołowa | 58 | Sokołow, Sokołowo, Sokołów | nazwa własna |  |
+| 589 | toi | 58 |  | brak w SGJP |  |
+| 590 | wege | 58 |  | brak w SGJP |  |
+| 591 | angeliki | 57 | Angelico, Angelika | nazwa własna |  |
+| 592 | eastern | 57 |  | brak w SGJP |  |
+| 593 | iwanem | 57 | Iwan | nazwa własna |  |
+| 594 | kasztelanka | 57 | kasztelanka | forma dawna | tak |
+| 595 | niewiastę | 57 | niewiasta | forma dawna | tak |
+| 596 | oiom | 57 |  | brak w SGJP |  |
+| 597 | oskarowi | 57 | Oskar | nazwa własna |  |
+| 598 | półmaraton | 57 |  | brak w SGJP |  |
+| 599 | track | 57 | Track | nazwa własna |  |
+| 600 | zielnej | 57 | zielny | forma dawna | tak |
+| 601 | agatka | 56 | Agatka | nazwa własna |  |
+| 602 | amelię | 56 | Amelia | nazwa własna |  |
+| 603 | biogazowni | 56 |  | brak w SGJP |  |
+| 604 | buga | 56 | Bug, Buga | nazwa własna |  |
+| 605 | cayenne | 56 |  | brak w SGJP |  |
+| 606 | depo | 56 | Depa, Depo, depo | nazwa własna, forma dawna | tak |
+| 607 | dirty | 56 |  | brak w SGJP |  |
+| 608 | dobył | 56 | dobyć | forma dawna | tak |
+| 609 | engine | 56 |  | brak w SGJP |  |
+| 610 | prawić | 56 | prawić | forma dawna | tak |
+| 611 | rozstaju | 56 | rozstaj | forma dawna | tak |
+| 612 | startup | 56 |  | brak w SGJP |  |
+| 613 | wieczorka | 56 | Wieczorek | nazwa własna |  |
+| 614 | bias | 55 | Bias | nazwa własna |  |
+| 615 | bundeswehry | 55 | Bundeswehra | nazwa własna |  |
+| 616 | bursa | 55 | Bursa, bursa | nazwa własna, forma dawna | tak |
+| 617 | butlera | 55 | Butler | nazwa własna |  |
+| 618 | cruise | 55 | Cruise | nazwa własna |  |
+| 619 | erasmus | 55 |  | brak w SGJP |  |
+| 620 | gorzałki | 55 | Gorzałek, Gorzałka, gorzałka | nazwa własna, forma dawna | tak |
+| 621 | graala | 55 |  | brak w SGJP |  |
+| 622 | kiss | 55 |  | brak w SGJP |  |
+| 623 | kossaka | 55 | Kossak | nazwa własna |  |
+| 624 | mercedesów | 55 | mercedes | marka |  |
+| 625 | moczar | 55 | Moczar, Moczary, moczar | nazwa własna, forma dawna | tak |
+| 626 | neoliberalnych | 55 |  | brak w SGJP |  |
+| 627 | piróg | 55 | Piróg, piróg | nazwa własna, forma dawna | tak |
+| 628 | seby | 55 |  | brak w SGJP |  |
+| 629 | tyn | 55 | tyn, tyna | forma dawna | tak |
+| 630 | adidasa | 54 | adidas | marka |  |
+| 631 | engineering | 54 |  | brak w SGJP |  |
+| 632 | eurowyborach | 54 |  | brak w SGJP |  |
+| 633 | foch | 54 | Foch | nazwa własna |  |
+| 634 | franta | 54 | Frant, frant | nazwa własna, forma dawna | tak |
+| 635 | iwanie | 54 | Iwan | nazwa własna |  |
+| 636 | kain | 54 | Kain | nazwa własna |  |
+| 637 | kamasze | 54 | Kamasz, Kamasze, kamasz | nazwa własna, forma dawna | tak |
+| 638 | koloseum | 54 | Koloseum | nazwa własna |  |
+| 639 | koranie | 54 | Koran | nazwa własna |  |
+| 640 | letnisko | 54 | Letnisko, letnisko | nazwa własna, forma dawna | tak |
+| 641 | talmudzie | 54 | Talmud | nazwa własna |  |
+| 642 | wparował | 54 | wparować | forma dawna | tak |
+| 643 | adidas | 53 | adidas | marka |  |
+| 644 | brześć | 53 | Brzeście, Brześć | nazwa własna |  |
+| 645 | dystrykcie | 53 | dystrykt | forma dawna | tak |
+| 646 | hustle | 53 |  | brak w SGJP |  |
+| 647 | kasztelanic | 53 | kasztelanic | forma dawna | tak |
+| 648 | slim | 53 |  | brak w SGJP |  |
+| 649 | szarek | 53 | Szarek, Szarki | nazwa własna |  |
+| 650 | wronkach | 53 | Wronek, Wronka, Wronki | nazwa własna |  |
+| 651 | zborowskiego | 53 | Zborowski, Zborowskie | nazwa własna |  |
+| 652 | bambino | 52 |  | brak w SGJP |  |
+| 653 | buchalter | 52 | buchalter | forma dawna | tak |
+| 654 | cepelii | 52 | Cepelia | nazwa własna |  |
+| 655 | daga | 52 | daga | forma dawna | tak |
+| 656 | eugenii | 52 | Eugenia | nazwa własna |  |
+| 657 | gwinta | 52 |  | brak w SGJP |  |
+| 658 | hezbollahu | 52 | Hezbollah | nazwa własna |  |
+| 659 | moby | 52 |  | brak w SGJP |  |
+| 660 | offshore | 52 |  | brak w SGJP |  |
+| 661 | piter | 52 | Piter, Pitera, piter | nazwa własna, forma dawna | tak |
+| 662 | splitu | 52 |  | brak w SGJP |  |
+| 663 | szczętu | 52 | szcząt, szczęt | forma dawna | tak |
+| 664 | szopen | 52 | Szopen | nazwa własna |  |
+| 665 | teneryfie | 52 | Teneryfa, teneryfa | nazwa własna, forma dawna | tak |
+| 666 | trzypunktowe | 52 |  | brak w SGJP |  |
+| 667 | ćwik | 52 | Ćwik, ćwik | nazwa własna, forma dawna | tak |
+| 668 | żywnie | 52 | Żywno, żywnie | nazwa własna, forma dawna | tak |
+| 669 | aldo | 51 |  | brak w SGJP |  |
+| 670 | bogdanki | 51 | Bogdanek, Bogdanka, Bogdanki | nazwa własna, forma dawna | tak |
+| 671 | dirkowi | 51 |  | brak w SGJP |  |
+| 672 | japończyka | 51 | Japończyk | wielka litera |  |
+| 673 | jednako | 51 | jednaki, jednako | forma dawna | tak |
+| 674 | kato | 51 | Kata, Kato | nazwa własna |  |
+| 675 | kazoo | 51 |  | brak w SGJP |  |
+| 676 | lamentowała | 51 | lamentować | forma dawna | tak |
+| 677 | ledowe | 51 |  | brak w SGJP |  |
+| 678 | oksfordu | 51 | Oksford | nazwa własna |  |
+| 679 | shopping | 51 |  | brak w SGJP |  |
+| 680 | srebrno | 51 | srebrno, srebrny | cząstka niesamodzielna, forma dawna | tak |
+| 681 | sylwka | 51 | Sylwek | nazwa własna |  |
+| 682 | szwedka | 51 | Szwedek, Szwedka | wielka litera |  |
+| 683 | torę | 51 | Tora | nazwa własna |  |
+| 684 | trading | 51 |  | brak w SGJP |  |
+| 685 | boć | 50 | Boć | nazwa własna |  |
+| 686 | chen | 50 |  | brak w SGJP |  |
+| 687 | display | 50 |  | brak w SGJP |  |
+| 688 | donna | 50 | donna | forma dawna | tak |
+| 689 | esa | 50 |  | brak w SGJP |  |
+| 690 | kampu | 50 |  | brak w SGJP |  |
+| 691 | piechocińskiego | 50 | Piechociński | nazwa własna |  |
+| 692 | piekarczyk | 50 | Piekarczyk, piekarczyk | nazwa własna, forma dawna | tak |
+| 693 | schetynówek | 50 |  | brak w SGJP |  |
+| 694 | skonfundowany | 50 | skonfundować | forma dawna | tak |
+| 695 | strong | 50 |  | brak w SGJP |  |
+| 696 | toro | 50 | Tora | nazwa własna |  |
+| 697 | augustowi | 49 | August, august | nazwa własna, forma dawna | tak |
+| 698 | bolesławca | 49 | Bolesławiec | nazwa własna |  |
+| 699 | french | 49 |  | brak w SGJP |  |
+| 700 | gif | 49 |  | brak w SGJP |  |
+| 701 | guwernantki | 49 | guwernantka | forma dawna | tak |
+| 702 | liberty | 49 | Libert | nazwa własna |  |
+| 703 | maczka | 49 | Maczek | nazwa własna |  |
+| 704 | małachowski | 49 | Małachowski | nazwa własna |  |
+| 705 | miele | 49 | Miela, mleć | nazwa własna, forma dawna | tak |
+| 706 | mirko | 49 | Mirka | nazwa własna |  |
+| 707 | ośmiorniczki | 49 |  | brak w SGJP |  |
+| 708 | poraj | 49 | Poraj, poraić, porać | nazwa własna, forma dawna | tak |
+| 709 | schadenfreude | 49 |  | brak w SGJP |  |
+| 710 | sub | 49 |  | brak w SGJP |  |
+| 711 | szwajcara | 49 | Szwajcar, szwajcar | wielka litera, forma dawna | tak |
+| 712 | try | 49 |  | brak w SGJP |  |
+| 713 | włochach | 49 | Włoch, Włochy | wielka litera |  |
+| 714 | adidasach | 48 | adidas | marka |  |
+| 715 | antydumpingowym | 48 |  | brak w SGJP |  |
+| 716 | bursie | 48 | Bursa, bursa | nazwa własna, forma dawna | tak |
+| 717 | ez | 48 | Księga Ezechiela | skrót, wielka litera |  |
+| 718 | guwernantka | 48 | guwernantka | forma dawna | tak |
+| 719 | hebrajczyków | 48 | Hebrajczyk, hebrajczyk | wielka litera, forma dawna | tak |
+| 720 | kolejowo | 48 | kolejowy | cząstka niesamodzielna |  |
+| 721 | nadobne | 48 | Nadobna, Nadobny, nadobny | nazwa własna, forma dawna | tak |
+| 722 | oblubienicy | 48 | oblubienica | forma dawna | tak |
+| 723 | prywatki | 48 | prywatka | forma dawna | tak |
+| 724 | próżnicy | 48 | próżnica | forma dawna | tak |
+| 725 | tutu | 48 |  | brak w SGJP |  |
+| 726 | zdunek | 48 | Zdunek, Zdunki | nazwa własna |  |
+| 727 | ślązaka | 48 | Ślązak | wielka litera |  |
+| 728 | bondy | 47 | Bonda | nazwa własna |  |
+| 729 | brut | 47 |  | brak w SGJP |  |
+| 730 | dobywa | 47 | dobywać | forma dawna | tak |
+| 731 | doors | 47 |  | brak w SGJP |  |
+| 732 | drift | 47 |  | brak w SGJP |  |
+| 733 | dubiel | 47 | Dubiel, Dubiela, dubiel | nazwa własna, forma dawna | tak |
+| 734 | karnes | 47 |  | brak w SGJP |  |
+| 735 | noise | 47 |  | brak w SGJP |  |
+| 736 | pss | 47 | PSS | nazwa własna |  |
+| 737 | półmaratonie | 47 |  | brak w SGJP |  |
+| 738 | safe | 47 |  | brak w SGJP |  |
+| 739 | short | 47 |  | brak w SGJP |  |
+| 740 | sojuza | 47 | Sojuz | nazwa własna |  |
+| 741 | takowej | 47 | takowy | forma dawna | tak |
+| 742 | transnarodowych | 47 |  | brak w SGJP |  |
+| 743 | łubieński | 47 | Łubieński | nazwa własna |  |
+| 744 | deo | 46 |  | brak w SGJP |  |
+| 745 | elektrośmieci | 46 |  | brak w SGJP |  |
+| 746 | etno | 46 | Etna | nazwa własna |  |
+| 747 | fides | 46 | Fides | nazwa własna |  |
+| 748 | helmuta | 46 | Helmut | nazwa własna |  |
+| 749 | kong | 46 | Kongo | nazwa własna |  |
+| 750 | marianka | 46 | Marianek, Marianka | nazwa własna |  |
+| 751 | panoptykon | 46 | panoptykon | forma dawna | tak |
+| 752 | rebeki | 46 | Rebeka | nazwa własna |  |
+| 753 | sardara | 46 |  | brak w SGJP |  |
+| 754 | szarmach | 46 | Szarmach | nazwa własna |  |
+| 755 | szuba | 46 | Szuba, szuba | nazwa własna, forma dawna | tak |
+| 756 | watergate | 46 | Watergate | nazwa własna |  |
+| 757 | żarki | 46 | Żarek, Żarka, Żarki | nazwa własna, forma dawna | tak |
+| 758 | adolescentów | 45 |  | brak w SGJP |  |
+| 759 | autoprezentacji | 45 |  | brak w SGJP |  |
+| 760 | fidżi | 45 |  | brak w SGJP |  |
+| 761 | floating | 45 |  | brak w SGJP |  |
+| 762 | freak | 45 |  | brak w SGJP |  |
+| 763 | laboratory | 45 |  | brak w SGJP |  |
+| 764 | meli | 45 | Mela | nazwa własna |  |
+| 765 | neoliberalna | 45 |  | brak w SGJP |  |
+| 766 | nous | 45 |  | brak w SGJP |  |
+| 767 | oberżysta | 45 | oberżysta | forma dawna | tak |
+| 768 | planszówki | 45 |  | brak w SGJP |  |
+| 769 | prorodzinną | 45 |  | brak w SGJP |  |
+| 770 | redefinicji | 45 |  | brak w SGJP |  |
+| 771 | sukiennic | 45 | Sukiennice, sukiennica | nazwa własna, forma dawna | tak |
+| 772 | transpłciowych | 45 |  | brak w SGJP |  |
+| 773 | wellness | 45 |  | brak w SGJP |  |
+| 774 | wprzódy | 45 | wprzódy | forma dawna | tak |
+| 775 | węgra | 45 | Węgier, Węgra, węgier | nazwa własna, forma dawna | tak |
+| 776 | arche | 44 |  | brak w SGJP |  |
+| 777 | caddy | 44 |  | brak w SGJP |  |
+| 778 | corner | 44 |  | brak w SGJP |  |
+| 779 | drama | 44 | drama | forma dawna | tak |
+| 780 | gi | 44 |  | brak w SGJP |  |
+| 781 | hat | 44 | Hat | nazwa własna |  |
+| 782 | jareckiego | 44 | Jarecki | nazwa własna |  |
+| 783 | jonaszem | 44 | Jonasz | nazwa własna |  |
+| 784 | kraft | 44 | Kraft | nazwa własna |  |
+| 785 | liftback | 44 |  | brak w SGJP |  |
+| 786 | ponaddwukrotnie | 44 |  | brak w SGJP |  |
+| 787 | prorosyjskiej | 44 |  | brak w SGJP |  |
+| 788 | rumun | 44 | Rumun | wielka litera |  |
+| 789 | salisbury | 44 |  | brak w SGJP |  |
+| 790 | superbohater | 44 |  | brak w SGJP |  |
+| 791 | superbohaterem | 44 |  | brak w SGJP |  |
+| 792 | terminatora | 44 | terminator | forma dawna | tak |
+| 793 | westa | 44 | westa | forma dawna | tak |
+| 794 | buba | 43 | Buba | nazwa własna |  |
+| 795 | czipsy | 43 |  | brak w SGJP |  |
+| 796 | disneyland | 43 | Disneyland | nazwa własna |  |
+| 797 | fortunata | 43 | Fortunat, Fortunata, fortunat | nazwa własna, forma dawna | tak |
+| 798 | gina | 43 |  | brak w SGJP |  |
+| 799 | hokkaido | 43 |  | brak w SGJP |  |
+| 800 | japończykom | 43 | Japończyk | wielka litera |  |
+| 801 | koreańczyk | 43 | Koreańczyk | wielka litera |  |
+| 802 | kossakowskiej | 43 | Kossakowska | nazwa własna |  |
+| 803 | kędy | 43 | kędy | forma dawna | tak |
+| 804 | manchesterem | 43 | Manchester | nazwa własna |  |
+| 805 | międzygminnego | 43 |  | brak w SGJP |  |
+| 806 | neoliberalny | 43 |  | brak w SGJP |  |
+| 807 | półmaratonu | 43 |  | brak w SGJP |  |
+| 808 | romanowska | 43 | Romanowska | nazwa własna |  |
+| 809 | takową | 43 | takowy | forma dawna | tak |
+| 810 | apart | 42 |  | brak w SGJP |  |
+| 811 | auguście | 42 | August, Augusta, august | nazwa własna, forma dawna | tak |
+| 812 | bogdanowi | 42 | Bogdan, bogdan | nazwa własna, forma dawna | tak |
+| 813 | bohema | 42 | bohema | forma dawna | tak |
+| 814 | bolesławcu | 42 | Bolesławiec | nazwa własna |  |
+| 815 | brrr | 42 |  | brak w SGJP |  |
+| 816 | eurogrupy | 42 |  | brak w SGJP |  |
+| 817 | farze | 42 | Fara, far, fara | nazwa własna, forma dawna | tak |
+| 818 | forward | 42 |  | brak w SGJP |  |
+| 819 | insider | 42 |  | brak w SGJP |  |
+| 820 | manualem | 42 |  | brak w SGJP |  |
+| 821 | mau | 42 |  | brak w SGJP |  |
+| 822 | mileny | 42 | Milena | nazwa własna |  |
+| 823 | morgana | 42 | Morgan | nazwa własna |  |
+| 824 | niewiastą | 42 | niewiasta | forma dawna | tak |
+| 825 | pohybel | 42 | pohybel | forma dawna | tak |
+| 826 | trek | 42 |  | brak w SGJP |  |
+| 827 | ulissesa | 42 | Ulisses | nazwa własna |  |
+| 828 | wii | 42 | Wija | nazwa własna |  |
+| 829 | żegoty | 42 | Żegota, Żegoty | nazwa własna |  |
+| 830 | agatki | 41 | Agatka | nazwa własna |  |
+| 831 | alę | 41 | Ala | nazwa własna |  |
+| 832 | bondem | 41 |  | brak w SGJP |  |
+| 833 | disneylandu | 41 | Disneyland | nazwa własna |  |
+| 834 | florin | 41 |  | brak w SGJP |  |
+| 835 | hezbollah | 41 | Hezbollah | nazwa własna |  |
+| 836 | hifem | 41 |  | brak w SGJP |  |
+| 837 | kiego | 41 | ki | forma dawna | tak |
+| 838 | kmieć | 41 | Kmieć, kmieć | nazwa własna, forma dawna | tak |
+| 839 | komi | 41 |  | brak w SGJP |  |
+| 840 | królak | 41 | Królak | nazwa własna |  |
+| 841 | kwinkunks | 41 | kwinkunks | forma dawna | tak |
+| 842 | marchewa | 41 | Marchewa | nazwa własna |  |
+| 843 | padre | 41 |  | brak w SGJP |  |
+| 844 | pitta | 41 |  | brak w SGJP |  |
+| 845 | pizdu | 41 |  | brak w SGJP |  |
+| 846 | rzezimieszków | 41 | rzezimieszek | forma dawna | tak |
+| 847 | sotni | 41 | sotnia | forma dawna | tak |
+| 848 | temida | 41 | Temida | nazwa własna |  |
+| 849 | ultima | 41 |  | brak w SGJP |  |
+| 850 | wiki | 41 | Wika | nazwa własna |  |
+| 851 | wychudzoną | 41 | wychudzić | forma dawna | tak |
+| 852 | łabędzki | 41 | Łabędzki | nazwa własna |  |
+| 853 | antropocenu | 40 |  | brak w SGJP |  |
+| 854 | antybakteryjne | 40 |  | brak w SGJP |  |
+| 855 | augustów | 40 | August, Augustowo, Augustów | nazwa własna, forma dawna | tak |
+| 856 | autopromocji | 40 |  | brak w SGJP |  |
+| 857 | bolkiem | 40 | Bolc, Bolek, Bolko | nazwa własna |  |
+| 858 | county | 40 |  | brak w SGJP |  |
+| 859 | cyrograf | 40 | cyrograf | forma dawna | tak |
+| 860 | desperat | 40 | desperat | forma dawna | tak |
+| 861 | gminu | 40 | gmin | forma dawna | tak |
+| 862 | grid | 40 |  | brak w SGJP |  |
+| 863 | homolobby | 40 |  | brak w SGJP |  |
+| 864 | krakusa | 40 | Krakus, krakus | mieszkaniec (wielka litera od 2026), nazwa własna |  |
+| 865 | marceliny | 40 | Marcelin, Marcelina | nazwa własna |  |
+| 866 | mindfulness | 40 |  | brak w SGJP |  |
+| 867 | prozdrowotne | 40 |  | brak w SGJP |  |
+| 868 | siemensa | 40 | Siemens | nazwa własna |  |
+| 869 | startupy | 40 |  | brak w SGJP |  |
+| 870 | sukiennicach | 40 | Sukiennice, sukiennica | nazwa własna, forma dawna | tak |
+| 871 | szopena | 40 | Szopen | nazwa własna |  |
+| 872 | temidy | 40 | Temida | nazwa własna |  |
+| 873 | węgrem | 40 | Węgier, węgier | nazwa własna, forma dawna | tak |
+| 874 | włodarek | 40 | Włodarek, Włodarka | nazwa własna |  |
+| 875 | ługańska | 40 | Ługańsk | nazwa własna |  |
+| 876 | ślązakiem | 40 | Ślązak | wielka litera |  |
+| 877 | agile | 39 |  | brak w SGJP |  |
+| 878 | barbera | 39 |  | brak w SGJP |  |
+| 879 | biurowo | 39 | biurowy | cząstka niesamodzielna |  |
+| 880 | bolesławiec | 39 | Bolesławiec | nazwa własna |  |
+| 881 | breaking | 39 |  | brak w SGJP |  |
+| 882 | chrobrym | 39 | chrobry | forma dawna | tak |
+| 883 | cze | 39 |  | brak w SGJP |  |
+| 884 | dizajnu | 39 |  | brak w SGJP |  |
+| 885 | dormitorium | 39 | dormitorium | forma dawna | tak |
+| 886 | gawor | 39 | Gawor, gawor | nazwa własna, forma dawna | tak |
+| 887 | hawajów | 39 | Hawaje | nazwa własna |  |
+| 888 | hiszpanem | 39 | Hiszpan | wielka litera |  |
+| 889 | inferno | 39 |  | brak w SGJP |  |
+| 890 | kuczmy | 39 | Kuczma, kuczma, kuczyć | nazwa własna, forma dawna | tak |
+| 891 | large | 39 |  | brak w SGJP |  |
+| 892 | llano | 39 |  | brak w SGJP |  |
+| 893 | neoliberalne | 39 |  | brak w SGJP |  |
+| 894 | niezadługo | 39 | niezadługo | forma dawna | tak |
+| 895 | pacta | 39 |  | brak w SGJP |  |
+| 896 | pojmać | 39 | pojmać | forma dawna | tak |
+| 897 | pono | 39 | Pona, pono | nazwa własna, forma dawna | tak |
+| 898 | ranger | 39 |  | brak w SGJP |  |
+| 899 | rejwach | 39 | rejwach | forma dawna | tak |
+| 900 | rioja | 39 |  | brak w SGJP |  |
+| 901 | startupów | 39 |  | brak w SGJP |  |
+| 902 | sukiennice | 39 | Sukiennice, sukiennica | nazwa własna, forma dawna | tak |
+| 903 | swarzędz | 39 | Swarzędz | nazwa własna |  |
+| 904 | szarka | 39 | Szarek | nazwa własna |  |
+| 905 | toy | 39 |  | brak w SGJP |  |
+| 906 | transseksualna | 39 |  | brak w SGJP |  |
+| 907 | umizgi | 39 | umizg, umizgi | forma dawna | tak |
+| 908 | wilii | 39 | wilia | forma dawna | tak |
+| 909 | dizajn | 38 |  | brak w SGJP |  |
+| 910 | dyzmy | 38 | Dyzma | nazwa własna |  |
+| 911 | frant | 38 | Frant, frant | nazwa własna, forma dawna | tak |
+| 912 | kresowian | 38 | kresowianin | mieszkaniec (wielka litera od 2026) |  |
+| 913 | lamentować | 38 | lamentować | forma dawna | tak |
+| 914 | mefisto | 38 | Mefisto | nazwa własna |  |
+| 915 | mental | 38 |  | brak w SGJP |  |
+| 916 | mielnik | 38 | Mielnik, Mielniki, mielnik | nazwa własna, forma dawna | tak |
+| 917 | neoliberalnym | 38 |  | brak w SGJP |  |
+| 918 | opierunek | 38 | opierunek | forma dawna | tak |
+| 919 | pensjonarki | 38 | pensjonarka | forma dawna | tak |
+| 920 | portugal | 38 |  | brak w SGJP |  |
+| 921 | rekonkwisty | 38 |  | brak w SGJP |  |
+| 922 | sierocińce | 38 | sierociniec | forma dawna | tak |
+| 923 | smartfonu | 38 |  | brak w SGJP |  |
+| 924 | springera | 38 | Springer | nazwa własna |  |
+| 925 | szariki | 38 | Szarik | nazwa własna |  |
+| 926 | teleporady | 38 |  | brak w SGJP |  |
+| 927 | tuziemcy | 38 | tuziemiec | forma dawna | tak |
+| 928 | wielkoformatowe | 38 |  | brak w SGJP |  |
+| 929 | wprzód | 38 | wprzód | forma dawna | tak |
+| 930 | zgliszcz | 38 | zgliszcze | forma dawna | tak |
+| 931 | antyprzemocowej | 37 |  | brak w SGJP |  |
+| 932 | bambo | 37 | Bambo | nazwa własna |  |
+| 933 | bioetycznych | 37 |  | brak w SGJP |  |
+| 934 | czartoryska | 37 | Czartoryska | nazwa własna |  |
+| 935 | demos | 37 |  | brak w SGJP |  |
+| 936 | dry | 37 | dr | skrót |  |
+| 937 | filipie | 37 | Filip, Filipa, filip | nazwa własna, forma dawna | tak |
+| 938 | graal | 37 |  | brak w SGJP |  |
+| 939 | kal | 37 | KAL, Kal, Kala | skrót, nazwa własna, forma dawna | tak |
+| 940 | kramarza | 37 | Kramarz, kramarz | nazwa własna, forma dawna | tak |
+| 941 | luft | 37 | Luft, luft | nazwa własna, forma dawna | tak |
+| 942 | miłościwie | 37 | miłościwie | forma dawna | tak |
+| 943 | mołojec | 37 | mołojec | forma dawna | tak |
+| 944 | nara | 37 |  | brak w SGJP |  |
+| 945 | neoliberalną | 37 |  | brak w SGJP |  |
+| 946 | niziołek | 37 | Niziołek, Niziołki, niziołek | nazwa własna, forma dawna | tak |
+| 947 | omnia | 37 |  | brak w SGJP |  |
+| 948 | prometeusza | 37 | Prometeusz | nazwa własna |  |
+| 949 | pusio | 37 |  | brak w SGJP |  |
+| 950 | reiki | 37 |  | brak w SGJP |  |
+| 951 | shipping | 37 |  | brak w SGJP |  |
+| 952 | splicie | 37 | Splitt | nazwa własna |  |
+| 953 | superstar | 37 |  | brak w SGJP |  |
+| 954 | szczepko | 37 | Szczepka, Szczepko, szczepka | nazwa własna, forma dawna | tak |
+| 955 | treatment | 37 |  | brak w SGJP |  |
+| 956 | waćpani | 37 | waćpani | forma dawna | tak |
+| 957 | wice | 37 | Wic, Wica, Wika | nazwa własna, forma dawna | tak |
+| 958 | łaby | 37 | Łaba | nazwa własna |  |
+| 959 | buchaltera | 36 | buchalter | forma dawna | tak |
+| 960 | button | 36 |  | brak w SGJP |  |
+| 961 | cuprum | 36 |  | brak w SGJP |  |
+| 962 | galla | 36 | Gall, Galla | wielka litera |  |
+| 963 | groma | 36 | Grom | nazwa własna |  |
+| 964 | hampshire | 36 | Hampshire | nazwa własna |  |
+| 965 | hiszpanami | 36 | Hiszpan | wielka litera |  |
+| 966 | hiszpanom | 36 | Hiszpan | wielka litera |  |
+| 967 | hybris | 36 |  | brak w SGJP |  |
+| 968 | karolinki | 36 | Karolinka, Karolinki | nazwa własna |  |
+| 969 | kofta | 36 |  | brak w SGJP |  |
+| 970 | lazarecie | 36 | lazaret | forma dawna | tak |
+| 971 | najsampierw | 36 | najsampierw | forma dawna | tak |
+| 972 | nalibockiej | 36 |  | brak w SGJP |  |
+| 973 | osuch | 36 | Osuch, Osucha, Osuchy | nazwa własna |  |
+| 974 | pełnoletniości | 36 |  | brak w SGJP |  |
+| 975 | pokemon | 36 |  | brak w SGJP |  |
+| 976 | takowa | 36 | takowy | forma dawna | tak |
+| 977 | transnarodowe | 36 |  | brak w SGJP |  |
+| 978 | tumskiej | 36 | tumski | forma dawna | tak |
+| 979 | żarkach | 36 | Żarek, Żarka, Żarki | nazwa własna |  |
+| 980 | alla | 35 |  | brak w SGJP |  |
+| 981 | augusto | 35 | Augusta | nazwa własna |  |
+| 982 | bonjour | 35 |  | brak w SGJP |  |
+| 983 | ciżbę | 35 | ciżba | forma dawna | tak |
+| 984 | czeszki | 35 | Czeszek, Czeszka | wielka litera |  |
+| 985 | foryś | 35 | Foryś, foryś | nazwa własna, forma dawna | tak |
+| 986 | kairos | 35 |  | brak w SGJP |  |
+| 987 | kampie | 35 | Kampa | nazwa własna |  |
+| 988 | kryptowaluty | 35 |  | brak w SGJP |  |
+| 989 | kurtyzany | 35 | kurtyzana | forma dawna | tak |
+| 990 | leszego | 35 |  | brak w SGJP |  |
+| 991 | lidy | 35 | Lida | nazwa własna |  |
+| 992 | multikino | 35 | multikino | marka |  |
+| 993 | ocaleńców | 35 |  | brak w SGJP |  |
+| 994 | offshoringu | 35 |  | brak w SGJP |  |
+| 995 | pam | 35 | PAM | nazwa własna |  |
+| 996 | prorosyjski | 35 |  | brak w SGJP |  |
+| 997 | prorosyjskiego | 35 |  | brak w SGJP |  |
+| 998 | publishing | 35 |  | brak w SGJP |  |
+| 999 | screen | 35 |  | brak w SGJP |  |
+| 1000 | serwus | 35 | serwus | forma dawna | tak |
+| 1001 | sprezentował | 35 | sprezentować | forma dawna | tak |
+| 1002 | spękane | 35 | spękać | forma dawna | tak |
+| 1003 | streamingu | 35 |  | brak w SGJP |  |
+| 1004 | sunia | 35 |  | brak w SGJP |  |
+| 1005 | tumskim | 35 | tumski | forma dawna | tak |
+| 1006 | turowski | 35 | Turowski | nazwa własna |  |
+| 1007 | wiktuały | 35 | wiktuały | forma dawna | tak |
+| 1008 | yass | 35 |  | brak w SGJP |  |
+| 1009 | americana | 34 |  | brak w SGJP |  |
+| 1010 | anielki | 34 | Anielka | nazwa własna |  |
+| 1011 | barbaro | 34 | Barbara | nazwa własna |  |
+| 1012 | begin | 34 | Begina | nazwa własna |  |
+| 1013 | bezcukrowy | 34 |  | brak w SGJP |  |
+| 1014 | cockpit | 34 |  | brak w SGJP |  |
+| 1015 | dobywał | 34 | dobywać | forma dawna | tak |
+| 1016 | dżesika | 34 |  | brak w SGJP |  |
+| 1017 | erasmusa | 34 |  | brak w SGJP |  |
+| 1018 | gorzałkę | 34 | Gorzałka, gorzałka | nazwa własna, forma dawna | tak |
+| 1019 | gu | 34 |  | brak w SGJP |  |
+| 1020 | hamera | 34 | Hamer, Hamera | nazwa własna |  |
+| 1021 | intro | 34 |  | brak w SGJP |  |
+| 1022 | jadłodzielni | 34 |  | brak w SGJP |  |
+| 1023 | kryptowalut | 34 |  | brak w SGJP |  |
+| 1024 | lotus | 34 | lotus | forma dawna | tak |
+| 1025 | match | 34 |  | brak w SGJP |  |
+| 1026 | matula | 34 | Matula, matula | nazwa własna, forma dawna | tak |
+| 1027 | mayday | 34 |  | brak w SGJP |  |
+| 1028 | maziarski | 34 | Maziarski | nazwa własna |  |
+| 1029 | messengera | 34 |  | brak w SGJP |  |
+| 1030 | mojito | 34 |  | brak w SGJP |  |
+| 1031 | offshoring | 34 |  | brak w SGJP |  |
+| 1032 | otomanie | 34 | otomana | forma dawna | tak |
+| 1033 | oucie | 34 |  | brak w SGJP |  |
+| 1034 | poniektórzy | 34 | poniektóry | forma dawna | tak |
+| 1035 | respublica | 34 |  | brak w SGJP |  |
+| 1036 | sebę | 34 |  | brak w SGJP |  |
+| 1037 | superbohaterach | 34 |  | brak w SGJP |  |
+| 1038 | szaweł | 34 | Szaweł | nazwa własna |  |
+| 1039 | szawła | 34 | Szaweł | nazwa własna |  |
+| 1040 | tysiąckroć | 34 | tysiąckroć | forma dawna | tak |
+| 1041 | wczesnoszkolnej | 34 |  | brak w SGJP |  |
+| 1042 | akk | 33 |  | brak w SGJP |  |
+| 1043 | balickiego | 33 | Balicki | nazwa własna |  |
+| 1044 | ciżba | 33 | ciżba | forma dawna | tak |
+| 1045 | condo | 33 |  | brak w SGJP |  |
+| 1046 | czaban | 33 | Czaban, czaban | nazwa własna, forma dawna | tak |
+| 1047 | czartoryscy | 33 | Czartoryski | nazwa własna |  |
+| 1048 | czeszka | 33 | Czeszek, Czeszka | wielka litera |  |
+| 1049 | finito | 33 |  | brak w SGJP |  |
+| 1050 | genderyzmu | 33 |  | brak w SGJP |  |
+| 1051 | hubów | 33 | Huba | nazwa własna |  |
+| 1052 | kajecie | 33 | kajet | forma dawna | tak |
+| 1053 | manual | 33 |  | brak w SGJP |  |
+| 1054 | mokosz | 33 |  | brak w SGJP |  |
+| 1055 | morgensterna | 33 |  | brak w SGJP |  |
+| 1056 | mru | 33 |  | brak w SGJP |  |
+| 1057 | pijaru | 33 |  | brak w SGJP |  |
+| 1058 | pokemony | 33 |  | brak w SGJP |  |
+| 1059 | prorosyjska | 33 |  | brak w SGJP |  |
+| 1060 | rekolekcjonista | 33 |  | brak w SGJP |  |
+| 1061 | sec | 33 |  | brak w SGJP |  |
+| 1062 | signum | 33 |  | brak w SGJP |  |
+| 1063 | siwca | 33 | Siwiec, siwiec | nazwa własna, forma dawna | tak |
+| 1064 | smyrnie | 33 |  | brak w SGJP |  |
+| 1065 | sołdatów | 33 | sołdat | forma dawna | tak |
+| 1066 | sprezentować | 33 | sprezentować | forma dawna | tak |
+| 1067 | telepracy | 33 |  | brak w SGJP |  |
+| 1068 | transhumanizm | 33 |  | brak w SGJP |  |
+| 1069 | transhumanizmu | 33 |  | brak w SGJP |  |
+| 1070 | transpłciowe | 33 |  | brak w SGJP |  |
+| 1071 | transseksualne | 33 |  | brak w SGJP |  |
+| 1072 | turowskiego | 33 | Turowski | nazwa własna |  |
+| 1073 | wieczerniku | 33 | wieczernik | forma dawna | tak |
+| 1074 | zbójcy | 33 | zbójca | forma dawna | tak |
+| 1075 | ługańskiej | 33 |  | brak w SGJP |  |
+| 1076 | adidasów | 32 | adidas | marka |  |
+| 1077 | bee | 32 |  | brak w SGJP |  |
+| 1078 | blitzkrieg | 32 |  | brak w SGJP |  |
+| 1079 | bugaja | 32 | Bugaj | nazwa własna |  |
+| 1080 | czubak | 32 | Czubak | nazwa własna |  |
+| 1081 | denga | 32 |  | brak w SGJP |  |
+| 1082 | dijon | 32 |  | brak w SGJP |  |
+| 1083 | dura | 32 | Dura | nazwa własna |  |
+| 1084 | dziatki | 32 | dziatki | forma dawna | tak |
+| 1085 | glikemiczny | 32 |  | brak w SGJP |  |
+| 1086 | hampel | 32 | Hampel | nazwa własna |  |
+| 1087 | jonaszowi | 32 | Jonasz | nazwa własna |  |
+| 1088 | kick | 32 | Kicko | nazwa własna |  |
+| 1089 | kinematograf | 32 | kinematograf | forma dawna | tak |
+| 1090 | lazaretu | 32 | lazaret | forma dawna | tak |
+| 1091 | lid | 32 | Lida | nazwa własna |  |
+| 1092 | lizy | 32 | Liza | nazwa własna |  |
+| 1093 | messengerze | 32 |  | brak w SGJP |  |
+| 1094 | mikrofirm | 32 |  | brak w SGJP |  |
+| 1095 | monastyru | 32 | monastyr | forma dawna | tak |
+| 1096 | nebraska | 32 | Nebraska | nazwa własna |  |
+| 1097 | niagara | 32 | Niagara | nazwa własna |  |
+| 1098 | niemożebnie | 32 | niemożebnie | forma dawna | tak |
+| 1099 | niwa | 32 | Niwa, niwa | nazwa własna, forma dawna | tak |
+| 1100 | olaboga | 32 | olaboga | forma dawna | tak |
+| 1101 | peregrynacja | 32 | peregrynacja | forma dawna | tak |
+| 1102 | petara | 32 |  | brak w SGJP |  |
+| 1103 | pomsty | 32 | pomsta | forma dawna | tak |
+| 1104 | prorosyjską | 32 |  | brak w SGJP |  |
+| 1105 | prusacy | 32 | Prusak | wielka litera |  |
+| 1106 | przedmedycznej | 32 |  | brak w SGJP |  |
+| 1107 | rataje | 32 | Rataj, Rataje, rataj | nazwa własna, forma dawna | tak |
+| 1108 | rawie | 32 | Rawa | nazwa własna |  |
+| 1109 | samozatrudnieni | 32 |  | brak w SGJP |  |
+| 1110 | sierocińców | 32 | sierociniec | forma dawna | tak |
+| 1111 | sierpcu | 32 | Sierpc | nazwa własna |  |
+| 1112 | smętka | 32 | Smętek | nazwa własna |  |
+| 1113 | sojka | 32 | Sojka, sojka | nazwa własna, forma dawna | tak |
+| 1114 | specjalsów | 32 |  | brak w SGJP |  |
+| 1115 | streaming | 32 |  | brak w SGJP |  |
+| 1116 | stress | 32 |  | brak w SGJP |  |
+| 1117 | służebnica | 32 | służebnica | forma dawna | tak |
+| 1118 | słychu | 32 | słych | forma dawna | tak |
+| 1119 | tertium | 32 |  | brak w SGJP |  |
+| 1120 | theatrum | 32 |  | brak w SGJP |  |
+| 1121 | waść | 32 | waść | forma dawna | tak |
+| 1122 | zafrasowany | 32 | zafrasować | forma dawna | tak |
+| 1123 | antykryzysowa | 31 |  | brak w SGJP |  |
+| 1124 | bergamo | 31 |  | brak w SGJP |  |
+| 1125 | bianco | 31 |  | brak w SGJP |  |
+| 1126 | dealu | 31 |  | brak w SGJP |  |
+| 1127 | desperata | 31 | desperat | forma dawna | tak |
+| 1128 | dolly | 31 |  | brak w SGJP |  |
+| 1129 | donny | 31 | donna | forma dawna | tak |
+| 1130 | fanon | 31 |  | brak w SGJP |  |
+| 1131 | garbacza | 31 | Garbacz | nazwa własna |  |
+| 1132 | hashimoto | 31 |  | brak w SGJP |  |
+| 1133 | helenką | 31 | Helenka | nazwa własna |  |
+| 1134 | japończykami | 31 | Japończyk | wielka litera |  |
+| 1135 | kak | 31 | Kak, Kaki | nazwa własna |  |
+| 1136 | kolumbów | 31 | Kolumb | nazwa własna |  |
+| 1137 | limousine | 31 |  | brak w SGJP |  |
+| 1138 | maryś | 31 | Marysia, Maryś | nazwa własna |  |
+| 1139 | merka | 31 | Merk | nazwa własna |  |
+| 1140 | międzylesiu | 31 | Międzylesie, Międzyleś | nazwa własna |  |
+| 1141 | niewiastami | 31 | niewiasta | forma dawna | tak |
+| 1142 | ocaleńcy | 31 |  | brak w SGJP |  |
+| 1143 | panisko | 31 | panisko | forma dawna | tak |
+| 1144 | pilates | 31 |  | brak w SGJP |  |
+| 1145 | pound | 31 |  | brak w SGJP |  |
+| 1146 | prozdrowotnych | 31 |  | brak w SGJP |  |
+| 1147 | sądny | 31 | sądny | forma dawna | tak |
+| 1148 | toby | 31 | to | pisownia z „by” (2026) |  |
+| 1149 | ulisses | 31 | Ulisses | nazwa własna |  |
+| 1150 | update | 31 |  | brak w SGJP |  |
+| 1151 | wagnerowców | 31 |  | brak w SGJP |  |
+| 1152 | warszawianką | 31 | Warszawianka, warszawianka | mieszkaniec (wielka litera od 2026), nazwa własna |  |
+| 1153 | wychudzonego | 31 | wychudzić | forma dawna | tak |
+| 1154 | zafrasował | 31 | zafrasować | forma dawna | tak |
+| 1155 | łubieńskiego | 31 | Łubieński | nazwa własna |  |
+| 1156 | żygadło | 31 | Żygadło | nazwa własna |  |
+| 1157 | agreement | 30 |  | brak w SGJP |  |
+| 1158 | akropolis | 30 | Akropolis | nazwa własna |  |
+| 1159 | asan | 30 | asan | forma dawna | tak |
+| 1160 | aurory | 30 | Aurora | nazwa własna |  |
+| 1161 | bahama | 30 | Bahama | nazwa własna |  |
+| 1162 | barber | 30 |  | brak w SGJP |  |
+| 1163 | boot | 30 |  | brak w SGJP |  |
+| 1164 | borowiaka | 30 | Borowiak | nazwa własna |  |
+| 1165 | demosu | 30 |  | brak w SGJP |  |
+| 1166 | dyrektorium | 30 | dyrektorium | forma dawna | tak |
+| 1167 | fechtunku | 30 | fechtunek | forma dawna | tak |
+| 1168 | knap | 30 | Knap | nazwa własna |  |
+| 1169 | konwiktorskiej | 30 | konwiktorski | forma dawna | tak |
+| 1170 | korab | 30 | Korab, korab | nazwa własna, forma dawna | tak |
+| 1171 | kłopotać | 30 | kłopotać | forma dawna | tak |
+| 1172 | lamberta | 30 | Lambert, Lamberta, lambert | nazwa własna, forma dawna | tak |
+| 1173 | lidzie | 30 | Lida, Lidzia | nazwa własna |  |
+| 1174 | lipowiec | 30 | Lipowiec | nazwa własna |  |
+| 1175 | mais | 30 |  | brak w SGJP |  |
+| 1176 | nisan | 30 |  | brak w SGJP |  |
+| 1177 | oblubienica | 30 | oblubienica | forma dawna | tak |
+| 1178 | ogorzelin | 30 | Ogorzeliny, ogorzelina | nazwa własna, forma dawna | tak |
+| 1179 | oral | 30 |  | brak w SGJP |  |
+| 1180 | pasternaka | 30 | Pasternak | nazwa własna |  |
+| 1181 | pańcię | 30 |  | brak w SGJP |  |
+| 1182 | planszówek | 30 |  | brak w SGJP |  |
+| 1183 | pneuma | 30 |  | brak w SGJP |  |
+| 1184 | pomsta | 30 | pomsta | forma dawna | tak |
+| 1185 | proeuropejskie | 30 |  | brak w SGJP |  |
+| 1186 | prorosyjscy | 30 |  | brak w SGJP |  |
+| 1187 | przedept | 30 |  | brak w SGJP |  |
+| 1188 | rosz | 30 | Rosz | nazwa własna |  |
+| 1189 | rozalię | 30 | Rozalia | nazwa własna |  |
+| 1190 | sardar | 30 |  | brak w SGJP |  |
+| 1191 | sierpca | 30 | Sierpc | nazwa własna |  |
+| 1192 | spider | 30 |  | brak w SGJP |  |
+| 1193 | subito | 30 |  | brak w SGJP |  |
+| 1194 | szkatuła | 30 | Szkatuła, szkatuła | nazwa własna, forma dawna | tak |
+| 1195 | szwedki | 30 | Szwedek, Szwedka, Szwedko | wielka litera |  |
+| 1196 | tapas | 30 |  | brak w SGJP |  |
+| 1197 | tuziemców | 30 | tuziemiec | forma dawna | tak |
+| 1198 | wniwecz | 30 | wniwecz | forma dawna | tak |
+| 1199 | wparowała | 30 | wparować | forma dawna | tak |
+| 1200 | wychudzonych | 30 | wychudzić | forma dawna | tak |
+| 1201 | wydyszała | 30 | wydyszać, wydyszeć | forma dawna | tak |
+| 1202 | zbójca | 30 | zbójca | forma dawna | tak |
+| 1203 | zelotów | 30 | zelota | forma dawna | tak |
+| 1204 | średniorocznie | 30 |  | brak w SGJP |  |
+| 1205 | abwehry | 29 |  | brak w SGJP |  |
+| 1206 | antysmogowej | 29 |  | brak w SGJP |  |
+| 1207 | antysystemowe | 29 |  | brak w SGJP |  |
+| 1208 | apollina | 29 | Apollin, Apollo | nazwa własna |  |
+| 1209 | augustowie | 29 | August, Augustowo, Augustów | nazwa własna |  |
+| 1210 | bookera | 29 |  | brak w SGJP |  |
+| 1211 | bukowina | 29 | Bukowina, bukowina | nazwa własna, forma dawna | tak |
+| 1212 | chlebodawcy | 29 | chlebodawca | forma dawna | tak |
+| 1213 | desperatów | 29 | desperat | forma dawna | tak |
+| 1214 | dianie | 29 | Diana | nazwa własna |  |
+| 1215 | duran | 29 | Duran | nazwa własna |  |
+| 1216 | dziatwy | 29 | dziatwa | forma dawna | tak |
+| 1217 | elo | 29 |  | brak w SGJP |  |
+| 1218 | hausa | 29 | Haus | nazwa własna |  |
+| 1219 | hulanki | 29 | Hulanka, hulanka | nazwa własna, forma dawna | tak |
+| 1220 | iwanowi | 29 | Iwan | nazwa własna |  |
+| 1221 | janosik | 29 | Janosik | nazwa własna |  |
+| 1222 | lamentował | 29 | lamentować | forma dawna | tak |
+| 1223 | maggiore | 29 |  | brak w SGJP |  |
+| 1224 | melo | 29 | Mela | nazwa własna |  |
+| 1225 | mickiewiczowi | 29 | Mickiewicz | nazwa własna |  |
+| 1226 | mikrokredyt | 29 |  | brak w SGJP |  |
+| 1227 | mob | 29 |  | brak w SGJP |  |
+| 1228 | ordoliberalizm | 29 |  | brak w SGJP |  |
+| 1229 | pątnik | 29 | pątnik | forma dawna | tak |
+| 1230 | stefanek | 29 | Stefanek | nazwa własna |  |
+| 1231 | szamanka | 29 | szamanka | forma dawna | tak |
+| 1232 | szarm | 29 |  | brak w SGJP |  |
+| 1233 | wandei | 29 | Wandea | nazwa własna |  |
+| 1234 | wronki | 29 | Wronek, Wronka, Wronki | nazwa własna |  |
+| 1235 | wysługi | 29 | wysługa | forma dawna | tak |
+| 1236 | amelią | 28 | Amelia | nazwa własna |  |
+| 1237 | antydopingowej | 28 |  | brak w SGJP |  |
+| 1238 | antysystemowy | 28 |  | brak w SGJP |  |
+| 1239 | antysystemowych | 28 |  | brak w SGJP |  |
+| 1240 | bikiniarzy | 28 | bikiniarz | forma dawna | tak |
+| 1241 | brownie | 28 | Brown | nazwa własna |  |
+| 1242 | brytyjczykiem | 28 | Brytyjczyk | wielka litera |  |
+| 1243 | catch | 28 |  | brak w SGJP |  |
+| 1244 | channeling | 28 |  | brak w SGJP |  |
+| 1245 | cii | 28 |  | brak w SGJP |  |
+| 1246 | communio | 28 |  | brak w SGJP |  |
+| 1247 | crowdfundingu | 28 |  | brak w SGJP |  |
+| 1248 | czi | 28 |  | brak w SGJP |  |
+| 1249 | czteropokojowe | 28 |  | brak w SGJP |  |
+| 1250 | dystrykt | 28 | dystrykt | forma dawna | tak |
+| 1251 | ermitażu | 28 | ermitaż | forma dawna | tak |
+| 1252 | euler | 28 | Euler | nazwa własna |  |
+| 1253 | fighter | 28 |  | brak w SGJP |  |
+| 1254 | gajdy | 28 | Gajda, Gajdy, gajda | nazwa własna, forma dawna | tak |
+| 1255 | hardkor | 28 |  | brak w SGJP |  |
+| 1256 | intermodalnego | 28 |  | brak w SGJP |  |
+| 1257 | janosika | 28 | Janosik | nazwa własna |  |
+| 1258 | jarstwa | 28 | jarstwo | forma dawna | tak |
+| 1259 | jonaszu | 28 | Jonasz | nazwa własna |  |
+| 1260 | kadarka | 28 |  | brak w SGJP |  |
+| 1261 | kajet | 28 | kajet | forma dawna | tak |
+| 1262 | kasztelanki | 28 | kasztelanka | forma dawna | tak |
+| 1263 | killer | 28 |  | brak w SGJP |  |
+| 1264 | kofty | 28 |  | brak w SGJP |  |
+| 1265 | konkury | 28 | konkury | forma dawna | tak |
+| 1266 | kraka | 28 | Krak, Kraka | nazwa własna |  |
+| 1267 | krakus | 28 | Krakus, krakus | mieszkaniec (wielka litera od 2026), nazwa własna |  |
+| 1268 | krzesiwowych | 28 |  | brak w SGJP |  |
+| 1269 | letniska | 28 | Letnisko, letnisko | nazwa własna, forma dawna | tak |
+| 1270 | matuli | 28 | Matula, matula | nazwa własna, forma dawna | tak |
+| 1271 | maziarz | 28 | Maziarz, Maziarze, maziarz | nazwa własna, forma dawna | tak |
+| 1272 | możne | 28 | Możne, możny | nazwa własna, forma dawna | tak |
+| 1273 | mrr | 28 | MRR | nazwa własna |  |
+| 1274 | networking | 28 |  | brak w SGJP |  |
+| 1275 | niskopodłogowe | 28 |  | brak w SGJP |  |
+| 1276 | odzieniu | 28 | odzienie | forma dawna | tak |
+| 1277 | onego | 28 | Onega, on | nazwa własna, forma dawna | tak |
+| 1278 | peakiem | 28 |  | brak w SGJP |  |
+| 1279 | peregrynacje | 28 | peregrynacja | forma dawna | tak |
+| 1280 | pełnoziarniste | 28 |  | brak w SGJP |  |
+| 1281 | pobłocki | 28 | Pobłocki | nazwa własna |  |
+| 1282 | pojmali | 28 | pojmać | forma dawna | tak |
+| 1283 | proeuropejskich | 28 |  | brak w SGJP |  |
+| 1284 | prozwierzęcych | 28 |  | brak w SGJP |  |
+| 1285 | pątnika | 28 | pątnik | forma dawna | tak |
+| 1286 | płota | 28 |  | brak w SGJP |  |
+| 1287 | rally | 28 |  | brak w SGJP |  |
+| 1288 | rozsypkę | 28 | rozsypka | forma dawna | tak |
+| 1289 | shake | 28 |  | brak w SGJP |  |
+| 1290 | sich | 28 | si | forma dawna | tak |
+| 1291 | spękaną | 28 | spękać | forma dawna | tak |
+| 1292 | swarzędzu | 28 | Swarzędz | nazwa własna |  |
+| 1293 | szymborski | 28 | Szymborski | nazwa własna |  |
+| 1294 | tuwimowskiego | 28 |  | brak w SGJP |  |
+| 1295 | wejrzeć | 28 | wejrzeć | forma dawna | tak |
+| 1296 | zarzeczu | 28 | Zarzecz, Zarzecze, zarzecze | nazwa własna, forma dawna | tak |
+| 1297 | łabuniach | 28 | Łabunie, Łabuń | nazwa własna |  |
+| 1298 | śliż | 28 | Śliż | nazwa własna |  |
+| 1299 | allure | 27 |  | brak w SGJP |  |
+| 1300 | białowąs | 27 | Białowąs | nazwa własna |  |
+| 1301 | buddę | 27 | Budda | nazwa własna |  |
+| 1302 | cepelia | 27 | Cepelia | nazwa własna |  |
+| 1303 | chinkali | 27 |  | brak w SGJP |  |
+| 1304 | ciżby | 27 | ciżba | forma dawna | tak |
+| 1305 | comes | 27 |  | brak w SGJP |  |
+| 1306 | cru | 27 |  | brak w SGJP |  |
+| 1307 | cyrulika | 27 | Cyrulik, cyrulik | nazwa własna, forma dawna | tak |
+| 1308 | delete | 27 |  | brak w SGJP |  |
+| 1309 | desperaci | 27 | desperat | forma dawna | tak |
+| 1310 | dinner | 27 |  | brak w SGJP |  |
+| 1311 | dy | 27 |  | brak w SGJP |  |
+| 1312 | dystynkcja | 27 | dystynkcja | forma dawna | tak |
+| 1313 | dyzma | 27 | Dyzma | nazwa własna |  |
+| 1314 | dżdżu | 27 | deszcz | forma dawna | tak |
+| 1315 | egzoplanet | 27 |  | brak w SGJP |  |
+| 1316 | eugenię | 27 | Eugenia | nazwa własna |  |
+| 1317 | forysia | 27 | Foryś, foryś | nazwa własna, forma dawna | tak |
+| 1318 | gastro | 27 |  | brak w SGJP |  |
+| 1319 | goodbye | 27 |  | brak w SGJP |  |
+| 1320 | helenkę | 27 | Helenka | nazwa własna |  |
+| 1321 | huan | 27 |  | brak w SGJP |  |
+| 1322 | ignacjańskiej | 27 |  | brak w SGJP |  |
+| 1323 | lazaret | 27 | lazaret | forma dawna | tak |
+| 1324 | lisiecka | 27 | Lisiecka | nazwa własna |  |
+| 1325 | madziarów | 27 | Madziar, Madziara | wielka litera |  |
+| 1326 | mańki | 27 | Maniek, Mańk, Mańka | nazwa własna, forma dawna | tak |
+| 1327 | neoliberałów | 27 |  | brak w SGJP |  |
+| 1328 | nilem | 27 | Nil | nazwa własna |  |
+| 1329 | niskoemisyjnych | 27 |  | brak w SGJP |  |
+| 1330 | obyczajności | 27 | obyczajność | forma dawna | tak |
+| 1331 | piastunki | 27 | piastunka | forma dawna | tak |
+| 1332 | proeuropejski | 27 |  | brak w SGJP |  |
+| 1333 | rataja | 27 | Rataj, rataj | nazwa własna, forma dawna | tak |
+| 1334 | reichu | 27 | Reich | nazwa własna |  |
+| 1335 | rewolwerowiec | 27 | rewolwerowiec | forma dawna | tak |
+| 1336 | rogozińska | 27 | Rogozińska | nazwa własna |  |
+| 1337 | rule | 27 | Ruła | nazwa własna |  |
+| 1338 | straszno | 27 | straszno, straszny | cząstka niesamodzielna, forma dawna | tak |
+| 1339 | thompsona | 27 |  | brak w SGJP |  |
+| 1340 | utrechcie | 27 | Utrecht, utrecht | nazwa własna, forma dawna | tak |
+| 1341 | waćpan | 27 | waćpan | forma dawna | tak |
+| 1342 | weroniko | 27 | Weronika | nazwa własna |  |
+| 1343 | wychudzeni | 27 | wychudzić | forma dawna | tak |
+| 1344 | wykasować | 27 | wykasować | forma dawna | tak |
+| 1345 | zatchnęło | 27 | zatchnąć | forma dawna | tak |
+| 1346 | zewnętrzności | 27 | zewnętrzność | forma dawna | tak |
+| 1347 | zmyłki | 27 | zmyłka | forma dawna | tak |
+| 1348 | złotówa | 27 |  | brak w SGJP |  |
+| 1349 | ługańsku | 27 | Ługańsk | nazwa własna |  |
+| 1350 | ślązakami | 27 | Ślązak | wielka litera |  |
+| 1351 | auć | 26 |  | brak w SGJP |  |
+| 1352 | ayahuasca | 26 |  | brak w SGJP |  |
+| 1353 | bean | 26 | Bean, bean | nazwa własna, forma dawna | tak |
+| 1354 | bezstopniową | 26 |  | brak w SGJP |  |
+| 1355 | borderline | 26 |  | brak w SGJP |  |
+| 1356 | content | 26 |  | brak w SGJP |  |
+| 1357 | crowdfunding | 26 |  | brak w SGJP |  |
+| 1358 | crown | 26 |  | brak w SGJP |  |
+| 1359 | decathlon | 26 |  | brak w SGJP |  |
+| 1360 | dub | 26 | Dub, Duba | nazwa własna |  |
+| 1361 | eo | 26 |  | brak w SGJP |  |
+| 1362 | fidelis | 26 | Fidelis, fidelis | nazwa własna, forma dawna | tak |
+| 1363 | gadu | 26 |  | brak w SGJP |  |
+| 1364 | goje | 26 | Goj, goj | nazwa własna, forma dawna | tak |
+| 1365 | gratisa | 26 |  | brak w SGJP |  |
+| 1366 | gębala | 26 | Gębal, Gębala | nazwa własna |  |
+| 1367 | jajca | 26 | jajca, jajco | forma dawna | tak |
+| 1368 | kanak | 26 | Kanak, kanak | nazwa własna, forma dawna | tak |
+| 1369 | lolą | 26 |  | brak w SGJP |  |
+| 1370 | longa | 26 | Longa | nazwa własna |  |
+| 1371 | majzel | 26 | Majzel | nazwa własna |  |
+| 1372 | malibu | 26 |  | brak w SGJP |  |
+| 1373 | mapping | 26 |  | brak w SGJP |  |
+| 1374 | mikrofirmy | 26 |  | brak w SGJP |  |
+| 1375 | miniserial | 26 |  | brak w SGJP |  |
+| 1376 | nostradamusa | 26 |  | brak w SGJP |  |
+| 1377 | pielgrzymstwa | 26 | pielgrzymstwo | forma dawna | tak |
+| 1378 | pilno | 26 | pilno, pilny | cząstka niesamodzielna, forma dawna | tak |
+| 1379 | podstrefie | 26 |  | brak w SGJP |  |
+| 1380 | pojmania | 26 | pojmać | forma dawna | tak |
+| 1381 | postkomuny | 26 |  | brak w SGJP |  |
+| 1382 | romanowskiego | 26 | Romanowski | nazwa własna |  |
+| 1383 | rudziaka | 26 | Rudziak | nazwa własna |  |
+| 1384 | ruszczyk | 26 | Ruszczyk | nazwa własna |  |
+| 1385 | samoróbki | 26 |  | brak w SGJP |  |
+| 1386 | serrano | 26 |  | brak w SGJP |  |
+| 1387 | sześciobiegową | 26 |  | brak w SGJP |  |
+| 1388 | szkatuły | 26 | Szkatuła, szkatuła | nazwa własna, forma dawna | tak |
+| 1389 | szwajcarem | 26 | Szwajcar, szwajcar | wielka litera, forma dawna | tak |
+| 1390 | tertio | 26 |  | brak w SGJP |  |
+| 1391 | trader | 26 |  | brak w SGJP |  |
+| 1392 | trupę | 26 | trupa | forma dawna | tak |
+| 1393 | tuwimowski | 26 |  | brak w SGJP |  |
+| 1394 | windowsa | 26 | Windows | nazwa własna |  |
+| 1395 | wisłocka | 26 | Wisłocka | nazwa własna |  |
+| 1396 | zapowiednika | 26 | Zapowiednik, zapowiednik | nazwa własna, forma dawna | tak |
+| 1397 | zeloci | 26 | zelota | forma dawna | tak |
+| 1398 | żarek | 26 | Żarek, Żarka, Żarki | nazwa własna |  |
+| 1399 | agrowłókniną | 25 |  | brak w SGJP |  |
+| 1400 | aletheia | 25 |  | brak w SGJP |  |
+| 1401 | alkowie | 25 | Alek, alkowa | nazwa własna, forma dawna | tak |
+| 1402 | andromedy | 25 | Andromeda | nazwa własna |  |
+| 1403 | antyniemieckiej | 25 |  | brak w SGJP |  |
+| 1404 | arco | 25 |  | brak w SGJP |  |
+| 1405 | asany | 25 | asan | forma dawna | tak |
+| 1406 | baczyć | 25 | baczyć | forma dawna | tak |
+| 1407 | bambuko | 25 |  | brak w SGJP |  |
+| 1408 | basma | 25 |  | brak w SGJP |  |
+| 1409 | blaza | 25 |  | brak w SGJP |  |
+| 1410 | border | 25 |  | brak w SGJP |  |
+| 1411 | caballero | 25 |  | brak w SGJP |  |
+| 1412 | chyra | 25 | Chyra | nazwa własna |  |
+| 1413 | cyklista | 25 | cyklista | forma dawna | tak |
+| 1414 | damien | 25 | Damno | nazwa własna |  |
+| 1415 | defensor | 25 | defensor | forma dawna | tak |
+| 1416 | defensorów | 25 | defensor | forma dawna | tak |
+| 1417 | dratewka | 25 |  | brak w SGJP |  |
+| 1418 | dziatek | 25 | dziatki | forma dawna | tak |
+| 1419 | elenie | 25 | Elena | nazwa własna |  |
+| 1420 | europo | 25 | Europa | nazwa własna |  |
+| 1421 | fiz | 25 |  | brak w SGJP |  |
+| 1422 | fotopułapki | 25 |  | brak w SGJP |  |
+| 1423 | fugu | 25 |  | brak w SGJP |  |
+| 1424 | goja | 25 | Goj, goj | nazwa własna, forma dawna | tak |
+| 1425 | gringos | 25 |  | brak w SGJP |  |
+| 1426 | hubem | 25 |  | brak w SGJP |  |
+| 1427 | influence | 25 | influenca | forma dawna | tak |
+| 1428 | iwiński | 25 | Iwiński | nazwa własna |  |
+| 1429 | jingle | 25 |  | brak w SGJP |  |
+| 1430 | kannabinoidów | 25 |  | brak w SGJP |  |
+| 1431 | kogeneracji | 25 |  | brak w SGJP |  |
+| 1432 | kossakowskiego | 25 | Kossakowski | nazwa własna |  |
+| 1433 | lednicy | 25 | Lednica, lednica | nazwa własna, forma dawna | tak |
+| 1434 | miracle | 25 |  | brak w SGJP |  |
+| 1435 | monastyr | 25 | monastyr | forma dawna | tak |
+| 1436 | mung | 25 |  | brak w SGJP |  |
+| 1437 | musik | 25 | Musik | nazwa własna |  |
+| 1438 | niskobudżetowe | 25 |  | brak w SGJP |  |
+| 1439 | odmieńczej | 25 |  | brak w SGJP |  |
+| 1440 | paleo | 25 |  | brak w SGJP |  |
+| 1441 | passim | 25 |  | brak w SGJP |  |
+| 1442 | pounda | 25 |  | brak w SGJP |  |
+| 1443 | prozwierzęcego | 25 |  | brak w SGJP |  |
+| 1444 | rakowcu | 25 | Rakowiec | nazwa własna |  |
+| 1445 | rozalią | 25 | Rozalia | nazwa własna |  |
+| 1446 | secundo | 25 |  | brak w SGJP |  |
+| 1447 | sleep | 25 |  | brak w SGJP |  |
+| 1448 | startupu | 25 |  | brak w SGJP |  |
+| 1449 | strzykaczy | 25 |  | brak w SGJP |  |
+| 1450 | sut | 25 | Sut | nazwa własna |  |
+| 1451 | syr | 25 | Księga Syracha, Syry, syr | skrót, nazwa własna, forma dawna | tak |
+| 1452 | szajch | 25 |  | brak w SGJP |  |
+| 1453 | szkoleniowo | 25 | szkoleniowy | cząstka niesamodzielna |  |
+| 1454 | szuby | 25 | Szuba, Szuby, szuba | nazwa własna, forma dawna | tak |
+| 1455 | talmudem | 25 | Talmud | nazwa własna |  |
+| 1456 | transpłciowości | 25 |  | brak w SGJP |  |
+| 1457 | unicum | 25 |  | brak w SGJP |  |
+| 1458 | utowarowienia | 25 |  | brak w SGJP |  |
+| 1459 | waszmość | 25 | waszmość | forma dawna | tak |
+| 1460 | wańka | 25 | Waniek | nazwa własna |  |
+| 1461 | wenge | 25 |  | brak w SGJP |  |
+| 1462 | wronka | 25 | Wronek, Wronka | nazwa własna |  |
+| 1463 | zdzierżyć | 25 | zdzierżyć | forma dawna | tak |
+| 1464 | zgliszczy | 25 | zgliszcze | forma dawna | tak |
+| 1465 | łabą | 25 | Łaba | nazwa własna |  |
+| 1466 | akron | 24 |  | brak w SGJP |  |
+| 1467 | antyimigranckie | 24 |  | brak w SGJP |  |
+| 1468 | antykryzysową | 24 |  | brak w SGJP |  |
+| 1469 | antymonopolowe | 24 |  | brak w SGJP |  |
+| 1470 | askari | 24 |  | brak w SGJP |  |
+| 1471 | badach | 24 | Badach, Bado, bad | nazwa własna, forma dawna | tak |
+| 1472 | bartkowski | 24 | Bartkowski | nazwa własna |  |
+| 1473 | batmanie | 24 |  | brak w SGJP |  |
+| 1474 | bourgeois | 24 |  | brak w SGJP |  |
+| 1475 | bracka | 24 | Bracka, bracki | nazwa własna, forma dawna | tak |
+| 1476 | buchary | 24 |  | brak w SGJP |  |
+| 1477 | burberry | 24 | burberry | marka |  |
+| 1478 | cyberataków | 24 |  | brak w SGJP |  |
+| 1479 | dwustrefowa | 24 |  | brak w SGJP |  |
+| 1480 | dżesiki | 24 |  | brak w SGJP |  |
+| 1481 | fircyk | 24 | fircyk | forma dawna | tak |
+| 1482 | genderyzm | 24 |  | brak w SGJP |  |
+| 1483 | glam | 24 | Glama | nazwa własna |  |
+| 1484 | gładysz | 24 | Gładysz, gładysz | nazwa własna, forma dawna | tak |
+| 1485 | głaski | 24 | Głasek | nazwa własna |  |
+| 1486 | hubu | 24 |  | brak w SGJP |  |
+| 1487 | jasień | 24 | Jasienie, Jasień | nazwa własna |  |
+| 1488 | kotula | 24 | Kotula | nazwa własna |  |
+| 1489 | kyokushin | 24 |  | brak w SGJP |  |
+| 1490 | launch | 24 |  | brak w SGJP |  |
+| 1491 | luo | 24 |  | brak w SGJP |  |
+| 1492 | mayo | 24 |  | brak w SGJP |  |
+| 1493 | metamfetaminy | 24 |  | brak w SGJP |  |
+| 1494 | mikroplastik | 24 |  | brak w SGJP |  |
+| 1495 | milieu | 24 |  | brak w SGJP |  |
+| 1496 | multikina | 24 | multikino | marka |  |
+| 1497 | nienawistników | 24 | nienawistnik | forma dawna | tak |
+| 1498 | oczki | 24 | Oczek, Oczki, Oczko | nazwa własna |  |
+| 1499 | odnowiciela | 24 | odnowiciel | forma dawna | tak |
+| 1500 | panka | 24 | Panek, panek | nazwa własna, forma dawna | tak |
+| 1501 | pena | 24 | Pen, Pena, Peno | nazwa własna |  |
+| 1502 | podsiadły | 24 | Podsiadło, Podsiadły, podsiąść | nazwa własna, forma dawna | tak |
+| 1503 | postsowiecki | 24 |  | brak w SGJP |  |
+| 1504 | przedczołowa | 24 |  | brak w SGJP |  |
+| 1505 | płask | 24 | płask | forma dawna | tak |
+| 1506 | sinfonia | 24 |  | brak w SGJP |  |
+| 1507 | solary | 24 |  | brak w SGJP |  |
+| 1508 | spalinowo | 24 | spalinowy | cząstka niesamodzielna |  |
+| 1509 | stinger | 24 |  | brak w SGJP |  |
+| 1510 | szynkarz | 24 | szynkarz | forma dawna | tak |
+| 1511 | telesprzedaży | 24 |  | brak w SGJP |  |
+| 1512 | traczyk | 24 | Traczyk | nazwa własna |  |
+| 1513 | tuwimowska | 24 |  | brak w SGJP |  |
+| 1514 | uni | 24 |  | brak w SGJP |  |
+| 1515 | uto | 24 |  | brak w SGJP |  |
+| 1516 | wani | 24 | Wania | nazwa własna |  |
+| 1517 | wychudzonej | 24 | wychudzić | forma dawna | tak |
+| 1518 | yorkshire | 24 |  | brak w SGJP |  |
+| 1519 | zampolit | 24 |  | brak w SGJP |  |
+| 1520 | zawidzka | 24 | Zawidzka | nazwa własna |  |
+| 1521 | łojek | 24 | Łojek, Łojki, łojek | nazwa własna, forma dawna | tak |
+| 1522 | ługańskiego | 24 |  | brak w SGJP |  |
+| 1523 | ługańskim | 24 |  | brak w SGJP |  |
+| 1524 | żurawskiego | 24 | Żurawski | nazwa własna |  |
+| 1525 | alą | 23 | Ala | nazwa własna |  |
+| 1526 | amstaf | 23 |  | brak w SGJP |  |
+| 1527 | antykryzysowe | 23 |  | brak w SGJP |  |
+| 1528 | antykryzysowych | 23 |  | brak w SGJP |  |
+| 1529 | antypoślizgowy | 23 |  | brak w SGJP |  |
+| 1530 | aspergerem | 23 |  | brak w SGJP |  |
+| 1531 | benzynowiec | 23 |  | brak w SGJP |  |
+| 1532 | bikiniarze | 23 | bikiniarz | forma dawna | tak |
+| 1533 | bioodpady | 23 |  | brak w SGJP |  |
+| 1534 | brief | 23 |  | brak w SGJP |  |
+| 1535 | brocha | 23 |  | brak w SGJP |  |
+| 1536 | bronksie | 23 |  | brak w SGJP |  |
+| 1537 | brunner | 23 |  | brak w SGJP |  |
+| 1538 | buchalterii | 23 | buchalteria | forma dawna | tak |
+| 1539 | bukowinę | 23 | Bukowina, bukowina | nazwa własna, forma dawna | tak |
+| 1540 | choi | 23 | Choja, choja | nazwa własna, forma dawna | tak |
+| 1541 | commercial | 23 |  | brak w SGJP |  |
+| 1542 | comte | 23 |  | brak w SGJP |  |
+| 1543 | czipsów | 23 |  | brak w SGJP |  |
+| 1544 | dagi | 23 | daga | forma dawna | tak |
+| 1545 | disneylandzie | 23 | Disneyland | nazwa własna |  |
+| 1546 | etnos | 23 |  | brak w SGJP |  |
+| 1547 | figara | 23 | figaro | forma dawna | tak |
+| 1548 | finis | 23 |  | brak w SGJP |  |
+| 1549 | genderyści | 23 |  | brak w SGJP |  |
+| 1550 | godziwie | 23 | godziwie | forma dawna | tak |
+| 1551 | gorzałką | 23 | Gorzałka, gorzałka | nazwa własna, forma dawna | tak |
+| 1552 | głogówka | 23 | Głogówek, Głogówko | nazwa własna |  |
+| 1553 | horyzontalnie | 23 | horyzontalnie | forma dawna | tak |
+| 1554 | hulka | 23 | Hulek, hulka | nazwa własna, forma dawna | tak |
+| 1555 | humana | 23 |  | brak w SGJP |  |
+| 1556 | itepe | 23 |  | brak w SGJP |  |
+| 1557 | kannabinoidy | 23 |  | brak w SGJP |  |
+| 1558 | kilkakroć | 23 | kilkakroć | forma dawna | tak |
+| 1559 | kmiecie | 23 | Kmieć, kmieci, kmieć | nazwa własna, forma dawna | tak |
+| 1560 | kolasy | 23 | Kolas, Kolasa, kolasa | nazwa własna, forma dawna | tak |
+| 1561 | kurzak | 23 | Kurzak | nazwa własna |  |
+| 1562 | lakierobejca | 23 |  | brak w SGJP |  |
+| 1563 | mamulki | 23 |  | brak w SGJP |  |
+| 1564 | mikrokredytu | 23 |  | brak w SGJP |  |
+| 1565 | momentum | 23 |  | brak w SGJP |  |
+| 1566 | morfeusza | 23 | Morfeusz | nazwa własna |  |
+| 1567 | naonczas | 23 | naonczas | forma dawna | tak |
+| 1568 | oblubienicą | 23 | oblubienica | forma dawna | tak |
+| 1569 | odnowicieli | 23 | odnowiciel | forma dawna | tak |
+| 1570 | outside | 23 |  | brak w SGJP |  |
+| 1571 | palpitacje | 23 | palpitacja | forma dawna | tak |
+| 1572 | patrzaj | 23 |  | brak w SGJP |  |
+| 1573 | pho | 23 |  | brak w SGJP |  |
+| 1574 | plebani | 23 | pleban | forma dawna | tak |
+| 1575 | postsowieckie | 23 |  | brak w SGJP |  |
+| 1576 | powidło | 23 | powidło | forma dawna | tak |
+| 1577 | proeuropejskiej | 23 |  | brak w SGJP |  |
+| 1578 | prorosyjskim | 23 |  | brak w SGJP |  |
+| 1579 | prowadzał | 23 | prowadzać | forma dawna | tak |
+| 1580 | prozwierzęce | 23 |  | brak w SGJP |  |
+| 1581 | pusia | 23 | Puś | nazwa własna |  |
+| 1582 | rekonkwista | 23 |  | brak w SGJP |  |
+| 1583 | rewolwerowców | 23 | rewolwerowiec | forma dawna | tak |
+| 1584 | rozbójników | 23 | rozbójnik | forma dawna | tak |
+| 1585 | specjalsi | 23 |  | brak w SGJP |  |
+| 1586 | spękany | 23 | spękać | forma dawna | tak |
+| 1587 | stalkerka | 23 |  | brak w SGJP |  |
+| 1588 | surround | 23 |  | brak w SGJP |  |
+| 1589 | szaron | 23 |  | brak w SGJP |  |
+| 1590 | sześciodniowej | 23 |  | brak w SGJP |  |
+| 1591 | terytorialsi | 23 |  | brak w SGJP |  |
+| 1592 | traderów | 23 |  | brak w SGJP |  |
+| 1593 | tres | 23 |  | brak w SGJP |  |
+| 1594 | wieczernika | 23 | wieczernik | forma dawna | tak |
+| 1595 | wieczerzą | 23 | Wieczerza, wieczerza | nazwa własna, forma dawna | tak |
+| 1596 | wieloetnicznej | 23 |  | brak w SGJP |  |
+| 1597 | wielopole | 23 | Wielopole | nazwa własna |  |
+| 1598 | wiktuałów | 23 | wiktuały | forma dawna | tak |
+| 1599 | wilczak | 23 | Wilczak | nazwa własna |  |
+| 1600 | wisłockiej | 23 | Wisłocka | nazwa własna |  |
+| 1601 | wronek | 23 | Wronek, Wronka, Wronki | nazwa własna |  |
+| 1602 | wyoutowany | 23 |  | brak w SGJP |  |
+| 1603 | zali | 23 | zali | forma dawna | tak |
+| 1604 | zaślubinach | 23 | zaślubiny | forma dawna | tak |
+| 1605 | ślązakom | 23 | Ślązak | wielka litera |  |
+| 1606 | acedii | 22 |  | brak w SGJP |  |
+| 1607 | andromeda | 22 | Andromeda | nazwa własna |  |
+| 1608 | beduinów | 22 | Beduin, beduin | wielka litera, forma dawna | tak |
+| 1609 | bezkluczykowego | 22 |  | brak w SGJP |  |
+| 1610 | bezkluczykowy | 22 |  | brak w SGJP |  |
+| 1611 | bezmleczny | 22 |  | brak w SGJP |  |
+| 1612 | bidulu | 22 |  | brak w SGJP |  |
+| 1613 | bioetycznej | 22 |  | brak w SGJP |  |
+| 1614 | biokominek | 22 |  | brak w SGJP |  |
+| 1615 | ble | 22 |  | brak w SGJP |  |
+| 1616 | borzęcki | 22 | Borzęcki | nazwa własna |  |
+| 1617 | braciak | 22 |  | brak w SGJP |  |
+| 1618 | bułat | 22 | Bułat, bułat | nazwa własna, forma dawna | tak |
+| 1619 | bułata | 22 | Bułat, bułat | nazwa własna, forma dawna | tak |
+| 1620 | campos | 22 |  | brak w SGJP |  |
+| 1621 | cyberataki | 22 |  | brak w SGJP |  |
+| 1622 | dmuchańce | 22 |  | brak w SGJP |  |
+| 1623 | dwupłytowy | 22 |  | brak w SGJP |  |
+| 1624 | eureko | 22 | Eureka | nazwa własna |  |
+| 1625 | farę | 22 | Fara, fara | nazwa własna, forma dawna | tak |
+| 1626 | fastback | 22 |  | brak w SGJP |  |
+| 1627 | firefly | 22 |  | brak w SGJP |  |
+| 1628 | foot | 22 |  | brak w SGJP |  |
+| 1629 | gaming | 22 |  | brak w SGJP |  |
+| 1630 | gder | 22 | gdera | forma dawna | tak |
+| 1631 | glee | 22 |  | brak w SGJP |  |
+| 1632 | gorzałka | 22 | Gorzałek, Gorzałka, gorzałka | nazwa własna, forma dawna | tak |
+| 1633 | heimat | 22 |  | brak w SGJP |  |
+| 1634 | helence | 22 | Helenka | nazwa własna |  |
+| 1635 | heteronimów | 22 |  | brak w SGJP |  |
+| 1636 | icek | 22 | Icek | nazwa własna |  |
+| 1637 | jarstwo | 22 | jarstwo | forma dawna | tak |
+| 1638 | jerez | 22 |  | brak w SGJP |  |
+| 1639 | kanoniczej | 22 |  | brak w SGJP |  |
+| 1640 | karmiciele | 22 | karmiciel | forma dawna | tak |
+| 1641 | ketamina | 22 |  | brak w SGJP |  |
+| 1642 | kompostownik | 22 |  | brak w SGJP |  |
+| 1643 | kulturkampf | 22 |  | brak w SGJP |  |
+| 1644 | lipnie | 22 | Lipna, Lipno, lipnąć | nazwa własna, forma dawna | tak |
+| 1645 | messenger | 22 |  | brak w SGJP |  |
+| 1646 | mikrobiom | 22 |  | brak w SGJP |  |
+| 1647 | możny | 22 | możny | forma dawna | tak |
+| 1648 | mrówa | 22 |  | brak w SGJP |  |
+| 1649 | muffinki | 22 |  | brak w SGJP |  |
+| 1650 | nata | 22 | Nata | nazwa własna |  |
+| 1651 | natenczas | 22 | natenczas | forma dawna | tak |
+| 1652 | nebraski | 22 | Nebraska | nazwa własna |  |
+| 1653 | negra | 22 | Negr | wielka litera |  |
+| 1654 | niskoemisyjne | 22 |  | brak w SGJP |  |
+| 1655 | niwy | 22 | Niwa, Niwy, niwa | nazwa własna, forma dawna | tak |
+| 1656 | olender | 22 | Olender | nazwa własna |  |
+| 1657 | orzeszkową | 22 | Orzeszkowa | nazwa własna |  |
+| 1658 | paliwoda | 22 | Paliwoda, paliwoda | nazwa własna, forma dawna | tak |
+| 1659 | palpitacji | 22 | palpitacja | forma dawna | tak |
+| 1660 | peri | 22 |  | brak w SGJP |  |
+| 1661 | petroleum | 22 |  | brak w SGJP |  |
+| 1662 | proof | 22 |  | brak w SGJP |  |
+| 1663 | prowadzać | 22 | prowadzać | forma dawna | tak |
+| 1664 | przednio | 22 | przedni, przednio | cząstka niesamodzielna, forma dawna | tak |
+| 1665 | przekupniów | 22 | przekupień | forma dawna | tak |
+| 1666 | psycho | 22 | psycha | forma dawna | tak |
+| 1667 | pulsoksymetr | 22 |  | brak w SGJP |  |
+| 1668 | płoche | 22 | płochy | forma dawna | tak |
+| 1669 | rybińska | 22 | Rybińska | nazwa własna |  |
+| 1670 | shea | 22 |  | brak w SGJP |  |
+| 1671 | siciński | 22 | Siciński | nazwa własna |  |
+| 1672 | skrzydłokwiat | 22 |  | brak w SGJP |  |
+| 1673 | spękania | 22 | spękać | forma dawna | tak |
+| 1674 | spękanych | 22 | spękać | forma dawna | tak |
+| 1675 | stety | 22 |  | brak w SGJP |  |
+| 1676 | szczętem | 22 | szcząt, szczęt | forma dawna | tak |
+| 1677 | służebnicą | 22 | służebnica | forma dawna | tak |
+| 1678 | watt | 22 | Watt | nazwa własna |  |
+| 1679 | wczesnoszkolnym | 22 |  | brak w SGJP |  |
+| 1680 | wykasował | 22 | wykasować | forma dawna | tak |
+| 1681 | zalotników | 22 | zalotnik | forma dawna | tak |
+| 1682 | ziutek | 22 | Ziutek, Ziutka | nazwa własna |  |
+| 1683 | zmełł | 22 | zemleć | forma dawna | tak |
+| 1684 | angola | 21 | Angol, Angola | wielka litera |  |
+| 1685 | antysmogowe | 21 |  | brak w SGJP |  |
+| 1686 | antysmogową | 21 |  | brak w SGJP |  |
+| 1687 | antysystemowej | 21 |  | brak w SGJP |  |
+| 1688 | batmanem | 21 |  | brak w SGJP |  |
+| 1689 | białce | 21 | Białka, Białko, białka | nazwa własna, forma dawna | tak |
+| 1690 | bielana | 21 | Bielan | nazwa własna |  |
+| 1691 | bielec | 21 | Bielec | nazwa własna |  |
+| 1692 | brandingu | 21 |  | brak w SGJP |  |
+| 1693 | bukłak | 21 | bukłak | forma dawna | tak |
+| 1694 | compendium | 21 |  | brak w SGJP |  |
+| 1695 | dobywający | 21 | dobywać | forma dawna | tak |
+| 1696 | dolby | 21 | dolby | marka |  |
+| 1697 | dresa | 21 |  | brak w SGJP |  |
+| 1698 | elektroodpadów | 21 |  | brak w SGJP |  |
+| 1699 | faille | 21 |  | brak w SGJP |  |
+| 1700 | firek | 21 | Firek, firka | nazwa własna, forma dawna | tak |
+| 1701 | gaona | 21 |  | brak w SGJP |  |
+| 1702 | hifie | 21 |  | brak w SGJP |  |
+| 1703 | hospodarstwa | 21 | hospodarstwo | forma dawna | tak |
+| 1704 | iliryzmu | 21 |  | brak w SGJP |  |
+| 1705 | iluzjon | 21 | iluzjon | forma dawna | tak |
+| 1706 | jarecka | 21 | Jarecka | nazwa własna |  |
+| 1707 | jun | 21 | junior | skrót |  |
+| 1708 | kaduka | 21 | Kaduk, kaduk | nazwa własna, forma dawna | tak |
+| 1709 | karolinkę | 21 | Karolinka | nazwa własna |  |
+| 1710 | kasztelance | 21 | kasztelanka | forma dawna | tak |
+| 1711 | kasztelankę | 21 | kasztelanka | forma dawna | tak |
+| 1712 | kogeneracja | 21 |  | brak w SGJP |  |
+| 1713 | księżnę | 21 | księżna | forma dawna | tak |
+| 1714 | kukuła | 21 | Kukuł, Kukuła | nazwa własna |  |
+| 1715 | kwasowo | 21 | Kwasowo, kwasowy | cząstka niesamodzielna, nazwa własna |  |
+| 1716 | lachów | 21 | Lach, Lachowo, Lachy | nazwa własna, forma dawna | tak |
+| 1717 | lamentuje | 21 | lamentować | forma dawna | tak |
+| 1718 | leutnanta | 21 |  | brak w SGJP |  |
+| 1719 | marsjan | 21 | Marsjanin | wielka litera |  |
+| 1720 | masala | 21 |  | brak w SGJP |  |
+| 1721 | metadanych | 21 |  | brak w SGJP |  |
+| 1722 | minizoo | 21 |  | brak w SGJP |  |
+| 1723 | niewiasto | 21 | niewiasta | forma dawna | tak |
+| 1724 | nul | 21 | nul, nula | forma dawna | tak |
+| 1725 | nędzników | 21 | nędznik | forma dawna | tak |
+| 1726 | pensjonarka | 21 | pensjonarka | forma dawna | tak |
+| 1727 | pera | 21 | Per, Pera | nazwa własna |  |
+| 1728 | period | 21 | period | forma dawna | tak |
+| 1729 | pokłonach | 21 | pokłon | forma dawna | tak |
+| 1730 | pokłonu | 21 | pokłon | forma dawna | tak |
+| 1731 | polaczki | 21 | Polaczek | nazwa własna |  |
+| 1732 | policystycznych | 21 |  | brak w SGJP |  |
+| 1733 | prunus | 21 |  | brak w SGJP |  |
+| 1734 | prywatka | 21 | prywatka | forma dawna | tak |
+| 1735 | przednowoczesne | 21 |  | brak w SGJP |  |
+| 1736 | przystoją | 21 | przystać | forma dawna | tak |
+| 1737 | punctum | 21 |  | brak w SGJP |  |
+| 1738 | rangera | 21 |  | brak w SGJP |  |
+| 1739 | rank | 21 |  | brak w SGJP |  |
+| 1740 | rewolwerowca | 21 | rewolwerowiec | forma dawna | tak |
+| 1741 | rumuna | 21 | Rumun | wielka litera |  |
+| 1742 | salwować | 21 | salwować | forma dawna | tak |
+| 1743 | sherlocku | 21 | Sherlock | nazwa własna |  |
+| 1744 | signifiant | 21 |  | brak w SGJP |  |
+| 1745 | skonfundowana | 21 | skonfundować | forma dawna | tak |
+| 1746 | sprezentowała | 21 | sprezentować | forma dawna | tak |
+| 1747 | stróżyk | 21 | Stróżyk | nazwa własna |  |
+| 1748 | surogacji | 21 |  | brak w SGJP |  |
+| 1749 | szadkowska | 21 | Szadkowska | nazwa własna |  |
+| 1750 | szoł | 21 | Szoła | nazwa własna |  |
+| 1751 | taborski | 21 | Taborski | nazwa własna |  |
+| 1752 | thai | 21 |  | brak w SGJP |  |
+| 1753 | trash | 21 |  | brak w SGJP |  |
+| 1754 | tycoon | 21 |  | brak w SGJP |  |
+| 1755 | wieloetnicznym | 21 |  | brak w SGJP |  |
+| 1756 | włościanie | 21 | włościanin | forma dawna | tak |
+| 1757 | łabuń | 21 | Łabunie, Łabuń | nazwa własna |  |
+| 1758 | żołądkowo | 21 | żołądkowy | cząstka niesamodzielna |  |
+| 1759 | aja | 20 |  | brak w SGJP |  |
+| 1760 | antyniemieckich | 20 |  | brak w SGJP |  |
+| 1761 | antyniemieckie | 20 |  | brak w SGJP |  |
+| 1762 | antysystemowa | 20 |  | brak w SGJP |  |
+| 1763 | aurorę | 20 | Aurora | nazwa własna |  |
+| 1764 | bengalu | 20 | Bengal | nazwa własna |  |
+| 1765 | bieży | 20 | bieżeć | forma dawna | tak |
+| 1766 | blackout | 20 |  | brak w SGJP |  |
+| 1767 | borelowskiego | 20 |  | brak w SGJP |  |
+| 1768 | celebrity | 20 |  | brak w SGJP |  |
+| 1769 | ciżbie | 20 | ciżba | forma dawna | tak |
+| 1770 | cruisera | 20 |  | brak w SGJP |  |
+| 1771 | diakonii | 20 | diakonia | forma dawna | tak |
+| 1772 | dulcynea | 20 | dulcynea | forma dawna | tak |
+| 1773 | dżelady | 20 |  | brak w SGJP |  |
+| 1774 | fary | 20 | Fara, far, fara | nazwa własna, forma dawna | tak |
+| 1775 | gangsta | 20 |  | brak w SGJP |  |
+| 1776 | gruzinka | 20 | Gruzinka | wielka litera |  |
+| 1777 | intermodalne | 20 |  | brak w SGJP |  |
+| 1778 | iwanowski | 20 | Iwanowski | nazwa własna |  |
+| 1779 | jagodziak | 20 |  | brak w SGJP |  |
+| 1780 | kajetu | 20 | kajet | forma dawna | tak |
+| 1781 | kamienicznik | 20 | kamienicznik | forma dawna | tak |
+| 1782 | kernel | 20 |  | brak w SGJP |  |
+| 1783 | konfraterni | 20 | konfraternia | forma dawna | tak |
+| 1784 | kraja | 20 | Kraj | nazwa własna |  |
+| 1785 | kresowianie | 20 | kresowianin | mieszkaniec (wielka litera od 2026) |  |
+| 1786 | krokusowa | 20 |  | brak w SGJP |  |
+| 1787 | label | 20 |  | brak w SGJP |  |
+| 1788 | lamentują | 20 | lamentować | forma dawna | tak |
+| 1789 | lokalsów | 20 |  | brak w SGJP |  |
+| 1790 | lutrem | 20 | Luter, luter | nazwa własna, forma dawna | tak |
+| 1791 | malczyk | 20 | Malczyk | nazwa własna |  |
+| 1792 | mercedesami | 20 | mercedes | marka |  |
+| 1793 | mizia | 20 | Mizia | nazwa własna |  |
+| 1794 | motorsport | 20 |  | brak w SGJP |  |
+| 1795 | mołodecki | 20 | Mołodecki | nazwa własna |  |
+| 1796 | możnego | 20 | Możne, możny | nazwa własna, forma dawna | tak |
+| 1797 | node | 20 |  | brak w SGJP |  |
+| 1798 | nyssy | 20 |  | brak w SGJP |  |
+| 1799 | patch | 20 |  | brak w SGJP |  |
+| 1800 | pompadour | 20 | pompadour | forma dawna | tak |
+| 1801 | potańcówka | 20 | potańcówka | forma dawna | tak |
+| 1802 | predyktorem | 20 |  | brak w SGJP |  |
+| 1803 | prorodzinna | 20 |  | brak w SGJP |  |
+| 1804 | prot | 20 | Prot | nazwa własna |  |
+| 1805 | przepiórcze | 20 | przepiórczy | forma dawna | tak |
+| 1806 | przyodziewku | 20 | przyodziewek | forma dawna | tak |
+| 1807 | rolls | 20 |  | brak w SGJP |  |
+| 1808 | rumunem | 20 | Rumun | wielka litera |  |
+| 1809 | rwanda | 20 | Rwanda | nazwa własna |  |
+| 1810 | rzyć | 20 | rzyć | forma dawna | tak |
+| 1811 | sandwich | 20 |  | brak w SGJP |  |
+| 1812 | smoothie | 20 |  | brak w SGJP |  |
+| 1813 | soc | 20 |  | brak w SGJP |  |
+| 1814 | sołdat | 20 | sołdat | forma dawna | tak |
+| 1815 | sukcesyjnego | 20 | sukcesyjny | forma dawna | tak |
+| 1816 | szoa | 20 | Szoa | wielka litera |  |
+| 1817 | tadam | 20 |  | brak w SGJP |  |
+| 1818 | telemedycyna | 20 |  | brak w SGJP |  |
+| 1819 | telemedycyny | 20 |  | brak w SGJP |  |
+| 1820 | tinker | 20 |  | brak w SGJP |  |
+| 1821 | tip | 20 |  | brak w SGJP |  |
+| 1822 | trygony | 20 |  | brak w SGJP |  |
+| 1823 | tumska | 20 | tumski | forma dawna | tak |
+| 1824 | tumski | 20 | tumski | forma dawna | tak |
+| 1825 | warrozy | 20 |  | brak w SGJP |  |
+| 1826 | wczesnoporonne | 20 |  | brak w SGJP |  |
+| 1827 | wdział | 20 | wdziać | forma dawna | tak |
+| 1828 | weselnicy | 20 | weselnica, weselnik | forma dawna | tak |
+| 1829 | wysługę | 20 | wysługa | forma dawna | tak |
+| 1830 | yassu | 20 |  | brak w SGJP |  |
+| 1831 | ziu | 20 |  | brak w SGJP |  |
+| 1832 | łabędzka | 20 | Łabędzka | nazwa własna |  |
+| 1833 | łgał | 20 | łgać | forma dawna | tak |
+| 1834 | abdula | 19 |  | brak w SGJP |  |
+| 1835 | ambu | 19 |  | brak w SGJP |  |
+| 1836 | antysystemowego | 19 |  | brak w SGJP |  |
+| 1837 | astralu | 19 |  | brak w SGJP |  |
+| 1838 | ausweis | 19 |  | brak w SGJP |  |
+| 1839 | bacz | 19 | Bacz, Bacza, Bacze | nazwa własna, forma dawna | tak |
+| 1840 | bezkosztowo | 19 |  | brak w SGJP |  |
+| 1841 | billym | 19 |  | brak w SGJP |  |
+| 1842 | bolku | 19 | Bolek, Bolko | nazwa własna |  |
+| 1843 | branding | 19 |  | brak w SGJP |  |
+| 1844 | chillout | 19 |  | brak w SGJP |  |
+| 1845 | cioch | 19 | Cioch | nazwa własna |  |
+| 1846 | defensorzy | 19 | defensor | forma dawna | tak |
+| 1847 | desa | 19 | desa | wyłączenie z zasad SJP.pl (ZDS) |  |
+| 1848 | disko | 19 |  | brak w SGJP |  |
+| 1849 | dulcynei | 19 | dulcynea | forma dawna | tak |
+| 1850 | eugenio | 19 | Eugenia | nazwa własna |  |
+| 1851 | eurowybory | 19 |  | brak w SGJP |  |
+| 1852 | fedor | 19 | Fedor | nazwa własna |  |
+| 1853 | feldgrau | 19 |  | brak w SGJP |  |
+| 1854 | filemon | 19 | Filemon | nazwa własna |  |
+| 1855 | fiume | 19 | fiume | forma dawna | tak |
+| 1856 | fotę | 19 | Fota | nazwa własna |  |
+| 1857 | frymark | 19 | Frymark, frymark | nazwa własna, forma dawna | tak |
+| 1858 | gilaków | 19 |  | brak w SGJP |  |
+| 1859 | golibroda | 19 | golibroda | forma dawna | tak |
+| 1860 | gwałtowanie | 19 | gwałtować | forma dawna | tak |
+| 1861 | górak | 19 | Górak | nazwa własna |  |
+| 1862 | hangarowej | 19 |  | brak w SGJP |  |
+| 1863 | hebe | 19 |  | brak w SGJP |  |
+| 1864 | ibuprofen | 19 |  | brak w SGJP |  |
+| 1865 | icka | 19 | Icek | nazwa własna |  |
+| 1866 | industrie | 19 | industria | forma dawna | tak |
+| 1867 | intermodalny | 19 |  | brak w SGJP |  |
+| 1868 | jawnogrzesznicy | 19 | jawnogrzesznica, jawnogrzesznik | forma dawna | tak |
+| 1869 | jungle | 19 |  | brak w SGJP |  |
+| 1870 | kida | 19 | Kida, kidać | nazwa własna, forma dawna | tak |
+| 1871 | kompostownika | 19 |  | brak w SGJP |  |
+| 1872 | kopernikiem | 19 | Kopernik | nazwa własna |  |
+| 1873 | kreacyjnej | 19 | kreacyjny | forma dawna | tak |
+| 1874 | kryska | 19 | Krysk, Kryska, kryska | nazwa własna, forma dawna | tak |
+| 1875 | ksieni | 19 | ksieni | forma dawna | tak |
+| 1876 | liftbacka | 19 |  | brak w SGJP |  |
+| 1877 | mefedron | 19 |  | brak w SGJP |  |
+| 1878 | memo | 19 |  | brak w SGJP |  |
+| 1879 | metalowo | 19 | metalowy | cząstka niesamodzielna |  |
+| 1880 | monasteru | 19 | Monaster, monaster | nazwa własna, forma dawna | tak |
+| 1881 | nat | 19 |  | brak w SGJP |  |
+| 1882 | nazareński | 19 | nazareński | forma dawna | tak |
+| 1883 | nerdów | 19 |  | brak w SGJP |  |
+| 1884 | niemierzyńskiej | 19 |  | brak w SGJP |  |
+| 1885 | nierządnica | 19 | nierządnica | forma dawna | tak |
+| 1886 | niskoemisyjnej | 19 |  | brak w SGJP |  |
+| 1887 | ogorzelinach | 19 | Ogorzeliny, ogorzelina | nazwa własna, forma dawna | tak |
+| 1888 | ogólnomiejskie | 19 |  | brak w SGJP |  |
+| 1889 | okowity | 19 | okowita | forma dawna | tak |
+| 1890 | okrutnikiem | 19 | okrutnik | forma dawna | tak |
+| 1891 | onym | 19 | on | forma dawna | tak |
+| 1892 | oro | 19 |  | brak w SGJP |  |
+| 1893 | outów | 19 |  | brak w SGJP |  |
+| 1894 | ozany | 19 |  | brak w SGJP |  |
+| 1895 | ośmiorniczek | 19 |  | brak w SGJP |  |
+| 1896 | pandora | 19 | Pandora | nazwa własna |  |
+| 1897 | paszoł | 19 |  | brak w SGJP |  |
+| 1898 | pańcią | 19 |  | brak w SGJP |  |
+| 1899 | peszki | 19 | Peszek, Peszka, Peszko | nazwa własna |  |
+| 1900 | pierdolnik | 19 |  | brak w SGJP |  |
+| 1901 | plica | 19 |  | brak w SGJP |  |
+| 1902 | pokraśniał | 19 | pokraśnieć | forma dawna | tak |
+| 1903 | polaczka | 19 | Polaczek | nazwa własna |  |
+| 1904 | postprawdy | 19 |  | brak w SGJP |  |
+| 1905 | potańcówkę | 19 | potańcówka | forma dawna | tak |
+| 1906 | pożytkowej | 19 |  | brak w SGJP |  |
+| 1907 | prepaid | 19 |  | brak w SGJP |  |
+| 1908 | prorodzinne | 19 |  | brak w SGJP |  |
+| 1909 | przybieżeli | 19 | przybieżeć | forma dawna | tak |
+| 1910 | rzezimieszek | 19 | rzezimieszek | forma dawna | tak |
+| 1911 | różki | 19 | Różek, Różki, różek | nazwa własna, forma dawna | tak |
+| 1912 | samos | 19 |  | brak w SGJP |  |
+| 1913 | santerii | 19 |  | brak w SGJP |  |
+| 1914 | satori | 19 |  | brak w SGJP |  |
+| 1915 | sempre | 19 |  | brak w SGJP |  |
+| 1916 | sierocińcach | 19 | sierociniec | forma dawna | tak |
+| 1917 | smolarka | 19 | Smolarek | nazwa własna |  |
+| 1918 | sotnie | 19 | sotnia | forma dawna | tak |
+| 1919 | stereotypizacji | 19 |  | brak w SGJP |  |
+| 1920 | sztrychu | 19 | sztrych | forma dawna | tak |
+| 1921 | szwajcarom | 19 | Szwajcar, szwajcar | wielka litera, forma dawna | tak |
+| 1922 | tahini | 19 |  | brak w SGJP |  |
+| 1923 | telepraca | 19 |  | brak w SGJP |  |
+| 1924 | teneryfę | 19 | Teneryfa, teneryfa | nazwa własna, forma dawna | tak |
+| 1925 | trafo | 19 |  | brak w SGJP |  |
+| 1926 | transnarodowej | 19 |  | brak w SGJP |  |
+| 1927 | transseksualną | 19 |  | brak w SGJP |  |
+| 1928 | tuwimowskie | 19 |  | brak w SGJP |  |
+| 1929 | wando | 19 | Wanda | nazwa własna |  |
+| 1930 | wichrowe | 19 | wichrowy | forma dawna | tak |
+| 1931 | workshop | 19 |  | brak w SGJP |  |
+| 1932 | zastrzygł | 19 | zastrzyc | forma dawna | tak |
+| 1933 | zborowskim | 19 | Zborowska, Zborowski, Zborowskie | nazwa własna |  |
+| 1934 | zdzierżył | 19 | zdzierżyć | forma dawna | tak |
+| 1935 | zetka | 19 |  | brak w SGJP |  |
+| 1936 | zienia | 19 | Zień, zienie | nazwa własna, forma dawna | tak |
+| 1937 | zimnotłoczonego | 19 |  | brak w SGJP |  |
+| 1938 | łgać | 19 | łgać | forma dawna | tak |
+| 1939 | amrit | 18 |  | brak w SGJP |  |
+| 1940 | antykryzysowy | 18 |  | brak w SGJP |  |
+| 1941 | antymonopolowy | 18 |  | brak w SGJP |  |
+| 1942 | autopromocja | 18 |  | brak w SGJP |  |
+| 1943 | azaliż | 18 | azaliż | forma dawna | tak |
+| 1944 | baczy | 18 | Bacza, Bacze, baczyć | nazwa własna, forma dawna | tak |
+| 1945 | bałuckiego | 18 | Bałucki | nazwa własna |  |
+| 1946 | benzynowce | 18 |  | brak w SGJP |  |
+| 1947 | biofeedback | 18 |  | brak w SGJP |  |
+| 1948 | blitz | 18 |  | brak w SGJP |  |
+| 1949 | booker | 18 |  | brak w SGJP |  |
+| 1950 | bugi | 18 | Bug, Buga, Bugi | nazwa własna |  |
+| 1951 | bundeswehra | 18 | Bundeswehra | nazwa własna |  |
+| 1952 | chaczapuri | 18 |  | brak w SGJP |  |
+| 1953 | cholerka | 18 |  | brak w SGJP |  |
+| 1954 | clostridium | 18 |  | brak w SGJP |  |
+| 1955 | czatowni | 18 | czatownia | forma dawna | tak |
+| 1956 | dobyła | 18 | dobyć | forma dawna | tak |
+| 1957 | dunka | 18 | Dunka | wielka litera |  |
+| 1958 | dwornie | 18 | Dwornia, dwornia, dwornie | nazwa własna, forma dawna | tak |
+| 1959 | error | 18 | error | forma dawna | tak |
+| 1960 | eugenią | 18 | Eugenia | nazwa własna |  |
+| 1961 | eurofunduszy | 18 |  | brak w SGJP |  |
+| 1962 | europejki | 18 | Europejka | wielka litera |  |
+| 1963 | fideli | 18 |  | brak w SGJP |  |
+| 1964 | filipińczyków | 18 | Filipińczyk | wielka litera |  |
+| 1965 | finn | 18 |  | brak w SGJP |  |
+| 1966 | gauchos | 18 |  | brak w SGJP |  |
+| 1967 | gduli | 18 | Gdula | nazwa własna |  |
+| 1968 | gestalt | 18 |  | brak w SGJP |  |
+| 1969 | hashtagiem | 18 |  | brak w SGJP |  |
+| 1970 | heh | 18 |  | brak w SGJP |  |
+| 1971 | herba | 18 | Herba | nazwa własna |  |
+| 1972 | highland | 18 |  | brak w SGJP |  |
+| 1973 | intra | 18 |  | brak w SGJP |  |
+| 1974 | itede | 18 |  | brak w SGJP |  |
+| 1975 | jawnogrzesznica | 18 | jawnogrzesznica | forma dawna | tak |
+| 1976 | kajeciku | 18 | kajecik | forma dawna | tak |
+| 1977 | keo | 18 | kea | nazwa własna |  |
+| 1978 | kierzek | 18 | Kierzek, Kierzki, kierzek | nazwa własna, forma dawna | tak |
+| 1979 | kinematografu | 18 | kinematograf | forma dawna | tak |
+| 1980 | kirke | 18 | Kirke | nazwa własna |  |
+| 1981 | konduity | 18 | konduita | forma dawna | tak |
+| 1982 | koperniku | 18 | Kopernik | nazwa własna |  |
+| 1983 | królewiec | 18 | Królewiec | nazwa własna |  |
+| 1984 | lacki | 18 | Lacek, Lack, Lacki | nazwa własna, forma dawna | tak |
+| 1985 | leones | 18 |  | brak w SGJP |  |
+| 1986 | letnisku | 18 | Letnisko, letnisko | nazwa własna, forma dawna | tak |
+| 1987 | lolicie | 18 | Lolita | nazwa własna |  |
+| 1988 | marsjanie | 18 | Marsjanin | wielka litera |  |
+| 1989 | mataczyć | 18 | mataczyć | forma dawna | tak |
+| 1990 | mańce | 18 | Mańka, Mańko, mańka | nazwa własna, forma dawna | tak |
+| 1991 | mema | 18 |  | brak w SGJP |  |
+| 1992 | miniserialu | 18 |  | brak w SGJP |  |
+| 1993 | miskant | 18 |  | brak w SGJP |  |
+| 1994 | mogilna | 18 | Mogilno, mogilny | nazwa własna, forma dawna | tak |
+| 1995 | mrówy | 18 |  | brak w SGJP |  |
+| 1996 | odnowiciel | 18 | odnowiciel | forma dawna | tak |
+| 1997 | onej | 18 | on | forma dawna | tak |
+| 1998 | parany | 18 |  | brak w SGJP |  |
+| 1999 | paterek | 18 | Paterek, Paterka | nazwa własna |  |
+| 2000 | pentagonie | 18 | Pentagon, pentagon | nazwa własna, forma dawna | tak |
 
 ## Brak w BROAD
 
@@ -4023,6 +4023,6 @@ Powody wśród 2000 słów: brak w SGJP 1203; nazwa własna 651; wielka litera 9
 | 1999 | noż | 13 |  | brak w SGJP |
 | 2000 | odmieńcza | 13 |  | brak w SGJP |
 
-Dane: przebieg `lists-v30-20261010-165826-a` (LL-PL v29), lista SJP.pl `20260820` (sha256 `2a593404…`). Skrypt: [`scripts/sjp_missing_top.py`](https://github.com/robmar-net/literaki-slownik/blob/main/scripts/sjp_missing_top.py).
+Dane: przebieg `lists-v31-20261012-162111-a` (LL-PL v29), lista SJP.pl `20260820` (sha256 `2a593404…`). Skrypt: [`scripts/sjp_missing_top.py`](https://github.com/robmar-net/literaki-slownik/blob/main/scripts/sjp_missing_top.py).
 
 Atrybucja: lista słów „Słownik języka polskiego”, © sjp.pl, CC BY 4.0. Frekwencje: KWJP, CC BY 4.0.

@@ -2,12 +2,12 @@
 
 **Cel:** jak najszersza lista słów poprawnych po polsku i dozwolonych w grze. Obejmuje formy dawne, rzadkie, gwarowe, potoczne i wulgarne, jeśli opisuje je SGJP.
 
-**Stan:** 3 479 364 słów (wydanie LL-PL v29) · **pobieranie:** [LL-PL-BROAD.txt.gz](https://github.com/robmar-net/literaki-slownik/releases/download/llpl-v29/LL-PL-BROAD.txt.gz), sha256 rozpakowanego pliku `9be96245…72f1a`
+**Stan:** 3 479 018 słów (wydanie [LL-PL v30](https://github.com/robmar-net/literaki-slownik/releases/tag/llpl-v30), 2026-10-14) · **pobieranie:** [LL-PL-BROAD.txt.gz](https://github.com/robmar-net/literaki-slownik/releases/download/llpl-v30/LL-PL-BROAD.txt.gz), sha256 rozpakowanego pliku `4f1aace9…b01271`
 
 ## Co wchodzi
 - Wszystkie formy odmiany z SGJP, np. `kot`, `kotu`, `kotami`.
 - Uzupełnienie, którego brakuje w eksporcie SGJP: `się`, `siebie`, `sobie`, `sobą`.
-- Formy łączone według zasad gry (ZDS §5), np. `doń`, `nań` (przyimek + `ń`), `dajże`, `trzebaż`, `bodajem`, `niedroższy`, `nienajdrożej` (`nie-` w każdym stopniu). [Reguły](https://github.com/robmar-net/literaki-slownik/blob/main/docs/generator/konstrukcje.md)
+- Formy łączone według zasad gry (ZDS §5), np. `doń`, `nań` (przyimek + `ń`), `dajże`, `trzebaż`, `bodajem`, `niedroższy`, `nienajdrożej` (`nie-` w każdym stopniu, tylko tam, gdzie pisze się łącznie). [Reguły](https://github.com/robmar-net/literaki-slownik/blob/main/docs/generator/konstrukcje.md)
 - Warunkowo, z możliwością wycofania:
   - formy przyimkowe przymiotników (`polsku` z „po polsku”);
   - człony stałych wyrażeń (`wznak` z „na wznak”).
@@ -22,6 +22,7 @@
 | marki zapisane w SGJP małą literą (zamknięta lista) | `toyota`, `ford`, `facebook` | ZDS §1 |
 | nazwy sklepów, domen, formatów i inne przykłady z ZDS | `desa`, `com`, `doc`, `spodeń` | ZDS §1, §5 |
 | słowa z łącznikiem lub apostrofem | `sms-a`, `polsko-` | zasady gry |
+| `nie` z zaimkiem albo słowem nieodmiennym (piszemy osobno) | `nieta`, `niemój`, `niesuper` | zasady pisowni, [#5](https://github.com/robmar-net/literaki-slownik/issues/5) |
 | cząstki niesamodzielne | `-śmy`, `owocowo-`, `mogł` (z „mogłem”) | to nie są osobne słowa |
 | formy oznaczone w SGJP jako niepoprawne | `branzlowali` | SGJP |
 | litery spoza 32 płytek | `aerobox`, `vw` | zestaw płytek |

@@ -2,11 +2,11 @@
 
 **Cel:** tylko bardzo popularne słowa. Najczęstsza część [POP](Slownik-POP).
 
-**Stan:** 388 509 słów (13 896 leksemów), wydanie [pop-v2](https://github.com/robmar-net/literaki-slownik/releases/tag/pop-v2) · **pobieranie:** [POP0.txt.gz](https://github.com/robmar-net/literaki-slownik/releases/download/pop-v2/POP0.txt.gz), sha256 rozpakowanego pliku `594a3bd6…276e`. (Wydanie pop-v1 wycofane.)
+**Stan:** 388 763 słowa (13 896 leksemów), wydanie [pop-v3](https://github.com/robmar-net/literaki-slownik/releases/tag/pop-v3) (2026-10-14) · **pobieranie:** [POP0.txt.gz](https://github.com/robmar-net/literaki-slownik/releases/download/pop-v3/POP0.txt.gz), sha256 rozpakowanego pliku `b6f3a5f4…740b`. Starsze wydania: [Historia zmian](Historia-zmian).
 
 **Do czego:** słabsze boty. Znają mniej słów, więc grają gorzej w naturalny sposób.
 
-**Jak powstaje:** ta sama metoda co POP, granica ok. 20 000 leksemów w rankingu; pokrywa 94,6% słów w tekstach KWJP. POP0 ⊂ POP ⊂ STANDARD.
+**Jak powstaje:** ta sama metoda co POP, wyższy stały próg punktacji (≥ 0,57370099); pokrywa 94,6% słów w tekstach KWJP. POP0 ⊂ POP ⊂ STANDARD. Próg jest **tymczasowy** (granica wydania pop-v2); docelowy ustali [#6](https://github.com/robmar-net/literaki-slownik/issues/6). [ADR-008](https://github.com/robmar-net/literaki-slownik/blob/main/docs/adr/ADR-008-pop-v3-staly-prog.md)
 
 | przykład | w POP0 |
 |---|---|

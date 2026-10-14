@@ -27,4 +27,4 @@
 - POP0 to dużo słabszy przeciwnik, bo ma ok. jednej trzeciej form POP;
 - dawne formy z BROAD dają mało: ok. trzy razy mniej niż różnica między POP a STANDARD.
 
-**Ograniczenia:** bot przeciw botowi, nie przeciw człowiekowi. Liczby dotyczą tych wydań słowników.
+**Ograniczenia:** bot przeciw botowi, nie przeciw człowiekowi. Liczby dotyczą tych wydań słowników. Obecne wydania (LL-PL v30, pop-v3) różnią się od nich o mniej niż 0,3% słów; pomiaru nie powtarzaliśmy.
