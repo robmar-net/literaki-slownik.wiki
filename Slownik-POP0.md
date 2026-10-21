@@ -15,4 +15,4 @@
 
 Jak słownik zmienia siłę botów: [Boty na mniejszych słownikach](Boty-na-mniejszych-slownikach).
 
-**W przygotowaniu:** [POP00](Slownik-POP00) — leksemy POP0 z wyborem naturalnych odmian. [Zadanie #10](https://github.com/robmar-net/literaki-slownik/issues/10).
+**Mniejszy wariant:** [POP00](Slownik-POP00) — te same leksemy, 259 779 form z ochroną zwykłej odmiany. [Wydanie pop00-v1](https://github.com/robmar-net/literaki-slownik/releases/tag/pop00-v1).
