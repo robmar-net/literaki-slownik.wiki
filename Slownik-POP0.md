@@ -14,3 +14,5 @@
 | `mem`, `niebyt`, `kardamon` (są w POP) | nie |
 
 Jak słownik zmienia siłę botów: [Boty na mniejszych słownikach](Boty-na-mniejszych-slownikach).
+
+**W przygotowaniu:** [POP00](Slownik-POP00) — leksemy POP0 z wyborem naturalnych odmian. [Zadanie #10](https://github.com/robmar-net/literaki-slownik/issues/10).

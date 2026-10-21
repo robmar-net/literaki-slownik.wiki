@@ -29,6 +29,7 @@ SJP.pl **nie jest** źródłem słów. Służy tylko do porównania: [[Porównan
 | [STANDARD](Slownik-STANDARD) | BROAD bez form dawnych, zgodny z pisownią 2026 | 3 092 240 | [LL-PL-STANDARD.txt.gz](https://github.com/robmar-net/literaki-slownik/releases/download/llpl-v30/LL-PL-STANDARD.txt.gz) |
 | [POP](Slownik-POP) | słowa częste w tekstach; dla gry bez nieznanych słów i dla botów | 1 229 303 | [POP.txt.gz](https://github.com/robmar-net/literaki-slownik/releases/download/pop-v3/POP.txt.gz) |
 | [POP0](Slownik-POP0) | tylko bardzo popularne słowa; dla słabszych botów | 388 763 | [POP0.txt.gz](https://github.com/robmar-net/literaki-slownik/releases/download/pop-v3/POP0.txt.gz) |
+| [POP00](Slownik-POP00) | znajome słowa i naturalne odmiany; **w przygotowaniu** | do ustalenia | [zadanie #10](https://github.com/robmar-net/literaki-slownik/issues/10) |
 
 \* Wydanie [LL-PL v30](https://github.com/robmar-net/literaki-slownik/releases/tag/llpl-v30) (2026-10-14), polityka `approved-conditions-v30`. Format: UTF-8, jedno słowo w wierszu. Sumy SHA256 i pełny pakiet z raportami są na stronie wydania. POP i POP0: wydanie [pop-v3](https://github.com/robmar-net/literaki-slownik/releases/tag/pop-v3). Zmiany: [Historia zmian](Historia-zmian).
 
