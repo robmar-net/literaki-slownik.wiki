@@ -6,7 +6,7 @@
 
 **Do czego:**
 - opcja stołu: gra bez nieznanych słów;
-- słownik botów: bot układa tylko znane słowa.
+- słownik botów: Bà Triệu, Brynhildr, Thalia i Grażyna układają tylko znane słowa. Przy stole SJP tylko te, które zna też SJP (POP/SJP).
 
 ## Jak powstaje
 - podzbiór [STANDARD](Slownik-STANDARD) z wydania LL-PL v30;

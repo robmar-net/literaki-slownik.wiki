@@ -4,7 +4,7 @@
 
 **Stan:** 388 763 słowa (13 896 leksemów), wydanie [pop-v3](https://github.com/robmar-net/literaki-slownik/releases/tag/pop-v3) (2026-10-14) · **pobieranie:** [POP0.txt.gz](https://github.com/robmar-net/literaki-slownik/releases/download/pop-v3/POP0.txt.gz), sha256 rozpakowanego pliku `b6f3a5f4…740b`. Starsze wydania: [Historia zmian](Historia-zmian).
 
-**Do czego:** słabsze boty. Znają mniej słów, więc grają gorzej w naturalny sposób.
+**Do czego:** dawniej słabsze boty. Od 2026-10-22 grają na [POP00](Slownik-POP00); POP0 zostaje tylko przy starszych stołach STANDARD i BROAD.
 
 **Jak powstaje:** ta sama metoda co POP, wyższy stały próg punktacji (≥ 0,57370099); pokrywa 94,6% słów w tekstach KWJP. POP0 ⊂ POP ⊂ STANDARD. Próg jest **tymczasowy** (granica wydania pop-v2); docelowy ustali [#6](https://github.com/robmar-net/literaki-slownik/issues/6). [ADR-008](https://github.com/robmar-net/literaki-slownik/blob/pop-v3/docs/adr/ADR-008-pop-v3-staly-prog.md)
 
