@@ -7,6 +7,7 @@
 - [[Słownik POP0|Slownik-POP0]]
   - [[Boty na mniejszych słownikach|Boty-na-mniejszych-slownikach]]
 - [[Słownik POP00|Slownik-POP00]]
+- [[Słownik TEMATY (w przygotowaniu)|Slownik-TEMATY]]
 - [[Porównanie z SJP.pl|Porownanie-z-SJP.pl]]
   - [[Brakujące słowa SJP.pl|Brakujace-slowa-SJP.pl]]
   - [[Słowa spoza SJP.pl|Slowa-spoza-SJP.pl]]
