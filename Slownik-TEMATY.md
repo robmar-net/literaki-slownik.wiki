@@ -1,6 +1,6 @@
 # Słownik TEMATY
 
-**Stan: w przygotowaniu.** Lista nie jest jeszcze wydana.
+**Stan: W przygotowaniu**, jeszcze niewydany.
 
 **Cel:** słowa z jednej dziedziny, np. o morzu.
 
