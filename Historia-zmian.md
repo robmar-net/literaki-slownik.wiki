@@ -4,6 +4,7 @@ Najnowsze na górze. Każda wersja polityki to nowy build. Wcześniejsze wyniki 
 
 | data | wersja | co się zmieniło |
 |---|---|---|
+| 2026-10-29 | TEMATY — pierwsza fala | 10 tematów (`tematy-v2`): grzyby, pogoda, matematyka, muzyka, sport, kuchnia, rośliny, zwierzęta, medycyna, morze; od 207 (grzyby) do 3 246 słów (medycyna). Nowe: IATE dla „medycyna” (342 słowa); oceny próbek przez agenta AI. [Opis](Slownik-TEMATY), [#12](https://github.com/robmar-net/literaki-slownik/issues/12). Lista jeszcze niewydana |
 | 2026-10-29 | TEMATY „morze” v2 | 6 ręcznych dodatków (`sztorm`, `rybak`…); 970 słów, 11 035 form; 37/37 słów oczywistych. Dalej: 9 kolejnych tematów ([#12](https://github.com/robmar-net/literaki-slownik/issues/12)). Lista jeszcze niewydana |
 | 2026-10-29 | TEMATY „morze” — pierwsza budowa | 964 słowa, 10 883 formy (T1 246, T2 691, T3 27); 44,3% słów jest w POP, 11,4% w POP00. Przegląd 87 słów: wszystkie przyjęte. [Opis](Slownik-TEMATY), [#11](https://github.com/robmar-net/literaki-slownik/issues/11). Lista jeszcze niewydana |
 | 2026-10-29 | TEMATY — **w przygotowaniu** | start prac nad słownikami tematycznymi; pierwszy temat „morze” (pilotaż). Źródła: etykiety SGJP, Słowosieć 4.5, IATE 2019. [Opis](Slownik-TEMATY), [zadanie #11](https://github.com/robmar-net/literaki-slownik/issues/11). Lista jeszcze niewydana |
