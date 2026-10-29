@@ -32,13 +32,15 @@ SJP.pl **nie jest** źródłem słów. Służy tylko do porównania: [[Porównan
 | [POP](Slownik-POP) | słowa częste w tekstach; dla gry bez nieznanych słów i dla botów | 1 229 303 | [POP.txt.gz](https://github.com/robmar-net/literaki-slownik/releases/download/pop-v3/POP.txt.gz) |
 | [POP0](Slownik-POP0) | tylko bardzo popularne słowa; dawniej dla słabszych botów | 388 763 | [POP0.txt.gz](https://github.com/robmar-net/literaki-slownik/releases/download/pop-v3/POP0.txt.gz) |
 | [POP00](Slownik-POP00) | leksemy POP0 z wyborem form, z ochroną zwykłej odmiany; dla słabszych botów | 259 779 | [POP00.txt.gz](https://github.com/robmar-net/literaki-slownik/releases/download/pop00-v1/POP00.txt.gz) |
-| [TEMATY](Slownik-TEMATY) | słowa z jednej dziedziny: 10 tematów, np. „morze”, „kuchnia”, „medycyna”; podzbiór STANDARD | — | W przygotowaniu |
+| [TEMATY](Slownik-TEMATY) | słowa z jednej dziedziny: 10 tematów, np. „morze”, „kuchnia”, „medycyna”; podzbiór STANDARD | 125 072 | [tematy-v2](https://github.com/robmar-net/literaki-slownik/releases/tag/tematy-v2) |
 
 \* Wydanie [LL-PL v30](https://github.com/robmar-net/literaki-slownik/releases/tag/llpl-v30) (2026-10-14), polityka `approved-conditions-v30`. Format: UTF-8, jedno słowo w wierszu. Sumy SHA256 i pełny pakiet z raportami są na stronie wydania. POP i POP0: wydanie [pop-v3](https://github.com/robmar-net/literaki-slownik/releases/tag/pop-v3). Zmiany: [Historia zmian](Historia-zmian).
 
 POP00: wydanie [pop00-v1](https://github.com/robmar-net/literaki-slownik/releases/tag/pop00-v1) (2026-10-21), polityka `pop00-v1`. To słownik znajomości; częstość i przegląd techniczny nie zastępują badania graczy.
 
-Planowane dalej: słowa poświadczone w korpusie (ATTESTED) i [słowniki tematyczne](Slownik-TEMATY) (10 tematów w przygotowaniu, [#12](https://github.com/robmar-net/literaki-slownik/issues/12), [#13](https://github.com/robmar-net/literaki-slownik/issues/13)). Każdy będzie podzbiorem BROAD albo STANDARD.
+TEMATY: wydanie [tematy-v2](https://github.com/robmar-net/literaki-slownik/releases/tag/tematy-v2) (2026-10-29), metoda `tematy-v2`; jedna lista na temat, liczba to suma form 10 tematów.
+
+Planowane dalej: słowa poświadczone w korpusie (ATTESTED). Będzie podzbiorem BROAD albo STANDARD.
 
 ## Jak to działa
 
