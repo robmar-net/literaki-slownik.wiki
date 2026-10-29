@@ -38,7 +38,7 @@ SJP.pl **nie jest** źródłem słów. Służy tylko do porównania: [[Porównan
 
 POP00: wydanie [pop00-v1](https://github.com/robmar-net/literaki-slownik/releases/tag/pop00-v1) (2026-10-21), polityka `pop00-v1`. To słownik znajomości; częstość i przegląd techniczny nie zastępują badania graczy.
 
-Planowane dalej: słowa poświadczone w korpusie (ATTESTED) i [słowniki tematyczne](Slownik-TEMATY) (10 tematów w przygotowaniu, [#12](https://github.com/robmar-net/literaki-slownik/issues/12)). Każdy będzie podzbiorem BROAD albo STANDARD.
+Planowane dalej: słowa poświadczone w korpusie (ATTESTED) i [słowniki tematyczne](Slownik-TEMATY) (10 tematów w przygotowaniu, [#12](https://github.com/robmar-net/literaki-slownik/issues/12), [#13](https://github.com/robmar-net/literaki-slownik/issues/13)). Każdy będzie podzbiorem BROAD albo STANDARD.
 
 ## Jak to działa
 
