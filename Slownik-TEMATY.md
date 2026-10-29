@@ -1,6 +1,6 @@
 # Słownik TEMATY
 
-**Stan: W przygotowaniu**, jeszcze niewydany. Właściciel przyjął wszystkie 10 tematów; czekają na wydanie.
+**Stan: W przygotowaniu**, jeszcze niewydany. Właściciel przyjął wszystkie 10 tematów. Wszystkie zbudowano z jednej wersji kodu; czekają na wydanie.
 
 **Cel:** słowa z jednej dziedziny, np. o morzu. **Do czego:** np. dla botów albo gry na temat. Włączenie do gry wymaga osobnej pracy.
 
@@ -19,17 +19,17 @@
 |---|---|---:|---:|---:|---:|---:|---|
 | grzyby | v2 | 211 | 1 848 | 42,2% | 6,6% | 30/34 | W przygotowaniu |
 | pogoda | v2 | 239 | 2 191 | 60,7% | 21,8% | 30/36 | W przygotowaniu |
-| matematyka | v2 | 469 | 4 268 | 61,2% | 27,9% | 28/35 | W przygotowaniu |
+| matematyka | v3 | 467 | 4 248 | 61,0% | 28,1% | 28/35 | W przygotowaniu |
 | muzyka | v2 | 1 060 | 9 158 | 58,7% | 16,8% | 28/37 | W przygotowaniu |
 | sport | v2 | 808 | 8 021 | 72,5% | 22,5% | 34/36 | W przygotowaniu |
 | kuchnia | v2 | 1 815 | 16 064 | 63,9% | 14,4% | 31/37 | W przygotowaniu |
 | rośliny | v1 | 2 371 | 22 244 | 41,2% | 8,6% | 38/38 | W przygotowaniu |
 | zwierzęta | v1 | 2 765 | 23 880 | 44,0% | 7,8% | 37/37 | W przygotowaniu |
-| medycyna | v2 | 2 896 | 26 737 | 54,9% | 15,8% | 31/39 | W przygotowaniu |
+| medycyna | v3 | 2 891 | 26 383 | 55,0% | 15,8% | 31/39 | W przygotowaniu |
 | morze | v2 | 970 | 11 035 | 44,5% | 11,6% | 37/37 | W przygotowaniu |
 
 - **wpisy:** słowa (leksemy); **∩ POP, ∩ POP00:** jaka część wpisów jest też w tym słowniku.
 - **test słów:** ile oczywistych słów tematu ma lista, np. `borowik` (grzyby), `mżawka` (pogoda), `ułamek` (matematyka), `gorączka` (medycyna).
 - **Jak sprawdzamy:** każda budowa dwa razy, z tym samym wynikiem. Trafność warstw ocenia próbka słów; w pierwszej fali oceny dał agent AI (decyzja właściciela). Potem właściciel decyduje: dalej, poprawić albo przerwać. Ręczne dodatki pochodzą z listy słów oczywistych, więc w „grzyby”, „pogoda” i „sport” test słów pokazuje też te dodatki.
 
-Szczegóły: [ADR-012](https://github.com/robmar-net/literaki-slownik/blob/main/docs/adr/ADR-012-tematy-fala-1.md) · [#11](https://github.com/robmar-net/literaki-slownik/issues/11) („morze”) · [#12](https://github.com/robmar-net/literaki-slownik/issues/12) (pierwsza fala) · [ADR-013](https://github.com/robmar-net/literaki-slownik/blob/main/docs/adr/ADR-013-tematy-v2-fali-1.md) · [#13](https://github.com/robmar-net/literaki-slownik/issues/13) (wersje v2)
+Szczegóły: [ADR-012](https://github.com/robmar-net/literaki-slownik/blob/main/docs/adr/ADR-012-tematy-fala-1.md) · [#11](https://github.com/robmar-net/literaki-slownik/issues/11) („morze”) · [#12](https://github.com/robmar-net/literaki-slownik/issues/12) (pierwsza fala) · [ADR-013](https://github.com/robmar-net/literaki-slownik/blob/main/docs/adr/ADR-013-tematy-v2-fali-1.md) · [#13](https://github.com/robmar-net/literaki-slownik/issues/13) (wersje v2) · [#14](https://github.com/robmar-net/literaki-slownik/issues/14) (przed wydaniem)

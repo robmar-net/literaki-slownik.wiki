@@ -4,6 +4,7 @@ Najnowsze na górze. Każda wersja polityki to nowy build. Wcześniejsze wyniki 
 
 | data | wersja | co się zmieniło |
 |---|---|---|
+| 2026-10-29 | TEMATY — przed wydaniem | „matematyka” v3 bez `pryzma` i `reeksport` (467 słów); „medycyna” v3 bez 5 słów spoza medycyny, np. `walidować` (2 891 słów). Wszystkie 10 tematów zbudowane z jednej wersji kodu. [Opis](Slownik-TEMATY), [#14](https://github.com/robmar-net/literaki-slownik/issues/14). Lista jeszcze niewydana |
 | 2026-10-29 | TEMATY — wersje v2 | 7 tematów poprawionych po ocenie: ręczne dodatki w „grzyby” (9), „pogoda” (7), „sport” (14); usunięte słowa spoza tematu (np. `eksport` z matematyki, `cytoplazma` z kuchni); „medycyna” bez IATE, 2 896 słów. Właściciel przyjął wszystkie 10 tematów. [Opis](Slownik-TEMATY), [#13](https://github.com/robmar-net/literaki-slownik/issues/13). Lista jeszcze niewydana |
 | 2026-10-29 | TEMATY — pierwsza fala | 10 tematów (`tematy-v2`): grzyby, pogoda, matematyka, muzyka, sport, kuchnia, rośliny, zwierzęta, medycyna, morze; od 207 (grzyby) do 3 246 słów (medycyna). Nowe: IATE dla „medycyna” (342 słowa); oceny próbek przez agenta AI. [Opis](Slownik-TEMATY), [#12](https://github.com/robmar-net/literaki-slownik/issues/12). Lista jeszcze niewydana |
 | 2026-10-29 | TEMATY „morze” v2 | 6 ręcznych dodatków (`sztorm`, `rybak`…); 970 słów, 11 035 form; 37/37 słów oczywistych. Dalej: 9 kolejnych tematów ([#12](https://github.com/robmar-net/literaki-slownik/issues/12)). Lista jeszcze niewydana |
