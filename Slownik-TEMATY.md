@@ -18,6 +18,19 @@
 
 **Jak powstanie:** budowa z przypiętych plików, zawsze z tym samym wynikiem. Potem przegląd próbki słów przez człowieka. Dopiero po nim zapadnie decyzja: dalej, poprawić albo przerwać.
 
-Liczba słów będzie wynikiem pomiaru.
+**Pierwsza budowa „morze” (2026-10-29, niewydana):** 964 słowa (leksemy), 10 883 formy.
+
+| warstwa | leksemy | w tym w [POP](Slownik-POP) | w tym w [POP00](Slownik-POP00) |
+|---|---|---|---|
+| T1 | 246 | 60 (24,4%) | 4 (1,6%) |
+| T2 | 691 | 347 (50,2%) | 99 (14,3%) |
+| T3 | 27 | 20 (74,1%) | 7 (25,9%) |
+| razem | 964 | 427 (44,3%) | 110 (11,4%) |
+
+Przykłady: `kilwater`, `bezan` (T1), `sterburta` (T2), `kotwicowisko`, `konosament` (T3).
+
+- Z 37 oczywistych słów morskich lista ma 31. Brakuje: `sztorm`, `rybak`, `cumować`, `falochron`, `nabrzeże`, `trał`.
+- Żegluga śródlądowa z IATE: 0 słów. Terminy śródlądowe są wielowyrazowe, więc odpadają.
+- Przegląd 87 słów: wszystkie przyjęte. Morza i żeglugi nie da się rozsądnie rozdzielić.
 
 [Zadanie #11](https://github.com/robmar-net/literaki-slownik/issues/11)

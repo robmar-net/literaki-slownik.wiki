@@ -4,6 +4,7 @@ Najnowsze na górze. Każda wersja polityki to nowy build. Wcześniejsze wyniki 
 
 | data | wersja | co się zmieniło |
 |---|---|---|
+| 2026-10-29 | TEMATY „morze” — pierwsza budowa | 964 słowa, 10 883 formy (T1 246, T2 691, T3 27); 44,3% słów jest w POP, 11,4% w POP00. Przegląd 87 słów: wszystkie przyjęte. [Opis](Slownik-TEMATY), [#11](https://github.com/robmar-net/literaki-slownik/issues/11). Lista jeszcze niewydana |
 | 2026-10-29 | TEMATY — **w przygotowaniu** | start prac nad słownikami tematycznymi; pierwszy temat „morze” (pilotaż). Źródła: etykiety SGJP, Słowosieć 4.5, IATE 2019. [Opis](Slownik-TEMATY), [zadanie #11](https://github.com/robmar-net/literaki-slownik/issues/11). Lista jeszcze niewydana |
 | 2026-10-21 | **wydanie pop00-v1** | [POP00](Slownik-POP00): 259 779 form, 13 896 leksemów POP0; o 128 984 formy mniej. Ochrona zwykłej odmiany i próg 0,1 IPM dla wybranych grup. Dwa identyczne pakiety i techniczny przegląd 891 pozycji; bez badania znajomości graczy. [Pobieranie](https://github.com/robmar-net/literaki-slownik/releases/tag/pop00-v1), [#10](https://github.com/robmar-net/literaki-slownik/issues/10) |
 | 2026-10-21 | POP00 — **w przygotowaniu** | nowy kierunek: znajome słowa i naturalne odmiany na podstawie POP0. [Opis](Slownik-POP00), [zadanie #10](https://github.com/robmar-net/literaki-slownik/issues/10). Filtry i progi czekają na zatwierdzenie; lista jeszcze niewydana |
