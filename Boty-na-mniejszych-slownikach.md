@@ -9,6 +9,8 @@
 - mniejszy słownik zawsze zawiera się w większym, więc żaden ruch nie został odrzucony;
 - wydania: pop-v2 i LL-PL v29; pomiar z 12 października 2026.
 
+> Wiersze z Brynhildr opisują jej wersję sprzed 23 października 2026. Od tego dnia gra na [POP00](Slownik-POP00) i inaczej szuka ruchów, więc te liczby jej już nie dotyczą.
+
 | bot | mniejszy słownik | większy słownik | strata pkt na partię (95% przedział) | wygrane |
 |---|---|---|---|---|
 | Grażyna | POP | STANDARD | −41 (−48 do −34) | 35% |

@@ -4,7 +4,7 @@ Budujemy własne, otwarte listy słów do gry w Literaki (Literaki Lounge). Każ
 
 **Linki:** [zagraj na literakilounge.com](https://literakilounge.com) · [wiki gry](https://github.com/robmar-net/literaki/wiki) · [jak budujemy grę z pomocą AI](https://github.com/robmar-net/literaki/wiki/How-we-build) (po angielsku)
 
-**Dlaczego?** Domyślnie gra korzysta z listy SJP.pl. Od października 2026 przy zakładaniu stołu można wybrać też [STANDARD](Slownik-STANDARD) albo [BROAD](Slownik-BROAD). Chcemy mieć listy, które:
+**Dlaczego?** Od 30 października 2026 gra domyślnie korzysta z naszej listy [STANDARD](Slownik-STANDARD); przy zakładaniu stołu można wybrać też [BROAD](Slownik-BROAD) albo listę SJP.pl, a gra pamięta ostatni wybór. Chcemy mieć listy, które:
 - opierają się na naukowym opisie języka, a nie na zgłoszeniach użytkowników;
 - dają się odtworzyć: ten sam kod i te same źródła zawsze dają ten sam wynik;
 - dla każdego słowa mówią, *dlaczego* jest albo go nie ma (`explain`).

@@ -2,7 +2,7 @@
 
 **Stan: wydanie `tematy-v2`** (2026-10-29): 10 tematów, 13 597 słów, 125 072 formy. [Pobieranie](https://github.com/robmar-net/literaki-slownik/releases/tag/tematy-v2): lista każdego tematu (`GRZYBY.txt.gz` itd.) i pełne pakiety.
 
-**Cel:** słowa z jednej dziedziny, np. o morzu. **Do czego:** np. dla botów albo gry na temat. Włączenie do gry wymaga osobnej pracy.
+**Cel:** słowa z jednej dziedziny, np. o morzu. **Do czego:** dla botów i, kiedyś, gry na temat. Trzy tematy są już w grze jako słowniki botów: morze (Gniewko, od 2026-10-30), muzyka (Janek) i kuchnia (Jagienka, obie od 2026-11-02) — bot najpierw szuka słowa ze swojego tematu. Pozostałych tematów ani stołu tematycznego w grze jeszcze nie ma.
 
 **Co wchodzi:** tylko formy, które są w [STANDARD](Slownik-STANDARD). Słowo trafia do tematu z jednej z warstw:
 

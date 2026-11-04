@@ -6,7 +6,7 @@
 
 **Do czego:**
 - opcja stołu: gra bez nieznanych słów;
-- słownik botów: Bà Triệu, Brynhildr, Thalia i Grażyna układają tylko znane słowa. Przy stole SJP tylko te, które zna też SJP (POP/SJP).
+- słownik botów: Bà Triệu, Thalia i Grażyna układają tylko znane słowa, a Janek sięga po POP, gdy szuka siódemki. Przy stole SJP tylko te, które zna też SJP (POP/SJP). Brynhildr od 2026-10-23 gra na [POP00](Slownik-POP00).
 
 ## Jak powstaje
 - podzbiór [STANDARD](Slownik-STANDARD) z wydania LL-PL v30;

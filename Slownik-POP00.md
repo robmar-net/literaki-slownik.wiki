@@ -6,7 +6,7 @@
 
 **Cel:** znajome słowa i naturalne odmiany dla gracza bez treningu słownikowego.
 
-**Do czego:** słownik Janka, Gniewka i Jagienki w grze (od 2026-10-22). Przy stole SJP biorą z niego tylko słowa, które zna też SJP (POP00/SJP).
+**Do czego:** słownik Janka, Gniewka i Jagienki w grze (od 2026-10-22) oraz Brynhildr (od 2026-10-23). Gniewko, Janek i Jagienka najpierw szukają w nim słów ze swojego [tematu](Slownik-TEMATY): morza, muzyki i kuchni. Przy stole SJP biorą z niego tylko słowa, które zna też SJP (POP00/SJP).
 
 **Jak powstaje:** leksemy [POP0](Slownik-POP0), z wyborem form według polityki `pop00-v1`. O 128 984 formy mniej niż POP0 (33,18%); każdy jego leksem zachowuje formę. POP00 ⊆ POP0 ⊆ STANDARD.
 

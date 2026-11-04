@@ -1,6 +1,6 @@
 # Porównanie z SJP.pl
 
-Nasze listy mają zastąpić w grze listę SJP.pl, dlatego mierzymy, gdzie się od niej różnią. SJP.pl jest tu wyłącznie miarą: nie kopiujemy z niego słów ani nie dobieramy reguł tak, żeby się z nim zgadzać.
+Nasze listy są w grze domyślne (STANDARD), a SJP.pl zostaje do wyboru na stałe. Dlatego mierzymy, gdzie się od niej różnią. SJP.pl jest tu wyłącznie miarą: nie kopiujemy z niego słów ani nie dobieramy reguł tak, żeby się z nim zgadzać.
 
 **Stan:** wydanie LL-PL v30 (2026-10-14) a lista growa SJP.pl `20260820` (3 240 471 słów, CC BY 4.0). Porównanie obejmuje 32 litery i długość 2–15.
 
