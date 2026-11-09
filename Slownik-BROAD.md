@@ -2,7 +2,7 @@
 
 **Cel:** jak najszersza lista słów poprawnych po polsku i dozwolonych w grze. Obejmuje formy dawne, rzadkie, gwarowe, potoczne i wulgarne, jeśli opisuje je SGJP.
 
-**Stan:** 3 479 018 słów (wydanie [LL-PL v30](https://github.com/robmar-net/literaki-slownik/releases/tag/llpl-v30), 2026-10-14) · **pobieranie:** [LL-PL-BROAD.txt.gz](https://github.com/robmar-net/literaki-slownik/releases/download/llpl-v30/LL-PL-BROAD.txt.gz), sha256 rozpakowanego pliku `4f1aace9…b01271`
+**Stan:** 3 479 039 słów (wydanie [LL-PL v31](https://github.com/robmar-net/literaki-slownik/releases/tag/llpl-v31), 2026-11-09) · **pobieranie:** [LL-PL-BROAD.txt.gz](https://github.com/robmar-net/literaki-slownik/releases/download/llpl-v31/LL-PL-BROAD.txt.gz), sha256 rozpakowanego pliku `545ef3eb…cedb7c`
 
 ## Co wchodzi
 - Wszystkie formy odmiany z SGJP, np. `kot`, `kotu`, `kotami`.

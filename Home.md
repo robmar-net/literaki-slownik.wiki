@@ -13,7 +13,7 @@ Budujemy własne, otwarte listy słów do gry w Literaki (Literaki Lounge). Każ
 
 | źródło | do czego |
 |---|---|
-| [SGJP](https://sgjp.pl/) — Słownik gramatyczny języka polskiego, eksport 2026-08-23 | wszystkie słowa i ich formy odmiany |
+| [SGJP](https://sgjp.pl/) — Słownik gramatyczny języka polskiego, eksport 2026-10-18 | wszystkie słowa i ich formy odmiany |
 | [KWJP](https://kwjp.pl/) — Korpus Współczesnego Języka Polskiego | jak często słowa naprawdę występują w tekstach |
 | [Zasady pisowni RJP](https://rjp.pan.pl/), wersja obowiązująca od 2026 | pisownia, np. wielka litera w nazwach mieszkańców |
 | [Zasady Literaków na Kurniku](https://www.kurnik.pl/literaki/zasady.phtml) i [ZDS](https://sjp.pl/sl/dp.phtml) (§1, §4, §5) | co jest słowem w grze |
@@ -27,14 +27,14 @@ SJP.pl **nie jest** źródłem słów. Służy tylko do porównania: [[Porównan
 
 | słownik | w skrócie | słowa* | pobieranie |
 |---|---|---:|---|
-| [BROAD](Slownik-BROAD) | wszystko, co poprawne i dozwolone w grze, także formy dawne i rzadkie | 3 479 018 | [LL-PL-BROAD.txt.gz](https://github.com/robmar-net/literaki-slownik/releases/download/llpl-v30/LL-PL-BROAD.txt.gz) |
-| [STANDARD](Slownik-STANDARD) | BROAD bez form dawnych, zgodny z pisownią 2026 | 3 092 240 | [LL-PL-STANDARD.txt.gz](https://github.com/robmar-net/literaki-slownik/releases/download/llpl-v30/LL-PL-STANDARD.txt.gz) |
+| [BROAD](Slownik-BROAD) | wszystko, co poprawne i dozwolone w grze, także formy dawne i rzadkie | 3 479 039 | [LL-PL-BROAD.txt.gz](https://github.com/robmar-net/literaki-slownik/releases/download/llpl-v31/LL-PL-BROAD.txt.gz) |
+| [STANDARD](Slownik-STANDARD) | BROAD bez form dawnych, zgodny z pisownią 2026 | 3 092 261 | [LL-PL-STANDARD.txt.gz](https://github.com/robmar-net/literaki-slownik/releases/download/llpl-v31/LL-PL-STANDARD.txt.gz) |
 | [POP](Slownik-POP) | słowa częste w tekstach; dla gry bez nieznanych słów i dla botów | 1 229 303 | [POP.txt.gz](https://github.com/robmar-net/literaki-slownik/releases/download/pop-v3/POP.txt.gz) |
 | [POP0](Slownik-POP0) | tylko bardzo popularne słowa; dawniej dla słabszych botów | 388 763 | [POP0.txt.gz](https://github.com/robmar-net/literaki-slownik/releases/download/pop-v3/POP0.txt.gz) |
 | [POP00](Slownik-POP00) | leksemy POP0 z wyborem form, z ochroną zwykłej odmiany; dla słabszych botów | 259 779 | [POP00.txt.gz](https://github.com/robmar-net/literaki-slownik/releases/download/pop00-v1/POP00.txt.gz) |
 | [TEMATY](Slownik-TEMATY) | słowa z jednej dziedziny: 10 tematów, np. „morze”, „kuchnia”, „medycyna”; podzbiór STANDARD | 125 072 | [tematy-v2](https://github.com/robmar-net/literaki-slownik/releases/tag/tematy-v2) |
 
-\* Wydanie [LL-PL v30](https://github.com/robmar-net/literaki-slownik/releases/tag/llpl-v30) (2026-10-14), polityka `approved-conditions-v30`. Format: UTF-8, jedno słowo w wierszu. Sumy SHA256 i pełny pakiet z raportami są na stronie wydania. POP i POP0: wydanie [pop-v3](https://github.com/robmar-net/literaki-slownik/releases/tag/pop-v3). Zmiany: [Historia zmian](Historia-zmian).
+\* Wydanie [LL-PL v31](https://github.com/robmar-net/literaki-slownik/releases/tag/llpl-v31) (2026-11-09), polityka `approved-conditions-v30`. Gra korzysta jeszcze z [LL-PL v30](https://github.com/robmar-net/literaki-slownik/releases/tag/llpl-v30), która ma o 21 form mniej. Format: UTF-8, jedno słowo w wierszu. Sumy SHA256 i pełny pakiet z raportami są na stronie wydania. POP i POP0: wydanie [pop-v3](https://github.com/robmar-net/literaki-slownik/releases/tag/pop-v3). Zmiany: [Historia zmian](Historia-zmian).
 
 POP00: wydanie [pop00-v1](https://github.com/robmar-net/literaki-slownik/releases/tag/pop00-v1) (2026-10-21), polityka `pop00-v1`. To słownik znajomości; częstość i przegląd techniczny nie zastępują badania graczy.
 

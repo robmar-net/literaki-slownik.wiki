@@ -2,7 +2,7 @@
 
 **Cel:** współczesna polszczyzna zgodna z zasadami pisowni obowiązującymi od 2026 r. Bez form, które SGJP opisuje jako dawne, chyba że są dziś w użyciu. Zawsze jest podzbiorem [[BROAD|Slownik-BROAD]].
 
-**Stan:** 3 092 240 słów (wydanie [LL-PL v30](https://github.com/robmar-net/literaki-slownik/releases/tag/llpl-v30), 2026-10-14) · **pobieranie:** [LL-PL-STANDARD.txt.gz](https://github.com/robmar-net/literaki-slownik/releases/download/llpl-v30/LL-PL-STANDARD.txt.gz), sha256 rozpakowanego pliku `dab4f3bc…39fa7d`
+**Stan:** 3 092 261 słów (wydanie [LL-PL v31](https://github.com/robmar-net/literaki-slownik/releases/tag/llpl-v31), 2026-11-09) · **pobieranie:** [LL-PL-STANDARD.txt.gz](https://github.com/robmar-net/literaki-slownik/releases/download/llpl-v31/LL-PL-STANDARD.txt.gz), sha256 rozpakowanego pliku `aca75505…3851b1`
 
 ## Filtry ponad BROAD
 
