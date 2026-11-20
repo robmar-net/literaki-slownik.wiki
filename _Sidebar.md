@@ -11,6 +11,7 @@
 - [[Porównanie z SJP.pl|Porownanie-z-SJP.pl]]
   - [[Brakujące słowa SJP.pl|Brakujace-slowa-SJP.pl]]
   - [[Słowa spoza SJP.pl|Slowa-spoza-SJP.pl]]
+- [[Zgłoszone braki|Zgloszone-braki]]
 - [[Historia zmian|Historia-zmian]]
 
 **Gra**
