@@ -22,8 +22,8 @@ Słowa, które gracze zgłosili z karty słowa w grze: brakujące albo niedopusz
 
 | słowo | zgłoszeń | ostatnie | przyczyna, że jest | stan |
 |---|---:|---|---|---|
-| niełakny | 1 | 2026-11-07 | hasło SGJP bez kwalifikatora | zostaje (słowo słownikowe) |
+| niełakny | 1 | 2026-11-07 | nie literówka: `nie-` od dawnego `łakny`; SGJP nie przeniósł oznaczenia `daw.` | do usunięcia ze STANDARD ([#19](https://github.com/robmar-net/literaki-slownik/issues/19)) |
 | mykić (mykicić) | 1 | 2026-11-14 | SGJP: `reg.`; STANDARD dopuszcza regionalizmy | do decyzji |
 | żig (żiga) | 1 | 2026-11-17 | SGJP: `chor.`; kwalifikator dopuszczony | do decyzji |
 
-**Wniosek z pierwszej sesji:** 5 z 9 brakujących to formy oznaczone w SGJP `przest.`, które gracze uważają za zwykłe. To ta sama luka co [#4](https://github.com/robmar-net/literaki-slownik/issues/4): lista wyjątków dawności ich nie obejmuje.
+**Wniosek z pierwszej sesji:** 5 z 9 brakujących to formy oznaczone w SGJP `przest.`, które gracze uważają za zwykłe. To ta sama luka co [#4](https://github.com/robmar-net/literaki-slownik/issues/4): lista wyjątków dawności ich nie obejmuje. Odwrotnie przy `niełakny`: ok. 4 700 haseł `nie-` od słów dawnych jest w STANDARD, bo nie dziedziczą dawności ([#19](https://github.com/robmar-net/literaki-slownik/issues/19)).
