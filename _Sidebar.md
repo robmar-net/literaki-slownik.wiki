@@ -12,6 +12,7 @@
   - [[Brakujące słowa SJP.pl|Brakujace-slowa-SJP.pl]]
   - [[Słowa spoza SJP.pl|Slowa-spoza-SJP.pl]]
 - [[Zgłoszone braki|Zgloszone-braki]]
+- [[Reguły słowników|Reguly]]
 - [[Historia zmian|Historia-zmian]]
 
 **Gra**

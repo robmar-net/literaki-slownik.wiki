@@ -4,6 +4,7 @@ Najnowsze na górze. Każda wersja polityki to nowy build. Wcześniejsze wyniki 
 
 | data | wersja | co się zmieniło |
 |---|---|---|
+| 2026-11-21 | reguły | nowa strona [Reguły](Reguly): 59 reguł w jednej tabeli, generowana z kodu ([#21](https://github.com/robmar-net/literaki-slownik/issues/21)). Listy bez zmian |
 | 2026-11-21 | zgłoszenia graczy | nowa strona [Zgłoszone braki](Zgloszone-braki): 13 zgłoszeń, 12 słów. 5 brakujących odpada przez regułę form dawnych ([#4](https://github.com/robmar-net/literaki-slownik/issues/4)), 4 nie ma w SGJP. Listy bez zmian ([#18](https://github.com/robmar-net/literaki-slownik/issues/18)) |
 | 2026-11-09 | v31 — **wydanie LL-PL v31** | odbiór K1–K10 VERIFIED, [pobieranie](https://github.com/robmar-net/literaki-slownik/releases/tag/llpl-v31). Nowszy eksport SGJP: 2026-10-18 zamiast 2026-08-23 ([#16](https://github.com/robmar-net/literaki-slownik/issues/16)). Doszły tylko `muralista` i `muralistka` ze wszystkimi formami; nic nie ubyło. BROAD 3 479 039 (+21), STANDARD 3 092 261 (+21). Polityka bez zmian (`approved-conditions-v30`). POP, POP0, POP00 i TEMATY bez zmian. Gra korzysta jeszcze z v30 |
 | 2026-10-29 | **wydanie tematy-v2** | [TEMATY](Slownik-TEMATY): 10 tematów, 13 597 słów, 125 072 formy; od 211 (grzyby) do 2 891 słów (medycyna). Każdy temat zbudowany dwa razy z jednej wersji kodu, z identycznym wynikiem; trafność ocenił agent AI na próbce. [Pobieranie](https://github.com/robmar-net/literaki-slownik/releases/tag/tematy-v2), [#14](https://github.com/robmar-net/literaki-slownik/issues/14) |
